@@ -3,22 +3,22 @@
  "tickers": 5,
  "referencia_SPY": {
   "h5": {
-   "n": 1250,
-   "gana_pct": 57.4,
+   "n": 1249,
+   "gana_pct": 57.5,
    "promedio_pct": 0.21,
    "mediana_pct": 0.34
   },
   "h10": {
-   "n": 1245,
-   "gana_pct": 59.4,
+   "n": 1244,
+   "gana_pct": 59.3,
    "promedio_pct": 0.41,
    "mediana_pct": 0.65
   },
   "h20": {
-   "n": 1235,
-   "gana_pct": 62.7,
-   "promedio_pct": 0.85,
-   "mediana_pct": 1.42
+   "n": 1234,
+   "gana_pct": 62.6,
+   "promedio_pct": 0.84,
+   "mediana_pct": 1.41
   }
  },
  "nota": "Sin comisiones ni dólar; 5 años; no garantiza resultados futuros.",
