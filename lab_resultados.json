@@ -1,0 +1,85 @@
+{
+ "periodo_prueba": [
+  "2025-04-29",
+  "2026-11-25"
+ ],
+ "ic_medio": 0.0282,
+ "icir": 0.19,
+ "canasta": {
+  "periodos": 82,
+  "retorno_medio_pct": 0.67,
+  "universo_medio_pct": 0.54,
+  "exceso_pct": 0.13,
+  "periodos_que_gana_pct": 52.4
+ },
+ "fecha": "2026-12-03",
+ "motor": "sklearn (alternativo)",
+ "error_qlib": "MlflowException: The filesystem tracking backend (e.g., './mlruns') is in maintenance mode and will not receive further updates. Please migrate to a database backend (e.g., 'sqlite:///mlflow.db') to access the latest MLflow features. The `mlflow migrate-fil",
+ "tickers": 170,
+ "horizonte_dias": 5,
+ "tamano_canasta": 10,
+ "dato_hasta": "2026-12-02",
+ "ranking_actual": [
+  {
+   "simbolo": "ARM",
+   "puntaje": 0.5733
+  },
+  {
+   "simbolo": "MRNA",
+   "puntaje": 0.5637
+  },
+  {
+   "simbolo": "BIIB",
+   "puntaje": 0.5577
+  },
+  {
+   "simbolo": "GARO",
+   "puntaje": 0.5395
+  },
+  {
+   "simbolo": "TMO",
+   "puntaje": 0.5382
+  },
+  {
+   "simbolo": "CAH",
+   "puntaje": 0.5373
+  },
+  {
+   "simbolo": "MPC",
+   "puntaje": 0.5365
+  },
+  {
+   "simbolo": "PSX",
+   "puntaje": 0.5346
+  },
+  {
+   "simbolo": "GILD",
+   "puntaje": 0.5346
+  },
+  {
+   "simbolo": "VRTX",
+   "puntaje": 0.5314
+  },
+  {
+   "simbolo": "ABNB",
+   "puntaje": 0.5269
+  },
+  {
+   "simbolo": "CRWD",
+   "puntaje": 0.5255
+  },
+  {
+   "simbolo": "MOS",
+   "puntaje": 0.5247
+  },
+  {
+   "simbolo": "ABBV",
+   "puntaje": 0.5244
+  },
+  {
+   "simbolo": "PYPL",
+   "puntaje": 0.5229
+  }
+ ],
+ "nota": "Experimento de investigación con precios históricos de Yahoo: no es una recomendación; resultados pasados no garantizan resultados futuros."
+}
