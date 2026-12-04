@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-03",
+ "fecha": "2026-12-04",
  "total": {
   "n": 170,
   "sobre_sma50": 50.0,
@@ -35,7 +35,7 @@
    "sector": "Consumer Defensive",
    "n": 13,
    "perf_1m_pct": 3.8,
-   "fr_3m_pct": 12.1,
+   "fr_3m_pct": 12.2,
    "sobre_sma50": 92.3
   },
   {
@@ -63,7 +63,7 @@
    "sector": "Consumer Cyclical",
    "n": 20,
    "perf_1m_pct": -0.0,
-   "fr_3m_pct": -0.4,
+   "fr_3m_pct": -0.3,
    "sobre_sma50": 45.0
   },
   {
@@ -97,7 +97,7 @@
   {
    "sector": "Technology",
    "n": 43,
-   "perf_1m_pct": -3.6,
+   "perf_1m_pct": -3.5,
    "fr_3m_pct": -4.0,
    "sobre_sma50": 32.6
   },
