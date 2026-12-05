@@ -1,21 +1,21 @@
 {
  "fecha": "2026-12-05",
  "total": {
-  "n": 171,
-  "sobre_sma50": 49.1,
+  "n": 169,
+  "sobre_sma50": 49.7,
   "sobre_sma200": 53.8,
-  "alcistas": 35.1,
-  "suben_hoy": 48.0,
+  "alcistas": 36.1,
+  "suben_hoy": 47.3,
   "maximos_52s": 12,
   "minimos_52s": 3,
   "regimen": "Neutro"
  },
  "cedears": {
-  "n": 169,
-  "sobre_sma50": 48.5,
-  "sobre_sma200": 53.8,
-  "alcistas": 34.9,
-  "suben_hoy": 48.5,
+  "n": 167,
+  "sobre_sma50": 49.1,
+  "sobre_sma200": 53.9,
+  "alcistas": 35.9,
+  "suben_hoy": 47.9,
   "maximos_52s": 12,
   "minimos_52s": 3,
   "regimen": "Neutro"
@@ -37,13 +37,6 @@
    "perf_1m_pct": 1.3,
    "fr_3m_pct": 15.3,
    "sobre_sma50": 92.3
-  },
-  {
-   "sector": "Real Estate",
-   "n": 3,
-   "perf_1m_pct": 0.6,
-   "fr_3m_pct": 5.3,
-   "sobre_sma50": 100.0
   },
   {
    "sector": "Industrials",
@@ -82,9 +75,9 @@
   },
   {
    "sector": "Energy",
-   "n": 9,
-   "perf_1m_pct": -3.3,
-   "fr_3m_pct": -1.3,
+   "n": 8,
+   "perf_1m_pct": -3.2,
+   "fr_3m_pct": -1.8,
    "sobre_sma50": 0.0
   },
   {
@@ -96,10 +89,10 @@
   },
   {
    "sector": "Technology",
-   "n": 43,
+   "n": 42,
    "perf_1m_pct": -5.8,
    "fr_3m_pct": -6.2,
-   "sobre_sma50": 25.6
+   "sobre_sma50": 26.2
   },
   {
    "sector": "Financial Services",

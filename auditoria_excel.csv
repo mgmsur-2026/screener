@@ -32,7 +32,6 @@ ANET,Volumen,Tu Vol. Alerta difiere del calculado (-99%): calculado = promedio d
 LIN,Volumen,Tu Vol. Alerta difiere del calculado (-100%): calculado = promedio de 252 días × 4,"3,000,000","4,690","Sugerido: 4,700"
 KLAC,Volumen,Tu Vol. Alerta difiere del calculado (-100%): calculado = promedio de 252 días × 4,"20,000,000","60,841","Sugerido: 61,000"
 ADI,Volumen,Tu Vol. Alerta difiere del calculado (+57%): calculado = promedio de 252 días × 4,"4,000","6,290","Sugerido: 6,300"
-C,Enlace,El enlace apunta al gráfico de otro ticker de tu lista (CRWD),C,CRWD,Cambia el enlace para que termine en BCBA%3AC
 DIS,Enlace,El enlace usa otro código (DISN),DIS,DISN,Si DISN es el código BYMA correcto no hace falta cambiar nada: el sistema lo usa para el volumen
 DIS,Volumen,Tu Vol. Alerta difiere del calculado (-100%): calculado = promedio de 252 días × 4,"15,000,000","59,439","Sugerido: 59,000"
 ABT,Volumen,Tu Vol. Alerta difiere del calculado (+61%): calculado = promedio de 252 días × 4,"6,000","9,688","Sugerido: 9,700"
@@ -40,14 +39,12 @@ VZ,Volumen,Tu Vol. Alerta difiere del calculado (+77%): calculado = promedio de 
 PEP,Volumen,Tu Vol. Alerta difiere del calculado (+58%): calculado = promedio de 252 días × 4,"100,000","158,220","Sugerido: 160,000"
 CRM,Volumen,Tu Vol. Alerta difiere del calculado (+125%): calculado = promedio de 252 días × 4,"50,000","112,368","Sugerido: 110,000"
 UNP,Volumen,Sin datos de volumen en ninguna fuente (respuesta vacía),,,Revisa el código BYMA del ticker
-DE,Enlace,El enlace apunta al gráfico de otro ticker de tu lista (DELL),DE,DELL,Cambia el enlace para que termine en BCBA%3ADE
 DE,Volumen,Tu Vol. Alerta difiere del calculado (+61%): calculado = promedio de 252 días × 4,"8,000","12,846","Sugerido: 13,000"
 QCOM,Volumen,Tu Vol. Alerta difiere del calculado (+155%): calculado = promedio de 252 días × 4,"50,000","127,605","Sugerido: 130,000"
 NEE,Volumen,Tu Vol. Alerta difiere del calculado (-100%): calculado = promedio de 252 días × 4,"17,000,000","41,830","Sugerido: 42,000"
 WELL,Volumen,Tu Vol. Alerta difiere del calculado (-100%): calculado = promedio de 252 días × 4,"5,000,000","6,728","Sugerido: 6,700"
 COP,Volumen,Tu Vol. Alerta difiere del calculado (-100%): calculado = promedio de 252 días × 4,"15,000,000","17,806","Sugerido: 18,000"
 PFE,Volumen,Tu Vol. Alerta difiere del calculado (+128%): calculado = promedio de 252 días × 4,"50,000","113,763","Sugerido: 110,000"
-SNDK,Precio,El precio en pesos calculado difiere -79% del de tu Excel; ratio usado: 1,"845,000.00","179,212.78","Actualiza el precio del Excel al de hoy o escribe el ratio correcto en la columna Ratio; si no puedes, pásalo a NO OPERAR!"
 SNDK,Volumen,Tu Vol. Alerta difiere del calculado (+63%): calculado = promedio de 252 días × 4,"20,000,000","32,643,135","Sugerido: 33,000,000"
 DHR,Volumen,Sin datos de volumen en ninguna fuente (respuesta vacía),,,Revisa el código BYMA del ticker
 MRVL,Volumen,Tu Vol. Alerta difiere del calculado (+72%): calculado = promedio de 252 días × 4,"70,000","120,673","Sugerido: 120,000"
@@ -55,8 +52,6 @@ ACN,Volumen,Tu Vol. Alerta difiere del calculado (+90%): calculado = promedio de
 ISRG,Volumen,Sin datos de volumen en ninguna fuente (respuesta vacía),,,Revisa el código BYMA del ticker
 TJX,Volumen,Sin datos de volumen en ninguna fuente (respuesta vacía),,,Revisa el código BYMA del ticker
 LMT,Volumen,Tu Vol. Alerta difiere del calculado (+91%): calculado = promedio de 252 días × 4,"8,000","15,318","Sugerido: 15,000"
-T,Enlace,El enlace apunta al gráfico de otro ticker de tu lista (TJX),T,TJX,Cambia el enlace para que termine en BCBA%3AT
-BA,Precio,El precio en pesos calculado difiere +476% del de tu Excel (el ratio está en el tope de la tabla); ratio usado: 300,171.50,988.18,"Actualiza el precio del Excel al de hoy o escribe el ratio correcto en la columna Ratio; si no puedes, pásalo a NO OPERAR!"
 BA,Volumen,Tu Vol. Alerta difiere del calculado (+74%): calculado = promedio de 252 días × 4,"20,000","34,826","Sugerido: 35,000"
 UBER,Volumen,Tu Vol. Alerta difiere del calculado (+67%): calculado = promedio de 252 días × 4,"40,000","66,862","Sugerido: 67,000"
 SPGI,Volumen,Tu Vol. Alerta difiere del calculado (+74%): calculado = promedio de 252 días × 4,"10,000","17,369","Sugerido: 17,000"
@@ -66,13 +61,9 @@ MO,Volumen,Tu Vol. Alerta difiere del calculado (+136%): calculado = promedio de
 BMY,Volumen,Tu Vol. Alerta difiere del calculado (+111%): calculado = promedio de 252 días × 4,"2,000","4,221","Sugerido: 4,200"
 MDT,Volumen,Tu Vol. Alerta difiere del calculado (+74%): calculado = promedio de 252 días × 4,"2,000","3,478","Sugerido: 3,500"
 PLD,Volumen,Tu Vol. Alerta difiere del calculado (-100%): calculado = promedio de 252 días × 4,"6,000,000","4,774","Sugerido: 4,800"
-MPC,Precio,El precio en pesos calculado difiere +58548% del de tu Excel (el ratio está en el tope de la tabla); ratio usado: 300,3.74,"2,193.43","Actualiza el precio del Excel al de hoy o escribe el ratio correcto en la columna Ratio; si no puedes, pásalo a NO OPERAR!"
-MPC,Volumen,Sin datos de volumen en ninguna fuente (respuesta vacía),,,Revisa el código BYMA del ticker
 SBUX,Volumen,Tu Vol. Alerta difiere del calculado (+138%): calculado = promedio de 252 días × 4,"6,000","14,308","Sugerido: 14,000"
-BKNG,Precio,El precio en pesos calculado difiere +133% del de tu Excel (el ratio está en el tope de la tabla); ratio usado: 300,376.00,877.47,"Actualiza el precio del Excel al de hoy o escribe el ratio correcto en la columna Ratio; si no puedes, pásalo a NO OPERAR!"
 ADP,Volumen,Tu Vol. Alerta difiere del calculado (+85%): calculado = promedio de 252 días × 4,"1,500","2,775","Sugerido: 2,800"
 PSX,Volumen,Sin datos de volumen en ninguna fuente (respuesta vacía),,,Revisa el código BYMA del ticker
-ABNB,Precio,El precio en pesos calculado difiere +536% del de tu Excel (el ratio está en el tope de la tabla); ratio usado: 300,165.38,"1,052.14","Actualiza el precio del Excel al de hoy o escribe el ratio correcto en la columna Ratio; si no puedes, pásalo a NO OPERAR!"
 ABNB,Volumen,Tu Vol. Alerta difiere del calculado (+62%): calculado = promedio de 252 días × 4,"7,500","12,133","Sugerido: 12,000"
 MRSH,Volumen,Tu Vol. Alerta difiere del calculado (-82%): calculado = promedio de 252 días × 4,"1,500",265,Sugerido: 260
 BX,Volumen,Tu Vol. Alerta difiere del calculado (-100%): calculado = promedio de 252 días × 4,"10,000,000","12,992","Sugerido: 13,000"
@@ -90,17 +81,12 @@ GM,Volumen,Tu Vol. Alerta difiere del calculado (+51%): calculado = promedio de 
 ORLY,Volumen,Sin datos de volumen en ninguna fuente (respuesta vacía),,,Revisa el código BYMA del ticker
 TGT,Volumen,Tu Vol. Alerta difiere del calculado (+135%): calculado = promedio de 252 días × 4,"15,000","35,223","Sugerido: 35,000"
 OXY,Volumen,Tu Vol. Alerta difiere del calculado (+114%): calculado = promedio de 252 días × 4,"24,000","51,345","Sugerido: 51,000"
-OD,Precio,El precio en pesos calculado difiere +7327% del de tu Excel (el ratio está en el tope de la tabla); ratio usado: 300,4.73,351.28,"Actualiza el precio del Excel al de hoy o escribe el ratio correcto en la columna Ratio; si no puedes, pásalo a NO OPERAR!"
-OD,Volumen,Tu Vol. Alerta difiere del calculado (-100%): calculado = promedio de 252 días × 4,"30,000,000","15,002","Sugerido: 15,000"
-BKR,Precio,El precio en pesos calculado difiere +436% del de tu Excel (el ratio está en el tope de la tabla); ratio usado: 300,53.17,285.16,"Actualiza el precio del Excel al de hoy o escribe el ratio correcto en la columna Ratio; si no puedes, pásalo a NO OPERAR!"
 BKR,Volumen,Sin datos de volumen en ninguna fuente (respuesta vacía),,,Revisa el código BYMA del ticker
 EBAY,Volumen,Tu Vol. Alerta difiere del calculado (+51%): calculado = promedio de 252 días × 4,"8,000","12,055","Sugerido: 12,000"
 XYZ,Volumen,Sin datos de volumen en ninguna fuente (respuesta vacía),,,Revisa el código BYMA del ticker
 VST,Volumen,Tu Vol. Alerta difiere del calculado (-66%): calculado = promedio de 252 días × 4,"800,000","272,966","Sugerido: 270,000"
-AIG,Precio,El precio en pesos calculado difiere +473% del de tu Excel (el ratio está en el tope de la tabla); ratio usado: 300,81.63,467.88,"Actualiza el precio del Excel al de hoy o escribe el ratio correcto en la columna Ratio; si no puedes, pásalo a NO OPERAR!"
 CCL,Volumen,Tu Vol. Alerta difiere del calculado (-62%): calculado = promedio de 252 días × 4,"24,000","9,129","Sugerido: 9,100"
 SYY,Volumen,Tu Vol. Alerta difiere del calculado (+441%): calculado = promedio de 252 días × 4,500,"2,706","Sugerido: 2,700"
-IBKR,Precio,El precio en pesos calculado difiere +464% del de tu Excel (el ratio está en el tope de la tabla); ratio usado: 300,77.52,437.51,"Actualiza el precio del Excel al de hoy o escribe el ratio correcto en la columna Ratio; si no puedes, pásalo a NO OPERAR!"
 IBKR,Volumen,Tu Vol. Alerta difiere del calculado (-100%): calculado = promedio de 252 días × 4,"16,000,000","7,840","Sugerido: 7,800"
 TWLO,Volumen,Sin datos de volumen en ninguna fuente (respuesta vacía),,,Revisa el código BYMA del ticker
 FISV,Volumen,Tu Vol. Alerta difiere del calculado (-100%): calculado = promedio de 252 días × 4,"25,000,000","17,820","Sugerido: 18,000"
@@ -109,16 +95,11 @@ DOW,Volumen,Tu Vol. Alerta difiere del calculado (+110%): calculado = promedio d
 IFF,Volumen,Tu Vol. Alerta difiere del calculado (+62%): calculado = promedio de 252 días × 4,"1,000","1,617","Sugerido: 1,600"
 EFX,Volumen,Tu Vol. Alerta difiere del calculado (-59%): calculado = promedio de 252 días × 4,"6,000","2,439","Sugerido: 2,400"
 SNA,Enlace,Sin enlace al gráfico de BYMA,,,
-SWK,Enlace,El enlace apunta al gráfico de otro ticker de tu lista (SWKS),SWK,SWKS,Cambia el enlace para que termine en BCBA%3ASWK
-SWK,BYMA,No figura en el panel de especies de BYMA de data912,,,Verifica su código BYMA (agrega el correcto al final del enlace) o pásalo a NO OPERAR!
 DECK,Volumen,Tu Vol. Alerta difiere del calculado (-51%): calculado = promedio de 252 días × 4,"55,000","27,215","Sugerido: 27,000"
 BABA,Volumen,Tu Vol. Alerta difiere del calculado (+56%): calculado = promedio de 252 días × 4,"100,000","155,912","Sugerido: 160,000"
-NBIS,Precio,El precio en pesos calculado difiere +407% del de tu Excel (el ratio está en el tope de la tabla); ratio usado: 300,117.00,592.65,"Actualiza el precio del Excel al de hoy o escribe el ratio correcto en la columna Ratio; si no puedes, pásalo a NO OPERAR!"
 NBIS,Volumen,Tu Vol. Alerta difiere del calculado (-97%): calculado = promedio de 252 días × 4,"40,000,000","1,024,025","Sugerido: 1,000,000"
 ASML,Volumen,Tu Vol. Alerta difiere del calculado (+56%): calculado = promedio de 252 días × 4,"100,000","156,307","Sugerido: 160,000"
-RKLB,Precio,El precio en pesos calculado difiere +432% del de tu Excel (el ratio está en el tope de la tabla); ratio usado: 300,61.31,326.09,"Actualiza el precio del Excel al de hoy o escribe el ratio correcto en la columna Ratio; si no puedes, pásalo a NO OPERAR!"
 RKLB,Volumen,Tu Vol. Alerta difiere del calculado (-99%): calculado = promedio de 252 días × 4,"40,000,000","257,641","Sugerido: 260,000"
-OKLO,Precio,El precio en pesos calculado difiere +390% del de tu Excel (el ratio está en el tope de la tabla); ratio usado: 300,23.52,115.21,"Actualiza el precio del Excel al de hoy o escribe el ratio correcto en la columna Ratio; si no puedes, pásalo a NO OPERAR!"
 OKLO,Volumen,Tu Vol. Alerta difiere del calculado (-98%): calculado = promedio de 252 días × 4,"20,000,000","427,337","Sugerido: 430,000"
 GARO,Volumen,Tu Vol. Alerta difiere del calculado (+130%): calculado = promedio de 252 días × 4,"50,000","115,200","Sugerido: 120,000"
 SDA,Volumen,Sin datos de volumen en ninguna fuente (respuesta vacía),,,Revisa el código BYMA del ticker
