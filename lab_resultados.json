@@ -12,7 +12,7 @@
   "exceso_pct": 0.35,
   "periodos_que_gana_pct": 53.7
  },
- "fecha": "2026-12-05",
+ "fecha": "2026-12-06",
  "motor": "sklearn (alternativo)",
  "error_qlib": "MlflowException: The filesystem tracking backend (e.g., './mlruns') is in maintenance mode and will not receive further updates. Please migrate to a database backend (e.g., 'sqlite:///mlflow.db') to access the latest MLflow features. The `mlflow migrate-fil",
  "tickers": 167,
