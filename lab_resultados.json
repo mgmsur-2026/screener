@@ -1,84 +1,84 @@
 {
  "periodo_prueba": [
-  "2025-04-30",
+  "2025-05-01",
   "2026-11-27"
  ],
- "ic_medio": 0.0255,
- "icir": 0.18,
+ "ic_medio": 0.0004,
+ "icir": 0.0,
  "canasta": {
-  "periodos": 82,
-  "retorno_medio_pct": 0.95,
-  "universo_medio_pct": 0.59,
-  "exceso_pct": 0.35,
-  "periodos_que_gana_pct": 53.7
+  "periodos": 78,
+  "retorno_medio_pct": 1.47,
+  "universo_medio_pct": 0.5,
+  "exceso_pct": 0.97,
+  "periodos_que_gana_pct": 55.1
  },
- "fecha": "2026-12-06",
- "motor": "sklearn (alternativo)",
- "error_qlib": "MlflowException: The filesystem tracking backend (e.g., './mlruns') is in maintenance mode and will not receive further updates. Please migrate to a database backend (e.g., 'sqlite:///mlflow.db') to access the latest MLflow features. The `mlflow migrate-fil",
+ "fecha": "2026-12-07",
+ "motor": "Qlib (Alpha158 + LightGBM)",
+ "error_qlib": "",
  "tickers": 167,
  "horizonte_dias": 5,
  "tamano_canasta": 10,
  "dato_hasta": "2026-12-04",
  "ranking_actual": [
   {
+   "simbolo": "SDA",
+   "puntaje": 0.9488
+  },
+  {
    "simbolo": "MRNA",
-   "puntaje": 0.5423
+   "puntaje": 0.2137
   },
   {
-   "simbolo": "INTC",
-   "puntaje": 0.5399
+   "simbolo": "TWLO",
+   "puntaje": 0.1308
   },
   {
-   "simbolo": "ACN",
-   "puntaje": 0.5395
+   "simbolo": "PANW",
+   "puntaje": 0.1192
   },
   {
-   "simbolo": "OKLO",
-   "puntaje": 0.5331
+   "simbolo": "GLW",
+   "puntaje": 0.0572
+  },
+  {
+   "simbolo": "WDC",
+   "puntaje": 0.0542
+  },
+  {
+   "simbolo": "NOKA",
+   "puntaje": 0.0369
+  },
+  {
+   "simbolo": "KLAC",
+   "puntaje": 0.03
+  },
+  {
+   "simbolo": "RKLB",
+   "puntaje": 0.0299
+  },
+  {
+   "simbolo": "RIOT",
+   "puntaje": 0.0299
   },
   {
    "simbolo": "CRWD",
-   "puntaje": 0.5328
-  },
-  {
-   "simbolo": "PG",
-   "puntaje": 0.5271
-  },
-  {
-   "simbolo": "MO",
-   "puntaje": 0.5269
+   "puntaje": 0.0275
   },
   {
    "simbolo": "AMAT",
-   "puntaje": 0.5257
+   "puntaje": 0.0245
   },
   {
-   "simbolo": "WELL",
-   "puntaje": 0.524
+   "simbolo": "CAT",
+   "puntaje": 0.0216
   },
   {
-   "simbolo": "PYPL",
-   "puntaje": 0.5199
+   "simbolo": "MOS",
+   "puntaje": 0.0192
   },
   {
-   "simbolo": "MSFT",
-   "puntaje": 0.5192
-  },
-  {
-   "simbolo": "TSM",
-   "puntaje": 0.5187
-  },
-  {
-   "simbolo": "ADP",
-   "puntaje": 0.5186
-  },
-  {
-   "simbolo": "LRCX",
-   "puntaje": 0.5185
-  },
-  {
-   "simbolo": "SWKS",
-   "puntaje": 0.5168
+   "simbolo": "AMD",
+   "puntaje": 0.0162
   }
  ],
  "nota": "Experimento de investigación con precios históricos de Yahoo: no es una recomendación; resultados pasados no garantizan resultados futuros."
