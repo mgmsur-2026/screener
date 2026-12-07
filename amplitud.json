@@ -1,11 +1,11 @@
 {
- "fecha": "2026-12-05",
+ "fecha": "2026-12-07",
  "total": {
-  "n": 169,
-  "sobre_sma50": 49.7,
-  "sobre_sma200": 53.8,
-  "alcistas": 36.1,
-  "suben_hoy": 47.3,
+  "n": 168,
+  "sobre_sma50": 49.4,
+  "sobre_sma200": 53.6,
+  "alcistas": 35.7,
+  "suben_hoy": 47.6,
   "maximos_52s": 12,
   "minimos_52s": 3,
   "regimen": "Neutro"
@@ -21,14 +21,14 @@
   "regimen": "Neutro"
  },
  "locales": {
-  "n": 2,
+  "n": 1,
   "sobre_sma50": 100.0,
-  "sobre_sma200": 50.0,
-  "alcistas": 50.0,
+  "sobre_sma200": 0.0,
+  "alcistas": 0.0,
   "suben_hoy": 0.0,
   "maximos_52s": 0,
   "minimos_52s": 0,
-  "regimen": "Fuerte"
+  "regimen": "Neutro"
  },
  "sectores": [
   {
@@ -89,10 +89,10 @@
   },
   {
    "sector": "Technology",
-   "n": 42,
-   "perf_1m_pct": -5.8,
-   "fr_3m_pct": -6.2,
-   "sobre_sma50": 26.2
+   "n": 43,
+   "perf_1m_pct": -5.5,
+   "fr_3m_pct": -6.0,
+   "sobre_sma50": 27.9
   },
   {
    "sector": "Financial Services",

@@ -1,106 +1,107 @@
-Símbolo,Tema,Detalle,Valor Excel,Valor calculado,Sugerencia
-NVDA,Volumen,Tu Vol. Alerta difiere del calculado (+173%): calculado = promedio de 252 días × 4,"1,000,000","2,727,547","Sugerido: 2,700,000"
-AAPL,Volumen,Tu Vol. Alerta difiere del calculado (+109%): calculado = promedio de 252 días × 4,"150,000","313,593","Sugerido: 310,000"
-AMZN,Volumen,Tu Vol. Alerta difiere del calculado (+94%): calculado = promedio de 252 días × 4,"2,000,000","3,870,565","Sugerido: 3,900,000"
-TSLA,Volumen,Tu Vol. Alerta difiere del calculado (+51%): calculado = promedio de 252 días × 4,"200,000","301,213","Sugerido: 300,000"
-BRKB,Volumen,Tu Vol. Alerta difiere del calculado (+106%): calculado = promedio de 252 días × 4,"80,000","164,827","Sugerido: 160,000"
-WMT,Volumen,Tu Vol. Alerta difiere del calculado (+70%): calculado = promedio de 252 días × 4,"120,000","203,917","Sugerido: 200,000"
-MU,Volumen,Tu Vol. Alerta difiere del calculado (+80%): calculado = promedio de 252 días × 4,"200,000","359,485","Sugerido: 360,000"
-AMD,Volumen,Tu Vol. Alerta difiere del calculado (+203%): calculado = promedio de 252 días × 4,"60,000","182,098","Sugerido: 180,000"
-V,Volumen,Tu Vol. Alerta difiere del calculado (+88%): calculado = promedio de 252 días × 4,"60,000","112,975","Sugerido: 110,000"
-XOM,Volumen,Tu Vol. Alerta difiere del calculado (+79%): calculado = promedio de 252 días × 4,"30,000","53,581","Sugerido: 54,000"
-JNJ,Volumen,Tu Vol. Alerta difiere del calculado (+91%): calculado = promedio de 252 días × 4,"25,000","47,731","Sugerido: 48,000"
-MA,Volumen,Tu Vol. Alerta difiere del calculado (+62%): calculado = promedio de 252 días × 4,"25,000","40,499","Sugerido: 40,000"
-ABBV,Volumen,Tu Vol. Alerta difiere del calculado (+96%): calculado = promedio de 252 días × 4,"3,000","5,890","Sugerido: 5,900"
-COST,Volumen,Tu Vol. Alerta difiere del calculado (+103%): calculado = promedio de 252 días × 4,"5,000","10,169","Sugerido: 10,000"
-CVX,Volumen,Tu Vol. Alerta difiere del calculado (+188%): calculado = promedio de 252 días × 4,"30,000","86,536","Sugerido: 87,000"
-PLTR,Volumen,Tu Vol. Alerta difiere del calculado (+135%): calculado = promedio de 252 días × 4,"70,000","164,367","Sugerido: 160,000"
-KO,Volumen,Tu Vol. Alerta difiere del calculado (+66%): calculado = promedio de 252 días × 4,"150,000","248,425","Sugerido: 250,000"
-PG,Volumen,Tu Vol. Alerta difiere del calculado (+125%): calculado = promedio de 252 días × 4,"40,000","89,851","Sugerido: 90,000"
-UNH,Volumen,Sin datos de volumen en ninguna fuente (respuesta vacía),,,Revisa el código BYMA del ticker
-INTC,Volumen,Tu Vol. Alerta difiere del calculado (+93%): calculado = promedio de 252 días × 4,"200,000","386,900","Sugerido: 390,000"
-LRCX,Volumen,Tu Vol. Alerta difiere del calculado (+88%): calculado = promedio de 252 días × 4,"60,000","112,893","Sugerido: 110,000"
-MS,Volumen,Tu Vol. Alerta difiere del calculado (-100%): calculado = promedio de 252 días × 4,"10,000,000","16,470","Sugerido: 16,000"
-PANW,Volumen,Tu Vol. Alerta difiere del calculado (+106%): calculado = promedio de 252 días × 4,"30,000","61,930","Sugerido: 62,000"
-DELL,Volumen,Tu Vol. Alerta difiere del calculado (-99%): calculado = promedio de 252 días × 4,"15,000,000","141,654","Sugerido: 140,000"
-NFLX,Volumen,Tu Vol. Alerta difiere del calculado (+73%): calculado = promedio de 252 días × 4,"850,000","1,470,635","Sugerido: 1,500,000"
-TMO,Volumen,Tu Vol. Alerta difiere del calculado (+76%): calculado = promedio de 252 días × 4,"1,000","1,756","Sugerido: 1,800"
-CRWD,Volumen,Tu Vol. Alerta difiere del calculado (-99%): calculado = promedio de 252 días × 4,"15,000,000","132,841","Sugerido: 130,000"
-AMGN,Volumen,Tu Vol. Alerta difiere del calculado (+176%): calculado = promedio de 252 días × 4,"4,000","11,028","Sugerido: 11,000"
-GEV,Volumen,Tu Vol. Alerta difiere del calculado (-98%): calculado = promedio de 252 días × 4,"5,000,000","120,328","Sugerido: 120,000"
-ANET,Volumen,Tu Vol. Alerta difiere del calculado (-99%): calculado = promedio de 252 días × 4,"10,000,000","70,023","Sugerido: 70,000"
-LIN,Volumen,Tu Vol. Alerta difiere del calculado (-100%): calculado = promedio de 252 días × 4,"3,000,000","4,690","Sugerido: 4,700"
-KLAC,Volumen,Tu Vol. Alerta difiere del calculado (-100%): calculado = promedio de 252 días × 4,"20,000,000","60,841","Sugerido: 61,000"
-ADI,Volumen,Tu Vol. Alerta difiere del calculado (+57%): calculado = promedio de 252 días × 4,"4,000","6,290","Sugerido: 6,300"
-DIS,Enlace,El enlace usa otro código (DISN),DIS,DISN,Si DISN es el código BYMA correcto no hace falta cambiar nada: el sistema lo usa para el volumen
-DIS,Volumen,Tu Vol. Alerta difiere del calculado (-100%): calculado = promedio de 252 días × 4,"15,000,000","59,439","Sugerido: 59,000"
-ABT,Volumen,Tu Vol. Alerta difiere del calculado (+61%): calculado = promedio de 252 días × 4,"6,000","9,688","Sugerido: 9,700"
-VZ,Volumen,Tu Vol. Alerta difiere del calculado (+77%): calculado = promedio de 252 días × 4,"15,000","26,502","Sugerido: 27,000"
-PEP,Volumen,Tu Vol. Alerta difiere del calculado (+58%): calculado = promedio de 252 días × 4,"100,000","158,220","Sugerido: 160,000"
-CRM,Volumen,Tu Vol. Alerta difiere del calculado (+125%): calculado = promedio de 252 días × 4,"50,000","112,368","Sugerido: 110,000"
-UNP,Volumen,Sin datos de volumen en ninguna fuente (respuesta vacía),,,Revisa el código BYMA del ticker
-DE,Volumen,Tu Vol. Alerta difiere del calculado (+61%): calculado = promedio de 252 días × 4,"8,000","12,846","Sugerido: 13,000"
-QCOM,Volumen,Tu Vol. Alerta difiere del calculado (+155%): calculado = promedio de 252 días × 4,"50,000","127,605","Sugerido: 130,000"
-NEE,Volumen,Tu Vol. Alerta difiere del calculado (-100%): calculado = promedio de 252 días × 4,"17,000,000","41,830","Sugerido: 42,000"
-WELL,Volumen,Tu Vol. Alerta difiere del calculado (-100%): calculado = promedio de 252 días × 4,"5,000,000","6,728","Sugerido: 6,700"
-COP,Volumen,Tu Vol. Alerta difiere del calculado (-100%): calculado = promedio de 252 días × 4,"15,000,000","17,806","Sugerido: 18,000"
-PFE,Volumen,Tu Vol. Alerta difiere del calculado (+128%): calculado = promedio de 252 días × 4,"50,000","113,763","Sugerido: 110,000"
-SNDK,Volumen,Tu Vol. Alerta difiere del calculado (+63%): calculado = promedio de 252 días × 4,"20,000,000","32,643,135","Sugerido: 33,000,000"
-DHR,Volumen,Sin datos de volumen en ninguna fuente (respuesta vacía),,,Revisa el código BYMA del ticker
-MRVL,Volumen,Tu Vol. Alerta difiere del calculado (+72%): calculado = promedio de 252 días × 4,"70,000","120,673","Sugerido: 120,000"
-ACN,Volumen,Tu Vol. Alerta difiere del calculado (+90%): calculado = promedio de 252 días × 4,"90,000","171,187","Sugerido: 170,000"
-ISRG,Volumen,Sin datos de volumen en ninguna fuente (respuesta vacía),,,Revisa el código BYMA del ticker
-TJX,Volumen,Sin datos de volumen en ninguna fuente (respuesta vacía),,,Revisa el código BYMA del ticker
-LMT,Volumen,Tu Vol. Alerta difiere del calculado (+91%): calculado = promedio de 252 días × 4,"8,000","15,318","Sugerido: 15,000"
-BA,Volumen,Tu Vol. Alerta difiere del calculado (+74%): calculado = promedio de 252 días × 4,"20,000","34,826","Sugerido: 35,000"
-UBER,Volumen,Tu Vol. Alerta difiere del calculado (+67%): calculado = promedio de 252 días × 4,"40,000","66,862","Sugerido: 67,000"
-SPGI,Volumen,Tu Vol. Alerta difiere del calculado (+74%): calculado = promedio de 252 días × 4,"10,000","17,369","Sugerido: 17,000"
-VRTX,Volumen,Tu Vol. Alerta difiere del calculado (+91%): calculado = promedio de 252 días × 4,"6,000","11,448","Sugerido: 11,000"
-WDC,Volumen,Tu Vol. Alerta difiere del calculado (-98%): calculado = promedio de 252 días × 4,"10,000,000","186,518","Sugerido: 190,000"
-MO,Volumen,Tu Vol. Alerta difiere del calculado (+136%): calculado = promedio de 252 días × 4,"13,000","30,678","Sugerido: 31,000"
-BMY,Volumen,Tu Vol. Alerta difiere del calculado (+111%): calculado = promedio de 252 días × 4,"2,000","4,221","Sugerido: 4,200"
-MDT,Volumen,Tu Vol. Alerta difiere del calculado (+74%): calculado = promedio de 252 días × 4,"2,000","3,478","Sugerido: 3,500"
-PLD,Volumen,Tu Vol. Alerta difiere del calculado (-100%): calculado = promedio de 252 días × 4,"6,000,000","4,774","Sugerido: 4,800"
-SBUX,Volumen,Tu Vol. Alerta difiere del calculado (+138%): calculado = promedio de 252 días × 4,"6,000","14,308","Sugerido: 14,000"
-ADP,Volumen,Tu Vol. Alerta difiere del calculado (+85%): calculado = promedio de 252 días × 4,"1,500","2,775","Sugerido: 2,800"
-PSX,Volumen,Sin datos de volumen en ninguna fuente (respuesta vacía),,,Revisa el código BYMA del ticker
-ABNB,Volumen,Tu Vol. Alerta difiere del calculado (+62%): calculado = promedio de 252 días × 4,"7,500","12,133","Sugerido: 12,000"
-MRSH,Volumen,Tu Vol. Alerta difiere del calculado (-82%): calculado = promedio de 252 días × 4,"1,500",265,Sugerido: 260
-BX,Volumen,Tu Vol. Alerta difiere del calculado (-100%): calculado = promedio de 252 días × 4,"10,000,000","12,992","Sugerido: 13,000"
-HWM,Volumen,Tu Vol. Alerta difiere del calculado (-86%): calculado = promedio de 252 días × 4,"35,000","4,864","Sugerido: 4,900"
-FCX,Volumen,Tu Vol. Alerta difiere del calculado (+114%): calculado = promedio de 252 días × 4,"10,000","21,382","Sugerido: 21,000"
-ECL,Volumen,Tu Vol. Alerta difiere del calculado (-100%): calculado = promedio de 252 días × 4,"4,500,000","1,813","Sugerido: 1,800"
-SHW,Volumen,Tu Vol. Alerta difiere del calculado (-100%): calculado = promedio de 252 días × 4,"5,000,000","2,440","Sugerido: 2,400"
-MDLZ,Volumen,Tu Vol. Alerta difiere del calculado (+95%): calculado = promedio de 252 días × 4,"10,000","19,455","Sugerido: 19,000"
-MSI,Volumen,Tu Vol. Alerta difiere del calculado (+154%): calculado = promedio de 252 días × 4,"1,200","3,050","Sugerido: 3,100"
-TRVV,Volumen,Tu Vol. Alerta difiere del calculado (-100%): calculado = promedio de 252 días × 4,"1,000",3,Sugerido: 3
-SLB,Volumen,Tu Vol. Alerta difiere del calculado (+88%): calculado = promedio de 252 días × 4,"4,500","8,481","Sugerido: 8,500"
-HOOD,Volumen,Tu Vol. Alerta difiere del calculado (-100%): calculado = promedio de 252 días × 4,"50,000,000","132,113","Sugerido: 130,000"
-CL,Volumen,Tu Vol. Alerta difiere del calculado (+148%): calculado = promedio de 252 días × 4,"1,500","3,723","Sugerido: 3,700"
-GM,Volumen,Tu Vol. Alerta difiere del calculado (+51%): calculado = promedio de 252 días × 4,"5,000","7,574","Sugerido: 7,600"
-ORLY,Volumen,Sin datos de volumen en ninguna fuente (respuesta vacía),,,Revisa el código BYMA del ticker
-TGT,Volumen,Tu Vol. Alerta difiere del calculado (+135%): calculado = promedio de 252 días × 4,"15,000","35,223","Sugerido: 35,000"
-OXY,Volumen,Tu Vol. Alerta difiere del calculado (+114%): calculado = promedio de 252 días × 4,"24,000","51,345","Sugerido: 51,000"
-BKR,Volumen,Sin datos de volumen en ninguna fuente (respuesta vacía),,,Revisa el código BYMA del ticker
-EBAY,Volumen,Tu Vol. Alerta difiere del calculado (+51%): calculado = promedio de 252 días × 4,"8,000","12,055","Sugerido: 12,000"
-XYZ,Volumen,Sin datos de volumen en ninguna fuente (respuesta vacía),,,Revisa el código BYMA del ticker
-VST,Volumen,Tu Vol. Alerta difiere del calculado (-66%): calculado = promedio de 252 días × 4,"800,000","272,966","Sugerido: 270,000"
-CCL,Volumen,Tu Vol. Alerta difiere del calculado (-62%): calculado = promedio de 252 días × 4,"24,000","9,129","Sugerido: 9,100"
-SYY,Volumen,Tu Vol. Alerta difiere del calculado (+441%): calculado = promedio de 252 días × 4,500,"2,706","Sugerido: 2,700"
-IBKR,Volumen,Tu Vol. Alerta difiere del calculado (-100%): calculado = promedio de 252 días × 4,"16,000,000","7,840","Sugerido: 7,800"
-TWLO,Volumen,Sin datos de volumen en ninguna fuente (respuesta vacía),,,Revisa el código BYMA del ticker
-FISV,Volumen,Tu Vol. Alerta difiere del calculado (-100%): calculado = promedio de 252 días × 4,"25,000,000","17,820","Sugerido: 18,000"
-HAL,Volumen,Tu Vol. Alerta difiere del calculado (+88%): calculado = promedio de 252 días × 4,"8,000","15,052","Sugerido: 15,000"
-DOW,Volumen,Tu Vol. Alerta difiere del calculado (+110%): calculado = promedio de 252 días × 4,"25,000","52,481","Sugerido: 52,000"
-IFF,Volumen,Tu Vol. Alerta difiere del calculado (+62%): calculado = promedio de 252 días × 4,"1,000","1,617","Sugerido: 1,600"
-EFX,Volumen,Tu Vol. Alerta difiere del calculado (-59%): calculado = promedio de 252 días × 4,"6,000","2,439","Sugerido: 2,400"
-SNA,Enlace,Sin enlace al gráfico de BYMA,,,
-DECK,Volumen,Tu Vol. Alerta difiere del calculado (-51%): calculado = promedio de 252 días × 4,"55,000","27,215","Sugerido: 27,000"
-BABA,Volumen,Tu Vol. Alerta difiere del calculado (+56%): calculado = promedio de 252 días × 4,"100,000","155,912","Sugerido: 160,000"
-NBIS,Volumen,Tu Vol. Alerta difiere del calculado (-97%): calculado = promedio de 252 días × 4,"40,000,000","1,024,025","Sugerido: 1,000,000"
-ASML,Volumen,Tu Vol. Alerta difiere del calculado (+56%): calculado = promedio de 252 días × 4,"100,000","156,307","Sugerido: 160,000"
-RKLB,Volumen,Tu Vol. Alerta difiere del calculado (-99%): calculado = promedio de 252 días × 4,"40,000,000","257,641","Sugerido: 260,000"
-OKLO,Volumen,Tu Vol. Alerta difiere del calculado (-98%): calculado = promedio de 252 días × 4,"20,000,000","427,337","Sugerido: 430,000"
-GARO,Volumen,Tu Vol. Alerta difiere del calculado (+130%): calculado = promedio de 252 días × 4,"50,000","115,200","Sugerido: 120,000"
-SDA,Volumen,Sin datos de volumen en ninguna fuente (respuesta vacía),,,Revisa el código BYMA del ticker
-ARM,Volumen,Sin datos de volumen en ninguna fuente (respuesta vacía),,,Revisa el código BYMA del ticker
+Símbolo,Tema,Detalle,Valor Excel,Valor calculado,Sugerencia,Prioridad
+UNH,Volumen,Sin datos de volumen en ninguna fuente (respuesta vacía),,,Revisa el código BYMA del ticker,Crítico
+UNP,Volumen,Sin datos de volumen en ninguna fuente (respuesta vacía),,,Revisa el código BYMA del ticker,Crítico
+DHR,Volumen,Sin datos de volumen en ninguna fuente (respuesta vacía),,,Revisa el código BYMA del ticker,Crítico
+ISRG,Volumen,Sin datos de volumen en ninguna fuente (respuesta vacía),,,Revisa el código BYMA del ticker,Crítico
+TJX,Volumen,Sin datos de volumen en ninguna fuente (respuesta vacía),,,Revisa el código BYMA del ticker,Crítico
+PSX,Volumen,Sin datos de volumen en ninguna fuente (respuesta vacía),,,Revisa el código BYMA del ticker,Crítico
+ORLY,Volumen,Sin datos de volumen en ninguna fuente (respuesta vacía),,,Revisa el código BYMA del ticker,Crítico
+BKR,Volumen,Sin datos de volumen en ninguna fuente (respuesta vacía),,,Revisa el código BYMA del ticker,Crítico
+XYZ,Volumen,Sin datos de volumen en ninguna fuente (respuesta vacía),,,Revisa el código BYMA del ticker,Crítico
+TWLO,Volumen,Sin datos de volumen en ninguna fuente (respuesta vacía),,,Revisa el código BYMA del ticker,Crítico
+SNA,Enlace,Sin enlace al gráfico de BYMA,,,,Crítico
+GARO,BYMA,No figura en el panel de especies de BYMA de data912,,,Verifica su código BYMA (agrega el correcto al final del enlace) o pásalo a NO OPERAR!,Crítico
+SDA,Volumen,Sin datos de volumen en ninguna fuente (respuesta vacía),,,Revisa el código BYMA del ticker,Crítico
+ARM,Volumen,Sin datos de volumen en ninguna fuente (respuesta vacía),,,Revisa el código BYMA del ticker,Crítico
+DIS,Enlace,El enlace usa otro código (DISN),DIS,DISN,Si DISN es el código BYMA correcto no hace falta cambiar nada: el sistema lo usa para el volumen,Aviso
+NVDA,Volumen,Tu Vol. Alerta difiere del calculado (+173%): calculado = promedio de 252 días × 4 · fuente data912,"1,000,000","2,727,547","Sugerido: 2,700,000 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
+AAPL,Volumen,Tu Vol. Alerta difiere del calculado (+109%): calculado = promedio de 252 días × 4 · fuente data912,"150,000","313,593","Sugerido: 310,000 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
+AMZN,Volumen,Tu Vol. Alerta difiere del calculado (+94%): calculado = promedio de 252 días × 4 · fuente data912,"2,000,000","3,870,565","Sugerido: 3,900,000 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
+TSLA,Volumen,Tu Vol. Alerta difiere del calculado (+51%): calculado = promedio de 252 días × 4 · fuente data912,"200,000","301,213","Sugerido: 300,000 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
+BRKB,Volumen,Tu Vol. Alerta difiere del calculado (+106%): calculado = promedio de 252 días × 4 · fuente data912,"80,000","164,827","Sugerido: 160,000 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
+WMT,Volumen,Tu Vol. Alerta difiere del calculado (+70%): calculado = promedio de 252 días × 4 · fuente data912,"120,000","203,917","Sugerido: 200,000 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
+MU,Volumen,Tu Vol. Alerta difiere del calculado (+80%): calculado = promedio de 252 días × 4 · fuente data912,"200,000","359,485","Sugerido: 360,000 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
+AMD,Volumen,Tu Vol. Alerta difiere del calculado (+203%): calculado = promedio de 252 días × 4 · fuente data912,"60,000","182,098","Sugerido: 180,000 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
+V,Volumen,Tu Vol. Alerta difiere del calculado (+88%): calculado = promedio de 252 días × 4 · fuente data912,"60,000","112,975","Sugerido: 110,000 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
+XOM,Volumen,Tu Vol. Alerta difiere del calculado (+79%): calculado = promedio de 252 días × 4 · fuente data912,"30,000","53,581","Sugerido: 54,000 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
+JNJ,Volumen,Tu Vol. Alerta difiere del calculado (+91%): calculado = promedio de 252 días × 4 · fuente data912,"25,000","47,731","Sugerido: 48,000 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
+MA,Volumen,Tu Vol. Alerta difiere del calculado (+62%): calculado = promedio de 252 días × 4 · fuente data912,"25,000","40,499","Sugerido: 40,000 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
+ABBV,Volumen,Tu Vol. Alerta difiere del calculado (+96%): calculado = promedio de 252 días × 4 · fuente data912,"3,000","5,890","Sugerido: 5,900 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
+COST,Volumen,Tu Vol. Alerta difiere del calculado (+103%): calculado = promedio de 252 días × 4 · fuente data912,"5,000","10,169","Sugerido: 10,000 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
+CVX,Volumen,Tu Vol. Alerta difiere del calculado (+188%): calculado = promedio de 252 días × 4 · fuente data912,"30,000","86,536","Sugerido: 87,000 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
+PLTR,Volumen,Tu Vol. Alerta difiere del calculado (+131%): calculado = promedio de 252 días × 4 · fuente Yahoo,"70,000","161,396","Sugerido: 160,000 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
+KO,Volumen,Tu Vol. Alerta difiere del calculado (+66%): calculado = promedio de 252 días × 4 · fuente data912,"150,000","248,425","Sugerido: 250,000 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
+PG,Volumen,Tu Vol. Alerta difiere del calculado (+125%): calculado = promedio de 252 días × 4 · fuente Yahoo,"40,000","89,851","Sugerido: 90,000 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
+INTC,Volumen,Tu Vol. Alerta difiere del calculado (+93%): calculado = promedio de 252 días × 4 · fuente data912,"200,000","386,900","Sugerido: 390,000 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
+LRCX,Volumen,Tu Vol. Alerta difiere del calculado (+88%): calculado = promedio de 252 días × 4 · fuente data912,"60,000","112,893","Sugerido: 110,000 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
+MS,Volumen,"Tu Vol. Alerta difiere del calculado (-100%): calculado = promedio de 252 días × 4 · fuente Yahoo · parece un volumen de EE. UU., no de BYMA","10,000,000","16,470","Sugerido: 16,000 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
+PANW,Volumen,Tu Vol. Alerta difiere del calculado (+106%): calculado = promedio de 252 días × 4 · fuente Yahoo,"30,000","61,930","Sugerido: 62,000 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
+DELL,Volumen,"Tu Vol. Alerta difiere del calculado (-99%): calculado = promedio de 252 días × 4 · fuente Yahoo · parece un volumen de EE. UU., no de BYMA","15,000,000","141,654","Sugerido: 140,000 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
+NFLX,Volumen,Tu Vol. Alerta difiere del calculado (+73%): calculado = promedio de 252 días × 4 · fuente data912,"850,000","1,470,635","Sugerido: 1,500,000 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
+TMO,Volumen,Tu Vol. Alerta difiere del calculado (+76%): calculado = promedio de 252 días × 4 · fuente Yahoo,"1,000","1,756","Sugerido: 1,800 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
+CRWD,Volumen,"Tu Vol. Alerta difiere del calculado (-99%): calculado = promedio de 252 días × 4 · fuente Yahoo · parece un volumen de EE. UU., no de BYMA","15,000,000","132,841","Sugerido: 130,000 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
+AMGN,Volumen,Tu Vol. Alerta difiere del calculado (+176%): calculado = promedio de 252 días × 4 · fuente data912,"4,000","11,028","Sugerido: 11,000 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
+GEV,Volumen,"Tu Vol. Alerta difiere del calculado (-98%): calculado = promedio de 252 días × 4 · fuente Yahoo · parece un volumen de EE. UU., no de BYMA","5,000,000","120,328","Sugerido: 120,000 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
+ANET,Volumen,"Tu Vol. Alerta difiere del calculado (-99%): calculado = promedio de 252 días × 4 · fuente Yahoo · parece un volumen de EE. UU., no de BYMA","10,000,000","70,023","Sugerido: 70,000 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
+LIN,Volumen,"Tu Vol. Alerta difiere del calculado (-100%): calculado = promedio de 252 días × 4 · fuente Yahoo · parece un volumen de EE. UU., no de BYMA","3,000,000","4,690","Sugerido: 4,700 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
+KLAC,Volumen,"Tu Vol. Alerta difiere del calculado (-100%): calculado = promedio de 252 días × 4 · fuente Yahoo · parece un volumen de EE. UU., no de BYMA","20,000,000","60,841","Sugerido: 61,000 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
+ADI,Volumen,Tu Vol. Alerta difiere del calculado (+57%): calculado = promedio de 252 días × 4 · fuente data912,"4,000","6,290","Sugerido: 6,300 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
+DIS,Volumen,"Tu Vol. Alerta difiere del calculado (-100%): calculado = promedio de 252 días × 4 · fuente data912 · parece un volumen de EE. UU., no de BYMA","15,000,000","59,439","Sugerido: 59,000 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
+ABT,Volumen,Tu Vol. Alerta difiere del calculado (+61%): calculado = promedio de 252 días × 4 · fuente data912,"6,000","9,688","Sugerido: 9,700 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
+VZ,Volumen,Tu Vol. Alerta difiere del calculado (+77%): calculado = promedio de 252 días × 4 · fuente Yahoo,"15,000","26,502","Sugerido: 27,000 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
+PEP,Volumen,Tu Vol. Alerta difiere del calculado (+58%): calculado = promedio de 252 días × 4 · fuente Yahoo,"100,000","158,220","Sugerido: 160,000 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
+CRM,Volumen,Tu Vol. Alerta difiere del calculado (+125%): calculado = promedio de 252 días × 4 · fuente data912,"50,000","112,368","Sugerido: 110,000 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
+DE,Volumen,Tu Vol. Alerta difiere del calculado (+61%): calculado = promedio de 252 días × 4 · fuente data912,"8,000","12,846","Sugerido: 13,000 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
+QCOM,Volumen,Tu Vol. Alerta difiere del calculado (+155%): calculado = promedio de 252 días × 4 · fuente data912,"50,000","127,605","Sugerido: 130,000 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
+NEE,Volumen,"Tu Vol. Alerta difiere del calculado (-100%): calculado = promedio de 252 días × 4 · fuente Yahoo · parece un volumen de EE. UU., no de BYMA","17,000,000","41,830","Sugerido: 42,000 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
+WELL,Volumen,"Tu Vol. Alerta difiere del calculado (-100%): calculado = promedio de 252 días × 4 · fuente Yahoo · parece un volumen de EE. UU., no de BYMA","5,000,000","6,728","Sugerido: 6,700 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
+COP,Volumen,"Tu Vol. Alerta difiere del calculado (-100%): calculado = promedio de 252 días × 4 · fuente Yahoo · parece un volumen de EE. UU., no de BYMA","15,000,000","17,806","Sugerido: 18,000 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
+PFE,Volumen,Tu Vol. Alerta difiere del calculado (+128%): calculado = promedio de 252 días × 4 · fuente data912,"50,000","113,763","Sugerido: 110,000 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
+SNDK,Volumen,Tu Vol. Alerta difiere del calculado (+63%): calculado = promedio de 252 días × 4 · fuente Yahoo,"20,000,000","32,682,263","Sugerido: 33,000,000 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
+MRVL,Volumen,Tu Vol. Alerta difiere del calculado (+73%): calculado = promedio de 252 días × 4 · fuente Yahoo,"70,000","120,981","Sugerido: 120,000 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
+ACN,Volumen,Tu Vol. Alerta difiere del calculado (+90%): calculado = promedio de 252 días × 4 · fuente Yahoo,"90,000","171,187","Sugerido: 170,000 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
+LMT,Volumen,Tu Vol. Alerta difiere del calculado (+91%): calculado = promedio de 252 días × 4 · fuente data912,"8,000","15,318","Sugerido: 15,000 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
+BA,Volumen,Tu Vol. Alerta difiere del calculado (+74%): calculado = promedio de 252 días × 4 · fuente data912,"20,000","34,826","Sugerido: 35,000 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
+UBER,Volumen,Tu Vol. Alerta difiere del calculado (+67%): calculado = promedio de 252 días × 4 · fuente Yahoo,"40,000","66,862","Sugerido: 67,000 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
+SPGI,Volumen,Tu Vol. Alerta difiere del calculado (+74%): calculado = promedio de 252 días × 4 · fuente Yahoo,"10,000","17,369","Sugerido: 17,000 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
+VRTX,Volumen,Tu Vol. Alerta difiere del calculado (+91%): calculado = promedio de 252 días × 4 · fuente Yahoo,"6,000","11,448","Sugerido: 11,000 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
+WDC,Volumen,"Tu Vol. Alerta difiere del calculado (-98%): calculado = promedio de 252 días × 4 · fuente Yahoo · parece un volumen de EE. UU., no de BYMA","10,000,000","186,518","Sugerido: 190,000 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
+MO,Volumen,Tu Vol. Alerta difiere del calculado (+136%): calculado = promedio de 252 días × 4 · fuente data912,"13,000","30,678","Sugerido: 31,000 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
+BMY,Volumen,Tu Vol. Alerta difiere del calculado (+111%): calculado = promedio de 252 días × 4 · fuente data912,"2,000","4,221","Sugerido: 4,200 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
+MDT,Volumen,Tu Vol. Alerta difiere del calculado (+74%): calculado = promedio de 252 días × 4 · fuente data912,"2,000","3,478","Sugerido: 3,500 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
+PLD,Volumen,"Tu Vol. Alerta difiere del calculado (-100%): calculado = promedio de 252 días × 4 · fuente Yahoo · parece un volumen de EE. UU., no de BYMA","6,000,000","4,774","Sugerido: 4,800 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
+SBUX,Volumen,Tu Vol. Alerta difiere del calculado (+138%): calculado = promedio de 252 días × 4 · fuente Yahoo,"6,000","14,308","Sugerido: 14,000 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
+ADP,Volumen,Tu Vol. Alerta difiere del calculado (+85%): calculado = promedio de 252 días × 4 · fuente data912,"1,500","2,775","Sugerido: 2,800 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
+ABNB,Volumen,Tu Vol. Alerta difiere del calculado (+62%): calculado = promedio de 252 días × 4 · fuente data912,"7,500","12,133","Sugerido: 12,000 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
+MRSH,Volumen,Tu Vol. Alerta difiere del calculado (-82%): calculado = promedio de 252 días × 4 · fuente Yahoo,"1,500",265,Sugerido: 260 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta),Ajuste
+BX,Volumen,"Tu Vol. Alerta difiere del calculado (-100%): calculado = promedio de 252 días × 4 · fuente Yahoo · parece un volumen de EE. UU., no de BYMA","10,000,000","12,992","Sugerido: 13,000 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
+HWM,Volumen,Tu Vol. Alerta difiere del calculado (-86%): calculado = promedio de 252 días × 4 · fuente data912,"35,000","4,864","Sugerido: 4,900 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
+FCX,Volumen,Tu Vol. Alerta difiere del calculado (+114%): calculado = promedio de 252 días × 4 · fuente data912,"10,000","21,382","Sugerido: 21,000 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
+ECL,Volumen,"Tu Vol. Alerta difiere del calculado (-100%): calculado = promedio de 252 días × 4 · fuente Yahoo · parece un volumen de EE. UU., no de BYMA","4,500,000","1,813","Sugerido: 1,800 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
+SHW,Volumen,"Tu Vol. Alerta difiere del calculado (-100%): calculado = promedio de 252 días × 4 · fuente Yahoo · parece un volumen de EE. UU., no de BYMA","5,000,000","2,440","Sugerido: 2,400 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
+MDLZ,Volumen,Tu Vol. Alerta difiere del calculado (+95%): calculado = promedio de 252 días × 4 · fuente Yahoo,"10,000","19,455","Sugerido: 19,000 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
+MSI,Volumen,Tu Vol. Alerta difiere del calculado (+154%): calculado = promedio de 252 días × 4 · fuente data912,"1,200","3,050","Sugerido: 3,100 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
+TRVV,Volumen,"Tu Vol. Alerta difiere del calculado (-100%): calculado = promedio de 252 días × 4 · fuente Yahoo · parece un volumen de EE. UU., no de BYMA","1,000",3,Sugerido: 3 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta),Ajuste
+SLB,Volumen,Tu Vol. Alerta difiere del calculado (+88%): calculado = promedio de 252 días × 4 · fuente Yahoo,"4,500","8,481","Sugerido: 8,500 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
+HOOD,Volumen,"Tu Vol. Alerta difiere del calculado (-100%): calculado = promedio de 252 días × 4 · fuente Yahoo · parece un volumen de EE. UU., no de BYMA","50,000,000","132,113","Sugerido: 130,000 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
+CL,Volumen,Tu Vol. Alerta difiere del calculado (+148%): calculado = promedio de 252 días × 4 · fuente data912,"1,500","3,723","Sugerido: 3,700 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
+GM,Volumen,Tu Vol. Alerta difiere del calculado (+51%): calculado = promedio de 252 días × 4 · fuente data912,"5,000","7,574","Sugerido: 7,600 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
+TGT,Volumen,Tu Vol. Alerta difiere del calculado (+135%): calculado = promedio de 252 días × 4 · fuente Yahoo,"15,000","35,223","Sugerido: 35,000 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
+OXY,Volumen,Tu Vol. Alerta difiere del calculado (+114%): calculado = promedio de 252 días × 4 · fuente Yahoo,"24,000","51,345","Sugerido: 51,000 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
+EBAY,Volumen,Tu Vol. Alerta difiere del calculado (+51%): calculado = promedio de 252 días × 4 · fuente data912,"8,000","12,055","Sugerido: 12,000 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
+VST,Volumen,Tu Vol. Alerta difiere del calculado (-66%): calculado = promedio de 252 días × 4 · fuente Yahoo,"800,000","272,966","Sugerido: 270,000 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
+CCL,Volumen,Tu Vol. Alerta difiere del calculado (-62%): calculado = promedio de 252 días × 4 · fuente Yahoo,"24,000","9,129","Sugerido: 9,100 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
+SYY,Volumen,Tu Vol. Alerta difiere del calculado (+441%): calculado = promedio de 252 días × 4 · fuente Yahoo,500,"2,706","Sugerido: 2,700 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
+IBKR,Volumen,"Tu Vol. Alerta difiere del calculado (-100%): calculado = promedio de 252 días × 4 · fuente Yahoo · parece un volumen de EE. UU., no de BYMA","16,000,000","7,840","Sugerido: 7,800 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
+FISV,Volumen,"Tu Vol. Alerta difiere del calculado (-100%): calculado = promedio de 252 días × 4 · fuente Yahoo · parece un volumen de EE. UU., no de BYMA","25,000,000","17,820","Sugerido: 18,000 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
+HAL,Volumen,Tu Vol. Alerta difiere del calculado (+88%): calculado = promedio de 252 días × 4 · fuente data912,"8,000","15,052","Sugerido: 15,000 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
+DOW,Volumen,Tu Vol. Alerta difiere del calculado (+110%): calculado = promedio de 252 días × 4 · fuente data912,"25,000","52,481","Sugerido: 52,000 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
+IFF,Volumen,Tu Vol. Alerta difiere del calculado (+62%): calculado = promedio de 252 días × 4 · fuente data912,"1,000","1,617","Sugerido: 1,600 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
+EFX,Volumen,Tu Vol. Alerta difiere del calculado (-59%): calculado = promedio de 252 días × 4 · fuente data912,"6,000","2,439","Sugerido: 2,400 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
+DECK,Volumen,Tu Vol. Alerta difiere del calculado (-51%): calculado = promedio de 252 días × 4 · fuente Yahoo,"55,000","27,215","Sugerido: 27,000 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
+BABA,Volumen,Tu Vol. Alerta difiere del calculado (+56%): calculado = promedio de 252 días × 4 · fuente data912,"100,000","155,912","Sugerido: 160,000 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
+NBIS,Volumen,"Tu Vol. Alerta difiere del calculado (-97%): calculado = promedio de 252 días × 4 · fuente Yahoo · parece un volumen de EE. UU., no de BYMA","40,000,000","1,024,025","Sugerido: 1,000,000 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
+ASML,Volumen,Tu Vol. Alerta difiere del calculado (+56%): calculado = promedio de 252 días × 4 · fuente Yahoo,"100,000","156,307","Sugerido: 160,000 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
+RKLB,Volumen,"Tu Vol. Alerta difiere del calculado (-99%): calculado = promedio de 252 días × 4 · fuente Yahoo · parece un volumen de EE. UU., no de BYMA","40,000,000","257,641","Sugerido: 260,000 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
+OKLO,Volumen,"Tu Vol. Alerta difiere del calculado (-98%): calculado = promedio de 252 días × 4 · fuente Yahoo · parece un volumen de EE. UU., no de BYMA","20,000,000","427,337","Sugerido: 430,000 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
+GARO,Volumen,Tu Vol. Alerta difiere del calculado (+116%): calculado = promedio de 252 días × 4 · fuente Yahoo,"50,000","107,983","Sugerido: 110,000 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
