@@ -1,84 +1,84 @@
 {
  "periodo_prueba": [
-  "2025-05-01",
-  "2026-11-27"
+  "2025-05-05",
+  "2026-12-01"
  ],
- "ic_medio": 0.0004,
- "icir": 0.0,
+ "ic_medio": 0.0145,
+ "icir": 0.15,
  "canasta": {
-  "periodos": 78,
-  "retorno_medio_pct": 1.47,
-  "universo_medio_pct": 0.5,
-  "exceso_pct": 0.97,
-  "periodos_que_gana_pct": 55.1
+  "periodos": 79,
+  "retorno_medio_pct": 1.18,
+  "universo_medio_pct": 0.54,
+  "exceso_pct": 0.64,
+  "periodos_que_gana_pct": 54.4
  },
- "fecha": "2026-12-07",
+ "fecha": "2026-12-08",
  "motor": "Qlib (Alpha158 + LightGBM)",
  "error_qlib": "",
  "tickers": 167,
  "horizonte_dias": 5,
  "tamano_canasta": 10,
- "dato_hasta": "2026-12-04",
+ "dato_hasta": "2026-12-08",
  "ranking_actual": [
   {
-   "simbolo": "SDA",
-   "puntaje": 0.9488
-  },
-  {
-   "simbolo": "MRNA",
-   "puntaje": 0.2137
-  },
-  {
-   "simbolo": "TWLO",
-   "puntaje": 0.1308
-  },
-  {
    "simbolo": "PANW",
-   "puntaje": 0.1192
+   "puntaje": 0.0181
   },
   {
-   "simbolo": "GLW",
-   "puntaje": 0.0572
+   "simbolo": "ARM",
+   "puntaje": 0.0174
   },
   {
-   "simbolo": "WDC",
-   "puntaje": 0.0542
+   "simbolo": "COIN",
+   "puntaje": 0.0174
   },
   {
-   "simbolo": "NOKA",
-   "puntaje": 0.0369
+   "simbolo": "LRCX",
+   "puntaje": 0.0174
   },
   {
-   "simbolo": "KLAC",
-   "puntaje": 0.03
-  },
-  {
-   "simbolo": "RKLB",
-   "puntaje": 0.0299
-  },
-  {
-   "simbolo": "RIOT",
-   "puntaje": 0.0299
-  },
-  {
-   "simbolo": "CRWD",
-   "puntaje": 0.0275
+   "simbolo": "DELL",
+   "puntaje": 0.0174
   },
   {
    "simbolo": "AMAT",
-   "puntaje": 0.0245
+   "puntaje": 0.0174
   },
   {
-   "simbolo": "CAT",
-   "puntaje": 0.0216
+   "simbolo": "INTC",
+   "puntaje": 0.0174
   },
   {
-   "simbolo": "MOS",
-   "puntaje": 0.0192
+   "simbolo": "MU",
+   "puntaje": 0.0174
   },
   {
-   "simbolo": "AMD",
-   "puntaje": 0.0162
+   "simbolo": "NOW",
+   "puntaje": 0.0174
+  },
+  {
+   "simbolo": "MRVL",
+   "puntaje": 0.0174
+  },
+  {
+   "simbolo": "HOOD",
+   "puntaje": 0.0174
+  },
+  {
+   "simbolo": "NVDA",
+   "puntaje": 0.0174
+  },
+  {
+   "simbolo": "TWLO",
+   "puntaje": 0.0174
+  },
+  {
+   "simbolo": "PCAR",
+   "puntaje": 0.0012
+  },
+  {
+   "simbolo": "UBER",
+   "puntaje": 0.0012
   }
  ],
  "nota": "Experimento de investigación con precios históricos de Yahoo: no es una recomendación; resultados pasados no garantizan resultados futuros."
