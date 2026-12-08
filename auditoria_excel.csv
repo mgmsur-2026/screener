@@ -1,18 +1,17 @@
 Símbolo,Tema,Detalle,Valor Excel,Valor calculado,Sugerencia,Prioridad
-UNH,Volumen,Sin datos de volumen en ninguna fuente (respuesta no es una lista),,,Revisa el código BYMA del ticker,Crítico
-UNP,Volumen,Sin datos de volumen en ninguna fuente (respuesta no es una lista),,,Revisa el código BYMA del ticker,Crítico
-DHR,Volumen,Sin datos de volumen en ninguna fuente (respuesta no es una lista),,,Revisa el código BYMA del ticker,Crítico
-ISRG,Volumen,Sin datos de volumen en ninguna fuente (respuesta no es una lista),,,Revisa el código BYMA del ticker,Crítico
-TJX,Volumen,Sin datos de volumen en ninguna fuente (respuesta no es una lista),,,Revisa el código BYMA del ticker,Crítico
-PSX,Volumen,Sin datos de volumen en ninguna fuente (respuesta no es una lista),,,Revisa el código BYMA del ticker,Crítico
-ORLY,Volumen,Sin datos de volumen en ninguna fuente (respuesta no es una lista),,,Revisa el código BYMA del ticker,Crítico
-BKR,Volumen,Sin datos de volumen en ninguna fuente (respuesta no es una lista),,,Revisa el código BYMA del ticker,Crítico
-XYZ,Volumen,Sin datos de volumen en ninguna fuente (respuesta no es una lista),,,Revisa el código BYMA del ticker,Crítico
-TWLO,Volumen,Sin datos de volumen en ninguna fuente (respuesta no es una lista),,,Revisa el código BYMA del ticker,Crítico
+UNH,Volumen,Sin datos de volumen en ninguna fuente (data912 no tiene historial de este ticker),,,Revisa el código BYMA del ticker,Crítico
+UNP,Volumen,Sin datos de volumen en ninguna fuente (data912 no tiene historial de este ticker),,,Revisa el código BYMA del ticker,Crítico
+DHR,Volumen,Sin datos de volumen en ninguna fuente (data912 no tiene historial de este ticker),,,Revisa el código BYMA del ticker,Crítico
+ISRG,Volumen,Sin datos de volumen en ninguna fuente (data912 no tiene historial de este ticker),,,Revisa el código BYMA del ticker,Crítico
+TJX,Volumen,Sin datos de volumen en ninguna fuente (data912 no tiene historial de este ticker),,,Revisa el código BYMA del ticker,Crítico
+PSX,Volumen,Sin datos de volumen en ninguna fuente (data912 no tiene historial de este ticker),,,Revisa el código BYMA del ticker,Crítico
+ORLY,Volumen,Sin datos de volumen en ninguna fuente (data912 no tiene historial de este ticker),,,Revisa el código BYMA del ticker,Crítico
+BKR,Volumen,Sin datos de volumen en ninguna fuente (data912 no tiene historial de este ticker),,,Revisa el código BYMA del ticker,Crítico
+XYZ,Volumen,Sin datos de volumen en ninguna fuente (data912 no tiene historial de este ticker),,,Revisa el código BYMA del ticker,Crítico
+TWLO,Volumen,Sin datos de volumen en ninguna fuente (data912 no tiene historial de este ticker),,,Revisa el código BYMA del ticker,Crítico
 SNA,Enlace,Sin enlace al gráfico de BYMA,,,,Crítico
-GARO,BYMA,No figura en el panel de especies de BYMA de data912,,,Verifica su código BYMA (agrega el correcto al final del enlace) o pásalo a NO OPERAR!,Crítico
-SDA,Volumen,Sin datos de volumen en ninguna fuente (respuesta no es una lista),,,Revisa el código BYMA del ticker,Crítico
-ARM,Volumen,Sin datos de volumen en ninguna fuente (respuesta no es una lista),,,Revisa el código BYMA del ticker,Crítico
+SDA,Volumen,Sin datos de volumen en ninguna fuente (data912 no tiene historial de este ticker),,,Revisa el código BYMA del ticker,Crítico
+ARM,Volumen,Sin datos de volumen en ninguna fuente (data912 no tiene historial de este ticker),,,Revisa el código BYMA del ticker,Crítico
 DIS,Enlace,El enlace usa otro código (DISN),DIS,DISN,Si DISN es el código BYMA correcto no hace falta cambiar nada: el sistema lo usa para el volumen,Aviso
 NVDA,Volumen,Tu Vol. Alerta difiere del calculado (+178%): calculado = promedio de 252 días × 4 · fuente data912,"1,000,000","2,780,963","Sugerido: 2,800,000 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
 AAPL,Volumen,Tu Vol. Alerta difiere del calculado (+109%): calculado = promedio de 252 días × 4 · fuente data912,"150,000","313,665","Sugerido: 310,000 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
@@ -104,4 +103,4 @@ NBIS,Volumen,"Tu Vol. Alerta difiere del calculado (-97%): calculado = promedio 
 ASML,Volumen,Tu Vol. Alerta difiere del calculado (+56%): calculado = promedio de 252 días × 4 · fuente Yahoo,"100,000","156,334","Sugerido: 160,000 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
 RKLB,Volumen,"Tu Vol. Alerta difiere del calculado (-99%): calculado = promedio de 252 días × 4 · fuente Yahoo · parece un volumen de EE. UU., no de BYMA","40,000,000","257,778","Sugerido: 260,000 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
 OKLO,Volumen,"Tu Vol. Alerta difiere del calculado (-98%): calculado = promedio de 252 días × 4 · fuente Yahoo · parece un volumen de EE. UU., no de BYMA","20,000,000","427,621","Sugerido: 430,000 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
-GARO,Volumen,Tu Vol. Alerta difiere del calculado (+116%): calculado = promedio de 252 días × 4 · fuente Yahoo,"50,000","107,970","Sugerido: 110,000 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
+GARO,Volumen,Tu Vol. Alerta difiere del calculado (+130%): calculado = promedio de 252 días × 4 · fuente data912 (desactualizado),"50,000","115,200","Sugerido: 120,000 (informativo: con vol_alerta_fuente=dinamico el Excel no cambia la alerta)",Ajuste
