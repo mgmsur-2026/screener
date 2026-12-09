@@ -12,7 +12,7 @@
   "exceso_pct": 0.64,
   "periodos_que_gana_pct": 54.4
  },
- "fecha": "2026-12-08",
+ "fecha": "2026-12-09",
  "motor": "Qlib (Alpha158 + LightGBM)",
  "error_qlib": "",
  "tickers": 167,
