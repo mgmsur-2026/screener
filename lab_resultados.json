@@ -1,16 +1,16 @@
 {
  "periodo_prueba": [
-  "2025-05-05",
-  "2026-12-01"
+  "2025-05-06",
+  "2026-12-02"
  ],
- "ic_medio": 0.0145,
- "icir": 0.15,
+ "ic_medio": 0.0049,
+ "icir": 0.04,
  "canasta": {
-  "periodos": 79,
-  "retorno_medio_pct": 1.18,
-  "universo_medio_pct": 0.54,
-  "exceso_pct": 0.64,
-  "periodos_que_gana_pct": 54.4
+  "periodos": 82,
+  "retorno_medio_pct": 1.43,
+  "universo_medio_pct": 0.5,
+  "exceso_pct": 0.93,
+  "periodos_que_gana_pct": 51.2
  },
  "fecha": "2026-12-09",
  "motor": "Qlib (Alpha158 + LightGBM)",
@@ -18,67 +18,67 @@
  "tickers": 167,
  "horizonte_dias": 5,
  "tamano_canasta": 10,
- "dato_hasta": "2026-12-08",
+ "dato_hasta": "2026-12-09",
  "ranking_actual": [
   {
-   "simbolo": "PANW",
-   "puntaje": 0.0181
-  },
-  {
-   "simbolo": "ARM",
-   "puntaje": 0.0174
-  },
-  {
-   "simbolo": "COIN",
-   "puntaje": 0.0174
-  },
-  {
-   "simbolo": "LRCX",
-   "puntaje": 0.0174
+   "simbolo": "SDA",
+   "puntaje": 0.1695
   },
   {
    "simbolo": "DELL",
-   "puntaje": 0.0174
+   "puntaje": 0.1184
   },
   {
-   "simbolo": "AMAT",
-   "puntaje": 0.0174
+   "simbolo": "MOS",
+   "puntaje": 0.1145
   },
   {
    "simbolo": "INTC",
-   "puntaje": 0.0174
+   "puntaje": 0.11
   },
   {
-   "simbolo": "MU",
-   "puntaje": 0.0174
+   "simbolo": "PANW",
+   "puntaje": 0.039
   },
   {
    "simbolo": "NOW",
-   "puntaje": 0.0174
+   "puntaje": 0.0348
   },
   {
    "simbolo": "MRVL",
-   "puntaje": 0.0174
+   "puntaje": 0.0285
   },
   {
-   "simbolo": "HOOD",
-   "puntaje": 0.0174
+   "simbolo": "MRNA",
+   "puntaje": 0.0271
   },
   {
-   "simbolo": "NVDA",
-   "puntaje": 0.0174
+   "simbolo": "BIIB",
+   "puntaje": 0.0074
   },
   {
-   "simbolo": "TWLO",
-   "puntaje": 0.0174
+   "simbolo": "IBM",
+   "puntaje": 0.0074
   },
   {
-   "simbolo": "PCAR",
-   "puntaje": 0.0012
+   "simbolo": "WDC",
+   "puntaje": 0.0074
   },
   {
-   "simbolo": "UBER",
-   "puntaje": 0.0012
+   "simbolo": "CSCO",
+   "puntaje": 0.0074
+  },
+  {
+   "simbolo": "CRWD",
+   "puntaje": 0.0074
+  },
+  {
+   "simbolo": "RKLB",
+   "puntaje": 0.0074
+  },
+  {
+   "simbolo": "ANET",
+   "puntaje": 0.0074
   }
  ],
  "nota": "Experimento de investigación con precios históricos de Yahoo: no es una recomendación; resultados pasados no garantizan resultados futuros."
