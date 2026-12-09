@@ -1,0 +1,39 @@
+name: Rendimiento histórico
+on:
+  schedule:
+    - cron: "0 12 * * 0"   # domingos 09:00 hora Argentina
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: screener-datos
+  cancel-in-progress: false
+jobs:
+  backtest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install yfinance pandas
+      - run: python backtest.py
+      - name: Guardar resultados
+        run: |
+          git config user.name "screener-bot"
+          git config user.email "bot@users.noreply.github.com"
+          ARCHIVOS="backtest_resumen.json backtest_eventos.csv"
+          tar cf /tmp/res.tar $ARCHIVOS
+          for i in 1 2 3 4 5; do
+            git rebase --abort 2>/dev/null || true
+            git fetch origin main
+            git reset --hard origin/main
+            tar xf /tmp/res.tar
+            git add $ARCHIVOS
+            if git diff --staged --quiet; then echo "Sin cambios"; exit 0; fi
+            git commit -m "Backtest $(date +%F)"
+            if git push origin HEAD:main; then exit 0; fi
+            echo "Reintento $i"; sleep $((i*5))
+          done
+          exit 1
