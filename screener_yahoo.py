@@ -22,7 +22,8 @@ P = {"meses_baja_min": 9, "caida_min_pct": 20, "piso_min_dias": 5, "piso_max_dia
      "meses_baja_multi": 4, "meses_baja_bonus": 6, "piso_factores_min": 3, "piso_vol_pct": 10,
      "fvg_baj_ruedas": 10, "fvg_baj_cerca_pct": 5, "pico_vol_x": 3, "minervini_rs_min": 70,
      "est_zigzag_pct": 5.0, "est_min_altos": 3, "est_tol_doble_pct": 3.0, "est_zona_pct": 1.5, "est_barrido_pct": 0.1,
-     "est_pierde_pct": 1.5, "est_impulso_min_pct": 2.0, "est_gatillo_vigencia": 5}
+     "est_pierde_pct": 1.5, "est_impulso_min_pct": 2.0, "est_gatillo_vigencia": 5,
+     "techo_cluster_pct": 1.5, "techo_cerca_pct": 5.0, "techo_toque_pct": 1.5}
 if os.path.exists("parametros.json"):
     with open("parametros.json", encoding="utf-8") as _f:
         P.update(json.load(_f))
@@ -418,6 +419,140 @@ def estructura(o, h, l, c):
         out["Est. estado"] = "Retroceso con gatillo vencido (el movimiento ya pasó)"
     return out
 
+# ---------------------------------------------------------------------------------------------
+# Fase 4: mapa de techos (resistencias por encima del precio) y lectura orientativa del más cercano.
+# Las lecturas (Alta / Media / Baja) suman puntos con reglas simples y visibles; NO son probabilidades.
+# ---------------------------------------------------------------------------------------------
+TECHO_COLS = ["Techos n", "Techos resumen", "Techo 1 nivel", "Techo 1 dist %", "Techo 1 motivo", "Techo 1 R/B",
+              "Techo 1 toques previos", "Techo 1 alcance", "Techo 1 rechazo", "Techo 1 retesteo", "Techo 1 ruptura",
+              "Techo 1 por qué", "Techo 2 nivel", "Techo 2 dist %", "Techo 2 motivo", "Techo 3 nivel", "Techo 3 dist %",
+              "Techo 3 motivo"]
+
+def _num(x):
+    try:
+        v = float(x)
+        return v if v == v else None
+    except (TypeError, ValueError):
+        return None
+
+def techos(o, h, l, c, v, s50, s200, r, meta, piso_low):
+    """Hasta 3 techos por encima del precio, con el motivo de cada uno (máximo previo, máximo de 52 semanas o de
+    2 años, medias de 50/150/200, resistencias de 1D/1W/1M, FVG bajista sin mitigar, objetivo de analistas).
+    Niveles a menos de techo_cluster_pct se agrupan (más motivos = más confluencia)."""
+    n = len(c)
+    px = c[-1]
+    out = {k: "" for k in TECHO_COLS}
+    out["Techos n"] = 0
+    out["Techos resumen"] = "Sin resistencias por encima (el precio está en máximos del período)"
+    cand = []
+    piv = zigzag(h, l, P["est_zigzag_pct"] / 100)
+    for _, p, t in piv:
+        if t == "H":
+            cand.append((p, "Máximo previo"))
+    hi52, hi2 = h[-252:].max(), h.max()
+    cand.append((hi52, "Máximo 52s"))
+    if hi2 > hi52 * 1.01:
+        cand.append((hi2, "Máximo 2 años"))
+    s150 = pd.Series(c).rolling(150).mean().values
+    for nom, s in (("SMA50", s50), ("SMA150", s150), ("SMA200", s200)):
+        if not np.isnan(s[-1]):
+            cand.append((s[-1], nom))
+    for k in ("Resist. 1D", "Resist. 1W", "Resist. 1M"):
+        cand.append((_num(r.get(k)), "Resistencia " + k[-2:]))
+    cand.append((_num(r.get("FVG baj. zona base")), "FVG bajista"))
+    cand.append((_num(meta.get("Objetivo USD")), "Objetivo analistas"))
+    cand = sorted((p, m) for p, m in cand if p and p > px * 1.002)
+    grupos = []
+    for p, m in cand:
+        if grupos and p <= grupos[-1][0][0] * (1 + P["techo_cluster_pct"] / 100):
+            grupos[-1].append((p, m))
+        else:
+            grupos.append([(p, m)])
+    tops = [(float(np.mean([p for p, _ in g])), list(dict.fromkeys(m for _, m in g))) for g in grupos][:3]
+    if not tops:
+        return out
+    out["Techos n"] = len(tops)
+    partes = []
+    for i, (nivel, mot) in enumerate(tops, 1):
+        dist = (nivel / px - 1) * 100
+        out[f"Techo {i} nivel"], out[f"Techo {i} dist %"], out[f"Techo {i} motivo"] = nivel, dist, " + ".join(mot)
+        partes.append(f"T{i} {nivel:.2f} (+{dist:.1f}%, {' + '.join(mot)})")
+    out["Techos resumen"] = " · ".join(partes)
+    # ---- lectura del techo más cercano ----
+    t1, mot1 = tops[0]
+    dist = (t1 / px - 1) * 100
+    tol = P["techo_toque_pct"] / 100
+    toques, ult = 0, -99
+    for j in range(max(0, n - 252), n):
+        if h[j] >= t1 * (1 - tol) and c[j] < t1 * (1 - tol / 3):
+            if j - ult > 5:
+                toques += 1
+            ult = j
+    stop = piso_low * (1 - P["stop_colchon_pct"] / 100)
+    out["Techo 1 toques previos"] = toques
+    out["Techo 1 R/B"] = (t1 - px) / (px - stop) if px > stop else ""
+    sube50 = n > 11 and s50[-1] > s50[-11]
+    ret20 = (px / c[-21] - 1) if n > 21 else 0
+    cmf = _num(r.get("CMF 20")) or 0
+    rsi_ = _num(r.get("RSI")) or 50
+    contrae = str(r.get("Base contracción", "")).startswith("Contrayendo")
+    seca = v[-10:].mean() < 0.8 * v[-50:].mean() if v[-50:].mean() else False
+    pico = str(r.get("Pico comp. nivel", ""))
+    min_et = str(r.get("Minervini etiqueta", ""))
+    L = lambda pts, a, b: "Alta" if pts >= a else "Media" if pts >= b else "Baja"
+    # alcance: ¿puede llegar?
+    pa, ra = 0, []
+    if dist <= P["techo_cerca_pct"]:
+        pa += 2; ra.append(f"cerca ({dist:.1f}%)")
+    elif dist <= 2 * P["techo_cerca_pct"]:
+        pa += 1; ra.append(f"a {dist:.1f}%")
+    if px > s50[-1] and sube50:
+        pa += 1; ra.append("sobre SMA50 en alza")
+    if ret20 > 0:
+        pa += 1; ra.append("momentum 20r positivo")
+    if cmf > 0:
+        pa += 1; ra.append("flujo CMF positivo")
+    # rechazo: ¿puede revertir?
+    pr, rr = 0, []
+    if rsi_ >= 70:
+        pr += 1; rr.append(f"RSI alto ({rsi_:.0f})")
+    if len(mot1) >= 2:
+        pr += 1; rr.append("varios motivos juntos")
+    if toques >= 2:
+        pr += 1; rr.append(f"{toques} rechazos previos")
+    if seca:
+        pr += 1; rr.append("volumen secándose")
+    if cmf < 0:
+        pr += 1; rr.append("flujo CMF negativo")
+    # retesteo: ¿lo toca más de una vez?
+    pt, rt = 0, []
+    if toques >= 1:
+        pt += 1; rt.append(f"{toques} toque(s) previo(s)")
+    if toques >= 2:
+        pt += 1
+    if dist <= P["techo_cerca_pct"] and contrae:
+        pt += 1; rt.append("base contrayendo cerca del nivel")
+    if len(mot1) >= 2:
+        pt += 1
+    # ruptura: ¿lo rompe y sigue?
+    pk, rk = 0, []
+    lows = [p for _, p, t in piv if t == "L"][-3:]
+    if len(lows) >= 2 and all(b > a for a, b in zip(lows, lows[1:])):
+        pk += 1; rk.append("mínimos crecientes")
+    if contrae:
+        pk += 1; rk.append("compresión previa")
+    if pico.startswith("≥") or pico[:1].isdigit() and not pico.startswith("<"):
+        pk += 1; rk.append("picos de compra")
+    if min_et.startswith(("Tendencia completa", "Giro temprano")):
+        pk += 1; rk.append("Minervini favorable")
+    if cmf > 0:
+        pk += 1; rk.append("flujo CMF positivo")
+    out.update({"Techo 1 alcance": L(pa, 4, 2), "Techo 1 rechazo": L(pr, 3, 2), "Techo 1 retesteo": L(pt, 3, 2),
+                "Techo 1 ruptura": L(pk, 4, 2),
+                "Techo 1 por qué": " | ".join(f"{k}: {', '.join(x) or 'sin factores a favor'}" for k, x in
+                                              (("Alcance", ra), ("Rechazo", rr), ("Retesteo", rt), ("Ruptura", rk)))})
+    return out
+
 def analizar(df, meta, bench=None, dolar=None, con_patrones=True):
     if df is None or df.empty or "Close" not in df:
         return None
@@ -540,6 +675,10 @@ def analizar(df, meta, bench=None, dolar=None, con_patrones=True):
             r.update(PT.patrones(df))
         except Exception as e:
             print(f"{meta['Yahoo']}: patrones ({e})")
+    try:
+        r.update(techos(o, h, l, c, v, s50, s200, r, meta, l[piso]))
+    except Exception as e:
+        print(f"{meta['Yahoo']}: techos ({e})")
     todas = all(conds)
     if todas and desc:
         senal = "CUMPLIÓ TODO · DESCARTADO"
