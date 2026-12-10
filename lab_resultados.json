@@ -12,7 +12,7 @@
   "exceso_pct": 0.93,
   "periodos_que_gana_pct": 51.2
  },
- "fecha": "2026-12-09",
+ "fecha": "2026-12-10",
  "motor": "Qlib (Alpha158 + LightGBM)",
  "error_qlib": "",
  "tickers": 167,
@@ -29,16 +29,12 @@
    "puntaje": 0.1184
   },
   {
-   "simbolo": "MOS",
-   "puntaje": 0.1145
-  },
-  {
    "simbolo": "INTC",
    "puntaje": 0.11
   },
   {
    "simbolo": "PANW",
-   "puntaje": 0.039
+   "puntaje": 0.0739
   },
   {
    "simbolo": "NOW",
@@ -51,6 +47,10 @@
   {
    "simbolo": "MRNA",
    "puntaje": 0.0271
+  },
+  {
+   "simbolo": "MOS",
+   "puntaje": 0.0166
   },
   {
    "simbolo": "BIIB",
