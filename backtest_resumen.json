@@ -3,20 +3,20 @@
  "tickers": 5,
  "referencia_SPY": {
   "h5": {
-   "n": 1250,
+   "n": 1249,
    "gana_pct": 57.2,
    "promedio_pct": 0.2,
    "mediana_pct": 0.34
   },
   "h10": {
-   "n": 1245,
+   "n": 1244,
    "gana_pct": 59.4,
    "promedio_pct": 0.41,
    "mediana_pct": 0.65
   },
   "h20": {
-   "n": 1235,
-   "gana_pct": 62.1,
+   "n": 1234,
+   "gana_pct": 62.2,
    "promedio_pct": 0.81,
    "mediana_pct": 1.38
   }
@@ -25,23 +25,23 @@
  "h5": {
   "n": 8,
   "gana_pct": 50.0,
-  "promedio_pct": 0.5,
+  "promedio_pct": 0.51,
   "mediana_pct": 0.03
  },
  "h10": {
   "n": 8,
   "gana_pct": 75.0,
-  "promedio_pct": 5.65,
+  "promedio_pct": 5.34,
   "mediana_pct": 2.83
  },
  "h20": {
   "n": 8,
   "gana_pct": 75.0,
-  "promedio_pct": 9.37,
+  "promedio_pct": 9.61,
   "mediana_pct": 4.7
  },
- "max_caida20_promedio_pct": -7.33,
- "max_alza20_promedio_pct": 19.26,
+ "max_caida20_promedio_pct": -7.4,
+ "max_alza20_promedio_pct": 19.22,
  "tocaron_el_piso_pct": 0.0,
  "por_escenario": {
   "A": {
@@ -65,8 +65,8 @@
   "E": {
    "n": 2,
    "gana_pct": 50.0,
-   "promedio_pct": 1.68,
-   "mediana_pct": 1.68
+   "promedio_pct": 0.44,
+   "mediana_pct": 0.44
   }
  }
 }
