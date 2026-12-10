@@ -1,13 +1,13 @@
 {
- "fecha": "2026-12-09",
+ "fecha": "2026-12-10",
  "total": {
-  "n": 169,
-  "sobre_sma50": 45.0,
-  "sobre_sma200": 50.3,
-  "alcistas": 33.7,
-  "suben_hoy": 49.1,
+  "n": 189,
+  "sobre_sma50": 41.3,
+  "sobre_sma200": 46.0,
+  "alcistas": 30.2,
+  "suben_hoy": 45.0,
   "maximos_52s": 14,
-  "minimos_52s": 6,
+  "minimos_52s": 8,
   "regimen": "Neutro"
  },
  "cedears": {
@@ -21,85 +21,92 @@
   "regimen": "Neutro"
  },
  "locales": {
-  "n": 2,
-  "sobre_sma50": 100.0,
-  "sobre_sma200": 50.0,
-  "alcistas": 50.0,
-  "suben_hoy": 0.0,
+  "n": 22,
+  "sobre_sma50": 18.2,
+  "sobre_sma200": 13.6,
+  "alcistas": 4.5,
+  "suben_hoy": 9.1,
   "maximos_52s": 0,
-  "minimos_52s": 0,
-  "regimen": "Fuerte"
+  "minimos_52s": 2,
+  "regimen": "Débil"
  },
  "sectores": [
   {
    "sector": "Consumer Defensive",
    "n": 13,
    "perf_1m_pct": 0.7,
-   "fr_3m_pct": null,
+   "fr_3m_pct": 13.8,
    "sobre_sma50": 92.3
   },
   {
    "sector": "Energy",
    "n": 8,
    "perf_1m_pct": -0.9,
-   "fr_3m_pct": null,
+   "fr_3m_pct": -3.2,
    "sobre_sma50": 0.0
   },
   {
    "sector": "Industrials",
    "n": 17,
    "perf_1m_pct": -2.0,
-   "fr_3m_pct": null,
+   "fr_3m_pct": 3.1,
    "sobre_sma50": 52.9
   },
   {
    "sector": "Healthcare",
    "n": 19,
    "perf_1m_pct": -2.3,
-   "fr_3m_pct": null,
+   "fr_3m_pct": 17.7,
    "sobre_sma50": 63.2
   },
   {
    "sector": "Communication Services",
    "n": 8,
    "perf_1m_pct": -2.5,
-   "fr_3m_pct": null,
+   "fr_3m_pct": -6.8,
    "sobre_sma50": 37.5
   },
   {
    "sector": "Basic Materials",
    "n": 10,
    "perf_1m_pct": -2.9,
-   "fr_3m_pct": null,
+   "fr_3m_pct": 5.6,
    "sobre_sma50": 70.0
   },
   {
    "sector": "Financial Services",
    "n": 22,
    "perf_1m_pct": -4.0,
-   "fr_3m_pct": null,
+   "fr_3m_pct": -1.2,
    "sobre_sma50": 36.4
   },
   {
    "sector": "Technology",
    "n": 43,
    "perf_1m_pct": -4.1,
-   "fr_3m_pct": null,
+   "fr_3m_pct": -7.3,
    "sobre_sma50": 30.2
   },
   {
    "sector": "Consumer Cyclical",
    "n": 20,
    "perf_1m_pct": -7.9,
-   "fr_3m_pct": null,
+   "fr_3m_pct": 2.6,
    "sobre_sma50": 40.0
   },
   {
    "sector": "Utilities",
    "n": 4,
    "perf_1m_pct": -9.7,
-   "fr_3m_pct": null,
+   "fr_3m_pct": -13.1,
    "sobre_sma50": 25.0
+  },
+  {
+   "sector": "Finanzas (bancos)",
+   "n": 5,
+   "perf_1m_pct": -11.8,
+   "fr_3m_pct": null,
+   "sobre_sma50": 0.0
   }
  ]
 }
