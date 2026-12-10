@@ -3,82 +3,82 @@
   "2025-05-06",
   "2026-12-02"
  ],
- "ic_medio": 0.0049,
- "icir": 0.04,
+ "ic_medio": -0.0277,
+ "icir": -0.18,
  "canasta": {
   "periodos": 82,
-  "retorno_medio_pct": 1.43,
-  "universo_medio_pct": 0.5,
-  "exceso_pct": 0.93,
+  "retorno_medio_pct": 0.87,
+  "universo_medio_pct": 0.48,
+  "exceso_pct": 0.39,
   "periodos_que_gana_pct": 51.2
  },
  "fecha": "2026-12-10",
  "motor": "Qlib (Alpha158 + LightGBM)",
  "error_qlib": "",
- "tickers": 167,
+ "tickers": 187,
  "horizonte_dias": 5,
  "tamano_canasta": 10,
  "dato_hasta": "2026-12-09",
  "ranking_actual": [
   {
+   "simbolo": "TSLA",
+   "puntaje": 0.0082
+  },
+  {
+   "simbolo": "CRM",
+   "puntaje": 0.0082
+  },
+  {
    "simbolo": "SDA",
-   "puntaje": 0.1695
+   "puntaje": 0.0054
   },
   {
-   "simbolo": "DELL",
-   "puntaje": 0.1184
+   "simbolo": "BX",
+   "puntaje": 0.0012
   },
   {
-   "simbolo": "INTC",
-   "puntaje": 0.11
+   "simbolo": "ADBE",
+   "puntaje": 0.0012
   },
   {
-   "simbolo": "PANW",
-   "puntaje": 0.0739
+   "simbolo": "BNY",
+   "puntaje": 0.0012
   },
   {
-   "simbolo": "NOW",
-   "puntaje": 0.0348
+   "simbolo": "EFX",
+   "puntaje": 0.0012
   },
   {
-   "simbolo": "MRVL",
-   "puntaje": 0.0285
+   "simbolo": "USB",
+   "puntaje": 0.0012
   },
   {
-   "simbolo": "MRNA",
-   "puntaje": 0.0271
-  },
-  {
-   "simbolo": "MOS",
-   "puntaje": 0.0166
-  },
-  {
-   "simbolo": "BIIB",
-   "puntaje": 0.0074
-  },
-  {
-   "simbolo": "IBM",
-   "puntaje": 0.0074
-  },
-  {
-   "simbolo": "WDC",
-   "puntaje": 0.0074
-  },
-  {
-   "simbolo": "CSCO",
-   "puntaje": 0.0074
+   "simbolo": "SYY",
+   "puntaje": 0.0012
   },
   {
    "simbolo": "CRWD",
-   "puntaje": 0.0074
+   "puntaje": -0.0011
   },
   {
-   "simbolo": "RKLB",
-   "puntaje": 0.0074
+   "simbolo": "FSLR",
+   "puntaje": -0.0011
   },
   {
-   "simbolo": "ANET",
-   "puntaje": 0.0074
+   "simbolo": "ISRG",
+   "puntaje": -0.0011
+  },
+  {
+   "simbolo": "MRNA",
+   "puntaje": -0.0011
+  },
+  {
+   "simbolo": "MSFT",
+   "puntaje": -0.0011
+  },
+  {
+   "simbolo": "HSY",
+   "puntaje": -0.0011
   }
  ],
  "nota": "Experimento de investigación con precios históricos de Yahoo: no es una recomendación; resultados pasados no garantizan resultados futuros."
