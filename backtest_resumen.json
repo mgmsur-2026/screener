@@ -4,8 +4,8 @@
  "referencia_SPY": {
   "h5": {
    "n": 1249,
-   "gana_pct": 57.3,
-   "promedio_pct": 0.21,
+   "gana_pct": 57.2,
+   "promedio_pct": 0.2,
    "mediana_pct": 0.34
   },
   "h10": {
@@ -25,23 +25,23 @@
  "h5": {
   "n": 8,
   "gana_pct": 50.0,
-  "promedio_pct": 0.54,
+  "promedio_pct": 0.5,
   "mediana_pct": 0.03
  },
  "h10": {
   "n": 8,
   "gana_pct": 75.0,
-  "promedio_pct": 5.54,
+  "promedio_pct": 5.65,
   "mediana_pct": 2.83
  },
  "h20": {
   "n": 8,
   "gana_pct": 75.0,
-  "promedio_pct": 9.46,
+  "promedio_pct": 9.37,
   "mediana_pct": 4.7
  },
- "max_caida20_promedio_pct": -7.4,
- "max_alza20_promedio_pct": 19.06,
+ "max_caida20_promedio_pct": -7.33,
+ "max_alza20_promedio_pct": 19.26,
  "tocaron_el_piso_pct": 0.0,
  "por_escenario": {
   "A": {
@@ -65,8 +65,8 @@
   "E": {
    "n": 2,
    "gana_pct": 50.0,
-   "promedio_pct": 1.25,
-   "mediana_pct": 1.25
+   "promedio_pct": 1.68,
+   "mediana_pct": 1.68
   }
  }
 }
