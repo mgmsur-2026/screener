@@ -1,10 +1,10 @@
 {
  "periodo_prueba": [
   "2025-05-06",
-  "2026-12-02"
+  "2026-12-03"
  ],
- "ic_medio": -0.0277,
- "icir": -0.18,
+ "ic_medio": -0.027,
+ "icir": -0.17,
  "canasta": {
   "periodos": 82,
   "retorno_medio_pct": 0.87,
@@ -18,67 +18,67 @@
  "tickers": 187,
  "horizonte_dias": 5,
  "tamano_canasta": 10,
- "dato_hasta": "2026-12-09",
+ "dato_hasta": "2026-12-10",
  "ranking_actual": [
   {
-   "simbolo": "TSLA",
-   "puntaje": 0.0082
+   "simbolo": "GLW",
+   "puntaje": 0.0859
   },
   {
-   "simbolo": "CRM",
-   "puntaje": 0.0082
+   "simbolo": "INTC",
+   "puntaje": 0.0849
   },
   {
-   "simbolo": "SDA",
-   "puntaje": 0.0054
+   "simbolo": "YPFD",
+   "puntaje": 0.0516
   },
   {
-   "simbolo": "BX",
-   "puntaje": 0.0012
+   "simbolo": "PANW",
+   "puntaje": 0.0256
   },
   {
-   "simbolo": "ADBE",
-   "puntaje": 0.0012
+   "simbolo": "TGNO4",
+   "puntaje": 0.0253
   },
   {
-   "simbolo": "BNY",
-   "puntaje": 0.0012
+   "simbolo": "SUPV",
+   "puntaje": 0.0253
   },
   {
-   "simbolo": "EFX",
-   "puntaje": 0.0012
+   "simbolo": "EDN",
+   "puntaje": 0.0253
   },
   {
-   "simbolo": "USB",
-   "puntaje": 0.0012
+   "simbolo": "GGAL",
+   "puntaje": 0.0253
   },
   {
-   "simbolo": "SYY",
-   "puntaje": 0.0012
+   "simbolo": "SWKS",
+   "puntaje": 0.0223
   },
   {
-   "simbolo": "CRWD",
-   "puntaje": -0.0011
+   "simbolo": "DELL",
+   "puntaje": 0.0212
   },
   {
-   "simbolo": "FSLR",
-   "puntaje": -0.0011
+   "simbolo": "KLAC",
+   "puntaje": 0.0212
   },
   {
-   "simbolo": "ISRG",
-   "puntaje": -0.0011
+   "simbolo": "RKLB",
+   "puntaje": 0.0212
   },
   {
-   "simbolo": "MRNA",
-   "puntaje": -0.0011
+   "simbolo": "FCX",
+   "puntaje": 0.0212
   },
   {
-   "simbolo": "MSFT",
-   "puntaje": -0.0011
+   "simbolo": "HOOD",
+   "puntaje": 0.0212
   },
   {
-   "simbolo": "HSY",
-   "puntaje": -0.0011
+   "simbolo": "FISV",
+   "puntaje": 0.0212
   }
  ],
  "nota": "Experimento de investigación con precios históricos de Yahoo: no es una recomendación; resultados pasados no garantizan resultados futuros."
