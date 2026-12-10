@@ -2,10 +2,10 @@
  "fecha": "2026-12-10",
  "total": {
   "n": 189,
-  "sobre_sma50": 41.3,
+  "sobre_sma50": 41.8,
   "sobre_sma200": 46.0,
   "alcistas": 30.2,
-  "suben_hoy": 45.0,
+  "suben_hoy": 53.4,
   "maximos_52s": 14,
   "minimos_52s": 8,
   "regimen": "Neutro"
@@ -22,10 +22,10 @@
  },
  "locales": {
   "n": 22,
-  "sobre_sma50": 18.2,
+  "sobre_sma50": 22.7,
   "sobre_sma200": 13.6,
   "alcistas": 4.5,
-  "suben_hoy": 9.1,
+  "suben_hoy": 81.8,
   "maximos_52s": 0,
   "minimos_52s": 2,
   "regimen": "Débil"
@@ -88,6 +88,13 @@
    "sobre_sma50": 30.2
   },
   {
+   "sector": "Finanzas (bancos)",
+   "n": 5,
+   "perf_1m_pct": -7.2,
+   "fr_3m_pct": null,
+   "sobre_sma50": 0.0
+  },
+  {
    "sector": "Consumer Cyclical",
    "n": 20,
    "perf_1m_pct": -7.9,
@@ -100,13 +107,6 @@
    "perf_1m_pct": -9.7,
    "fr_3m_pct": -13.1,
    "sobre_sma50": 25.0
-  },
-  {
-   "sector": "Finanzas (bancos)",
-   "n": 5,
-   "perf_1m_pct": -11.8,
-   "fr_3m_pct": null,
-   "sobre_sma50": 0.0
   }
  ]
 }
