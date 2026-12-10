@@ -3,20 +3,20 @@
  "tickers": 5,
  "referencia_SPY": {
   "h5": {
-   "n": 1249,
+   "n": 1250,
    "gana_pct": 57.2,
    "promedio_pct": 0.2,
    "mediana_pct": 0.34
   },
   "h10": {
-   "n": 1244,
-   "gana_pct": 59.5,
+   "n": 1245,
+   "gana_pct": 59.4,
    "promedio_pct": 0.41,
    "mediana_pct": 0.65
   },
   "h20": {
-   "n": 1234,
-   "gana_pct": 62.2,
+   "n": 1235,
+   "gana_pct": 62.1,
    "promedio_pct": 0.81,
    "mediana_pct": 1.38
   }
