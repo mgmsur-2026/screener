@@ -32,6 +32,20 @@
  },
  "sectores": [
   {
+   "sector": "ARG · Materiales",
+   "n": 3,
+   "perf_1m_pct": 7.9,
+   "fr_3m_pct": null,
+   "sobre_sma50": 66.7
+  },
+  {
+   "sector": "ARG · Energía",
+   "n": 5,
+   "perf_1m_pct": 2.2,
+   "fr_3m_pct": null,
+   "sobre_sma50": 0.0
+  },
+  {
    "sector": "Consumer Defensive",
    "n": 13,
    "perf_1m_pct": 0.7,
@@ -74,6 +88,13 @@
    "sobre_sma50": 70.0
   },
   {
+   "sector": "ARG · Finanzas",
+   "n": 6,
+   "perf_1m_pct": -3.6,
+   "fr_3m_pct": null,
+   "sobre_sma50": 16.7
+  },
+  {
    "sector": "Financial Services",
    "n": 22,
    "perf_1m_pct": -4.0,
@@ -86,13 +107,6 @@
    "perf_1m_pct": -4.1,
    "fr_3m_pct": -7.3,
    "sobre_sma50": 30.2
-  },
-  {
-   "sector": "Finanzas (bancos)",
-   "n": 5,
-   "perf_1m_pct": -7.2,
-   "fr_3m_pct": null,
-   "sobre_sma50": 0.0
   },
   {
    "sector": "Consumer Cyclical",
