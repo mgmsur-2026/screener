@@ -1,42 +1,42 @@
 {
- "fecha": "2026-12-11",
+ "fecha": "2026-12-12",
  "total": {
   "n": 189,
-  "sobre_sma50": 28.6,
-  "sobre_sma200": 41.3,
-  "alcistas": 20.1,
-  "suben_hoy": 11.1,
-  "maximos_52s": 14,
-  "minimos_52s": 8,
+  "sobre_sma50": 31.2,
+  "sobre_sma200": 42.3,
+  "alcistas": 23.3,
+  "suben_hoy": 51.3,
+  "maximos_52s": 6,
+  "minimos_52s": 10,
   "regimen": "Débil"
  },
  "cedears": {
   "n": 167,
-  "sobre_sma50": 29.3,
-  "sobre_sma200": 44.9,
-  "alcistas": 22.2,
-  "suben_hoy": 4.8,
-  "maximos_52s": 14,
-  "minimos_52s": 6,
+  "sobre_sma50": 31.7,
+  "sobre_sma200": 45.5,
+  "alcistas": 25.1,
+  "suben_hoy": 49.1,
+  "maximos_52s": 6,
+  "minimos_52s": 9,
   "regimen": "Débil"
  },
  "locales": {
   "n": 22,
-  "sobre_sma50": 22.7,
-  "sobre_sma200": 13.6,
-  "alcistas": 4.5,
-  "suben_hoy": 59.1,
+  "sobre_sma50": 27.3,
+  "sobre_sma200": 18.2,
+  "alcistas": 9.1,
+  "suben_hoy": 68.2,
   "maximos_52s": 0,
-  "minimos_52s": 2,
+  "minimos_52s": 1,
   "regimen": "Débil"
  },
  "sectores": [
   {
    "sector": "ARG · Materiales",
    "n": 3,
-   "perf_1m_pct": 7.5,
+   "perf_1m_pct": 9.1,
    "fr_3m_pct": null,
-   "sobre_sma50": 66.7
+   "sobre_sma50": 100.0
   },
   {
    "sector": "ARG · Energía",
@@ -46,80 +46,80 @@
    "sobre_sma50": 0.0
   },
   {
-   "sector": "Consumer Defensive",
-   "n": 13,
-   "perf_1m_pct": -1.0,
-   "fr_3m_pct": 15.3,
-   "sobre_sma50": 69.2
-  },
-  {
    "sector": "ARG · Finanzas",
    "n": 6,
-   "perf_1m_pct": -1.4,
+   "perf_1m_pct": -0.4,
    "fr_3m_pct": null,
    "sobre_sma50": 16.7
   },
   {
-   "sector": "Energy",
-   "n": 8,
-   "perf_1m_pct": -3.3,
-   "fr_3m_pct": -2.0,
-   "sobre_sma50": 0.0
-  },
-  {
-   "sector": "Communication Services",
-   "n": 8,
-   "perf_1m_pct": -3.7,
-   "fr_3m_pct": -5.5,
-   "sobre_sma50": 25.0
+   "sector": "Consumer Defensive",
+   "n": 13,
+   "perf_1m_pct": -2.1,
+   "fr_3m_pct": 12.6,
+   "sobre_sma50": 61.5
   },
   {
    "sector": "Healthcare",
    "n": 19,
-   "perf_1m_pct": -4.4,
-   "fr_3m_pct": 18.4,
+   "perf_1m_pct": -4.6,
+   "fr_3m_pct": 16.0,
    "sobre_sma50": 36.8
+  },
+  {
+   "sector": "Communication Services",
+   "n": 8,
+   "perf_1m_pct": -5.3,
+   "fr_3m_pct": -7.3,
+   "sobre_sma50": 50.0
   },
   {
    "sector": "Industrials",
    "n": 17,
-   "perf_1m_pct": -5.8,
-   "fr_3m_pct": 2.7,
-   "sobre_sma50": 35.3
+   "perf_1m_pct": -5.5,
+   "fr_3m_pct": 4.0,
+   "sobre_sma50": 47.1
+  },
+  {
+   "sector": "Consumer Cyclical",
+   "n": 20,
+   "perf_1m_pct": -5.6,
+   "fr_3m_pct": 4.6,
+   "sobre_sma50": 35.0
   },
   {
    "sector": "Basic Materials",
    "n": 10,
-   "perf_1m_pct": -6.4,
-   "fr_3m_pct": 5.0,
+   "perf_1m_pct": -6.9,
+   "fr_3m_pct": 5.4,
    "sobre_sma50": 40.0
   },
   {
    "sector": "Financial Services",
    "n": 22,
-   "perf_1m_pct": -7.5,
-   "fr_3m_pct": -1.5,
-   "sobre_sma50": 27.3
+   "perf_1m_pct": -9.4,
+   "fr_3m_pct": -2.9,
+   "sobre_sma50": 22.7
+  },
+  {
+   "sector": "Energy",
+   "n": 8,
+   "perf_1m_pct": -9.8,
+   "fr_3m_pct": -5.6,
+   "sobre_sma50": 0.0
   },
   {
    "sector": "Technology",
    "n": 43,
-   "perf_1m_pct": -7.8,
-   "fr_3m_pct": -8.9,
-   "sobre_sma50": 16.3
-  },
-  {
-   "sector": "Consumer Cyclical",
-   "n": 20,
-   "perf_1m_pct": -7.9,
-   "fr_3m_pct": 4.3,
-   "sobre_sma50": 35.0
+   "perf_1m_pct": -10.4,
+   "fr_3m_pct": -7.6,
+   "sobre_sma50": 20.9
   },
   {
    "sector": "Utilities",
    "n": 4,
-   "perf_1m_pct": -10.9,
-   "fr_3m_pct": -11.7,
+   "perf_1m_pct": -15.1,
+   "fr_3m_pct": -12.0,
    "sobre_sma50": 0.0
   }
  ]
