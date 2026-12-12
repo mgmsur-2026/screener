@@ -1,84 +1,84 @@
 {
  "periodo_prueba": [
-  "2025-05-06",
-  "2026-12-03"
+  "2025-05-07",
+  "2026-12-04"
  ],
- "ic_medio": -0.0038,
- "icir": -0.02,
+ "ic_medio": -0.0017,
+ "icir": -0.01,
  "canasta": {
   "periodos": 82,
-  "retorno_medio_pct": 1.36,
-  "universo_medio_pct": 0.48,
-  "exceso_pct": 0.88,
-  "periodos_que_gana_pct": 54.9
+  "retorno_medio_pct": 1.73,
+  "universo_medio_pct": 0.56,
+  "exceso_pct": 1.17,
+  "periodos_que_gana_pct": 45.1
  },
- "fecha": "2026-12-10",
+ "fecha": "2026-12-12",
  "motor": "Qlib (Alpha158 + LightGBM)",
  "error_qlib": "",
  "tickers": 187,
  "horizonte_dias": 5,
  "tamano_canasta": 10,
- "dato_hasta": "2026-12-10",
+ "dato_hasta": "2026-12-11",
  "ranking_actual": [
   {
-   "simbolo": "EDN",
-   "puntaje": 0.2311
-  },
-  {
    "simbolo": "OKLO",
-   "puntaje": 0.2294
-  },
-  {
-   "simbolo": "GGAL",
-   "puntaje": 0.2266
+   "puntaje": 0.236
   },
   {
    "simbolo": "YPFD",
-   "puntaje": 0.1921
+   "puntaje": 0.1681
   },
   {
    "simbolo": "TGNO4",
-   "puntaje": 0.1824
-  },
-  {
-   "simbolo": "INTC",
-   "puntaje": 0.1152
+   "puntaje": 0.1646
   },
   {
    "simbolo": "SUPV",
-   "puntaje": 0.1137
-  },
-  {
-   "simbolo": "NBIS",
-   "puntaje": 0.1043
+   "puntaje": 0.134
   },
   {
    "simbolo": "BBAR",
-   "puntaje": 0.104
+   "puntaje": 0.1165
+  },
+  {
+   "simbolo": "EDN",
+   "puntaje": 0.1122
+  },
+  {
+   "simbolo": "RIOT",
+   "puntaje": 0.103
   },
   {
    "simbolo": "LEDE",
-   "puntaje": 0.0949
+   "puntaje": 0.0908
   },
   {
-   "simbolo": "BYMA",
-   "puntaje": 0.0673
+   "simbolo": "NOW",
+   "puntaje": 0.0862
   },
   {
-   "simbolo": "ALUA",
-   "puntaje": 0.0633
+   "simbolo": "TWLO",
+   "puntaje": 0.0797
+  },
+  {
+   "simbolo": "WDC",
+   "puntaje": 0.0786
   },
   {
    "simbolo": "METR",
-   "puntaje": 0.054
+   "puntaje": 0.0642
   },
   {
-   "simbolo": "CEPU",
-   "puntaje": 0.0496
+   "simbolo": "TECO2",
+   "puntaje": 0.0579
   },
   {
-   "simbolo": "IRSA",
-   "puntaje": 0.0496
+   "simbolo": "TGSU2",
+   "puntaje": 0.0575
+  },
+  {
+   "simbolo": "LOMA",
+   "puntaje": 0.0557
   }
  ],
  "nota": "Experimento de investigación con precios históricos de Yahoo: no es una recomendación; resultados pasados no garantizan resultados futuros."
