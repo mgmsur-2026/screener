@@ -18,7 +18,20 @@
    "ret20_neto_pct": 13.06,
    "positivos20_pct": 66.7,
    "exceso_vs_base20_pct": 11.47,
-   "exceso_misma_semana20_pct": 10.64,
+   "exceso_misma_semana20_pct": 12.01,
+   "por_pais": {
+    "USA": {
+     "eventos": 6,
+     "exceso_pct": 12.01,
+     "t": null
+    }
+   },
+   "exceso_por_anio_pct": {
+    "2022": -7.46,
+    "2023": 27.82,
+    "2024": 1.91,
+    "2026": -5.87
+   },
    "semanas_con_eventos": 6,
    "t_exceso": null,
    "t_exceso_ingenuo": null,
@@ -39,15 +52,33 @@
    "ret20_neto_pct": 3.08,
    "positivos20_pct": 61.1,
    "exceso_vs_base20_pct": 1.49,
-   "exceso_misma_semana20_pct": 3.53,
+   "exceso_misma_semana20_pct": 4.31,
+   "por_pais": {
+    "USA": {
+     "eventos": 18,
+     "exceso_pct": 4.31,
+     "t": 1.16
+    }
+   },
+   "exceso_por_anio_pct": {
+    "2019": -8.32,
+    "2020": 6.13,
+    "2021": 6.43,
+    "2022": -1.32,
+    "2023": 21.71,
+    "2024": 1.87,
+    "2025": -5.34,
+    "2026": -5.19
+   },
    "semanas_con_eventos": 18,
-   "t_exceso": 0.94,
+   "t_exceso": 1.16,
    "t_exceso_ingenuo": 0.36,
    "max_alza20_medio_pct": 12.0,
    "max_caida20_medio_pct": -7.1,
    "bajo_piso_pct": 0.0,
    "primera_mitad_ret20_pct": -1.27,
    "segunda_mitad_ret20_pct": 8.43,
+   "p_ajustado": 1.0,
    "lectura": "muestra insuficiente (menos de 30 eventos o 8 semanas distintas): no concluyente"
   },
   "C. Cumple 5 o más de 7 condiciones": {
@@ -60,15 +91,38 @@
    "ret20_neto_pct": 1.31,
    "positivos20_pct": 53.7,
    "exceso_vs_base20_pct": -0.28,
-   "exceso_misma_semana20_pct": -0.1,
+   "exceso_misma_semana20_pct": 0.4,
+   "por_pais": {
+    "ARG": {
+     "eventos": 50,
+     "exceso_pct": -1.1,
+     "t": -0.35
+    },
+    "USA": {
+     "eventos": 1311,
+     "exceso_pct": 0.46,
+     "t": 1.2
+    }
+   },
+   "exceso_por_anio_pct": {
+    "2019": -1.14,
+    "2020": 1.75,
+    "2021": -0.68,
+    "2022": -0.06,
+    "2023": 0.5,
+    "2024": 0.43,
+    "2025": 1.04,
+    "2026": -0.39
+   },
    "semanas_con_eventos": 303,
-   "t_exceso": 0.36,
+   "t_exceso": 0.93,
    "t_exceso_ingenuo": -0.75,
    "max_alza20_medio_pct": 9.7,
    "max_caida20_medio_pct": -7.1,
    "bajo_piso_pct": 4.6,
    "primera_mitad_ret20_pct": 1.56,
    "segunda_mitad_ret20_pct": 2.07,
+   "p_ajustado": 1.0,
    "lectura": "no se distingue de la línea base (diferencia dentro del azar)"
   },
   "D. Cumple 5 o más de 7 y piso multi-factor": {
@@ -81,15 +135,38 @@
    "ret20_neto_pct": 0.62,
    "positivos20_pct": 52.2,
    "exceso_vs_base20_pct": -0.97,
-   "exceso_misma_semana20_pct": -0.57,
+   "exceso_misma_semana20_pct": 0.12,
+   "por_pais": {
+    "ARG": {
+     "eventos": 29,
+     "exceso_pct": -1.97,
+     "t": -1.18
+    },
+    "USA": {
+     "eventos": 864,
+     "exceso_pct": 0.19,
+     "t": 0.77
+    }
+   },
+   "exceso_por_anio_pct": {
+    "2019": -2.15,
+    "2020": 2.02,
+    "2021": -1.64,
+    "2022": 0.43,
+    "2023": 0.02,
+    "2024": -1.23,
+    "2025": 2.05,
+    "2026": -1.08
+   },
    "semanas_con_eventos": 268,
-   "t_exceso": -0.06,
+   "t_exceso": 0.64,
    "t_exceso_ingenuo": -2.21,
    "max_alza20_medio_pct": 9.2,
    "max_caida20_medio_pct": -7.3,
    "bajo_piso_pct": 4.4,
    "primera_mitad_ret20_pct": 1.14,
    "segunda_mitad_ret20_pct": 1.11,
+   "p_ajustado": 1.0,
    "lectura": "no se distingue de la línea base (diferencia dentro del azar)"
   },
   "E. Piso multi-factor sin tendencia rota": {
@@ -102,15 +179,38 @@
    "ret20_neto_pct": 1.71,
    "positivos20_pct": 54.0,
    "exceso_vs_base20_pct": 0.12,
-   "exceso_misma_semana20_pct": -0.02,
+   "exceso_misma_semana20_pct": 0.33,
+   "por_pais": {
+    "ARG": {
+     "eventos": 324,
+     "exceso_pct": 0.0,
+     "t": -0.24
+    },
+    "USA": {
+     "eventos": 2301,
+     "exceso_pct": 0.37,
+     "t": 0.09
+    }
+   },
+   "exceso_por_anio_pct": {
+    "2019": -1.48,
+    "2020": 1.25,
+    "2021": 1.05,
+    "2022": 0.4,
+    "2023": 0.12,
+    "2024": -0.63,
+    "2025": 0.67,
+    "2026": 0.39
+   },
    "semanas_con_eventos": 345,
-   "t_exceso": 0.4,
+   "t_exceso": 0.75,
    "t_exceso_ingenuo": 0.46,
    "max_alza20_medio_pct": 10.1,
    "max_caida20_medio_pct": -7.3,
    "bajo_piso_pct": 2.7,
    "primera_mitad_ret20_pct": 2.91,
    "segunda_mitad_ret20_pct": 1.53,
+   "p_ajustado": 1.0,
    "lectura": "no se distingue de la línea base (diferencia dentro del azar)"
   },
   "F. Estructura completa (quiebre + polaridad + gatillo)": {
@@ -123,15 +223,38 @@
    "ret20_neto_pct": 2.05,
    "positivos20_pct": 53.4,
    "exceso_vs_base20_pct": 0.46,
-   "exceso_misma_semana20_pct": 0.44,
+   "exceso_misma_semana20_pct": -0.07,
+   "por_pais": {
+    "ARG": {
+     "eventos": 195,
+     "exceso_pct": 0.22,
+     "t": 0.41
+    },
+    "USA": {
+     "eventos": 755,
+     "exceso_pct": -0.15,
+     "t": -0.02
+    }
+   },
+   "exceso_por_anio_pct": {
+    "2019": -1.79,
+    "2020": -0.82,
+    "2021": 1.04,
+    "2022": -0.33,
+    "2023": 0.6,
+    "2024": -0.12,
+    "2025": 0.06,
+    "2026": -0.54
+   },
    "semanas_con_eventos": 314,
-   "t_exceso": 1.13,
+   "t_exceso": 0.08,
    "t_exceso_ingenuo": 1.04,
    "max_alza20_medio_pct": 10.6,
    "max_caida20_medio_pct": -7.8,
    "bajo_piso_pct": 3.4,
    "primera_mitad_ret20_pct": 2.13,
    "segunda_mitad_ret20_pct": 2.96,
+   "p_ajustado": 1.0,
    "lectura": "no se distingue de la línea base (diferencia dentro del azar)"
   },
   "G. CHoCH confirmado y retroceso a la zona": {
@@ -144,15 +267,38 @@
    "ret20_neto_pct": 2.11,
    "positivos20_pct": 54.8,
    "exceso_vs_base20_pct": 0.52,
-   "exceso_misma_semana20_pct": 0.33,
+   "exceso_misma_semana20_pct": -0.16,
+   "por_pais": {
+    "ARG": {
+     "eventos": 459,
+     "exceso_pct": -0.25,
+     "t": -0.71
+    },
+    "USA": {
+     "eventos": 2132,
+     "exceso_pct": -0.14,
+     "t": -0.32
+    }
+   },
+   "exceso_por_anio_pct": {
+    "2019": -1.85,
+    "2020": -0.35,
+    "2021": 0.29,
+    "2022": -0.02,
+    "2023": 1.11,
+    "2024": 0.2,
+    "2025": -1.39,
+    "2026": -0.53
+   },
    "semanas_con_eventos": 359,
-   "t_exceso": 0.59,
+   "t_exceso": -1.01,
    "t_exceso_ingenuo": 1.87,
    "max_alza20_medio_pct": 11.1,
    "max_caida20_medio_pct": -8.0,
    "bajo_piso_pct": 3.3,
    "primera_mitad_ret20_pct": 2.51,
    "segunda_mitad_ret20_pct": 2.7,
+   "p_ajustado": 1.0,
    "lectura": "no se distingue de la línea base (diferencia dentro del azar)"
   },
   "H. Cumple la condición «Baja previa» (sin mirar las otras)": {
@@ -165,15 +311,38 @@
    "ret20_neto_pct": 1.91,
    "positivos20_pct": 55.6,
    "exceso_vs_base20_pct": 0.32,
-   "exceso_misma_semana20_pct": -0.23,
+   "exceso_misma_semana20_pct": 0.41,
+   "por_pais": {
+    "ARG": {
+     "eventos": 48,
+     "exceso_pct": -0.86,
+     "t": -0.55
+    },
+    "USA": {
+     "eventos": 2732,
+     "exceso_pct": 0.44,
+     "t": 1.1
+    }
+   },
+   "exceso_por_anio_pct": {
+    "2019": -0.86,
+    "2020": 0.93,
+    "2021": 3.97,
+    "2022": 0.34,
+    "2023": 0.69,
+    "2024": -0.77,
+    "2025": 0.73,
+    "2026": -0.53
+   },
    "semanas_con_eventos": 333,
-   "t_exceso": 0.49,
+   "t_exceso": 1.06,
    "t_exceso_ingenuo": 1.2,
    "max_alza20_medio_pct": 10.3,
    "max_caida20_medio_pct": -7.4,
    "bajo_piso_pct": 17.1,
    "primera_mitad_ret20_pct": 3.33,
    "segunda_mitad_ret20_pct": 1.51,
+   "p_ajustado": 1.0,
    "lectura": "no se distingue de la línea base (diferencia dentro del azar)"
   },
   "I. Cumple la condición «Piso» (sin mirar las otras)": {
@@ -186,16 +355,39 @@
    "ret20_neto_pct": 1.64,
    "positivos20_pct": 56.8,
    "exceso_vs_base20_pct": 0.05,
-   "exceso_misma_semana20_pct": -0.49,
+   "exceso_misma_semana20_pct": -0.08,
+   "por_pais": {
+    "ARG": {
+     "eventos": 168,
+     "exceso_pct": -0.16,
+     "t": -0.52
+    },
+    "USA": {
+     "eventos": 3064,
+     "exceso_pct": -0.08,
+     "t": -0.99
+    }
+   },
+   "exceso_por_anio_pct": {
+    "2019": 0.04,
+    "2020": -0.18,
+    "2021": 0.79,
+    "2022": 0.08,
+    "2023": 0.41,
+    "2024": -0.19,
+    "2025": -0.32,
+    "2026": -0.78
+   },
    "semanas_con_eventos": 315,
-   "t_exceso": -2.25,
+   "t_exceso": -1.57,
    "t_exceso_ingenuo": 0.24,
    "max_alza20_medio_pct": 10.1,
    "max_caida20_medio_pct": -7.4,
    "bajo_piso_pct": 13.2,
    "primera_mitad_ret20_pct": 2.53,
    "segunda_mitad_ret20_pct": 1.76,
-   "lectura": "difiere de la línea base; confirmar que se repite en ambas mitades"
+   "p_ajustado": 1.0,
+   "lectura": "no se distingue de la línea base (diferencia dentro del azar)"
   },
   "J. Cumple la condición «Liquidez» (sin mirar las otras)": {
    "eventos": 15020,
@@ -207,15 +399,38 @@
    "ret20_neto_pct": 1.27,
    "positivos20_pct": 55.1,
    "exceso_vs_base20_pct": -0.32,
-   "exceso_misma_semana20_pct": -0.34,
+   "exceso_misma_semana20_pct": -0.01,
+   "por_pais": {
+    "ARG": {
+     "eventos": 768,
+     "exceso_pct": -0.02,
+     "t": 0.12
+    },
+    "USA": {
+     "eventos": 14252,
+     "exceso_pct": -0.01,
+     "t": 0.97
+    }
+   },
+   "exceso_por_anio_pct": {
+    "2019": 0.08,
+    "2020": -0.06,
+    "2021": -0.01,
+    "2022": -0.1,
+    "2023": -0.08,
+    "2024": 0.03,
+    "2025": 0.16,
+    "2026": -0.02
+   },
    "semanas_con_eventos": 318,
-   "t_exceso": 1.54,
+   "t_exceso": 0.32,
    "t_exceso_ingenuo": -3.22,
    "max_alza20_medio_pct": 9.0,
    "max_caida20_medio_pct": -6.8,
    "bajo_piso_pct": 5.2,
    "primera_mitad_ret20_pct": 1.63,
    "segunda_mitad_ret20_pct": 1.91,
+   "p_ajustado": 1.0,
    "lectura": "no se distingue de la línea base (diferencia dentro del azar)"
   },
   "K. Cumple la condición «Agotamiento de baja» (sin mirar las otras)": {
@@ -228,16 +443,39 @@
    "ret20_neto_pct": 2.2,
    "positivos20_pct": 56.1,
    "exceso_vs_base20_pct": 0.61,
-   "exceso_misma_semana20_pct": 0.59,
+   "exceso_misma_semana20_pct": 0.1,
+   "por_pais": {
+    "ARG": {
+     "eventos": 1339,
+     "exceso_pct": 0.05,
+     "t": -0.06
+    },
+    "USA": {
+     "eventos": 5017,
+     "exceso_pct": 0.12,
+     "t": -0.02
+    }
+   },
+   "exceso_por_anio_pct": {
+    "2019": -0.23,
+    "2020": -0.26,
+    "2021": -0.17,
+    "2022": -0.12,
+    "2023": -0.14,
+    "2024": 0.74,
+    "2025": 0.62,
+    "2026": -0.01
+   },
    "semanas_con_eventos": 363,
-   "t_exceso": 2.43,
+   "t_exceso": 0.55,
    "t_exceso_ingenuo": 3.51,
    "max_alza20_medio_pct": 10.7,
    "max_caida20_medio_pct": -7.5,
    "bajo_piso_pct": 3.3,
    "primera_mitad_ret20_pct": 2.64,
    "segunda_mitad_ret20_pct": 2.76,
-   "lectura": "difiere de la línea base; confirmar que se repite en ambas mitades"
+   "p_ajustado": 1.0,
+   "lectura": "no se distingue de la línea base (diferencia dentro del azar)"
   },
   "L. Cumple la condición «Ruptura del máximo» (sin mirar las otras)": {
    "eventos": 13147,
@@ -249,15 +487,38 @@
    "ret20_neto_pct": 1.38,
    "positivos20_pct": 55.0,
    "exceso_vs_base20_pct": -0.21,
-   "exceso_misma_semana20_pct": 0.08,
+   "exceso_misma_semana20_pct": 0.05,
+   "por_pais": {
+    "ARG": {
+     "eventos": 1474,
+     "exceso_pct": 0.02,
+     "t": 0.35
+    },
+    "USA": {
+     "eventos": 11673,
+     "exceso_pct": 0.05,
+     "t": -0.43
+    }
+   },
+   "exceso_por_anio_pct": {
+    "2019": -0.1,
+    "2020": 0.03,
+    "2021": 0.09,
+    "2022": 0.04,
+    "2023": -0.16,
+    "2024": -0.03,
+    "2025": 0.36,
+    "2026": 0.08
+   },
    "semanas_con_eventos": 366,
-   "t_exceso": 1.03,
+   "t_exceso": 0.19,
    "t_exceso_ingenuo": -1.9,
    "max_alza20_medio_pct": 9.1,
    "max_caida20_medio_pct": -6.9,
    "bajo_piso_pct": 2.5,
    "primera_mitad_ret20_pct": 1.62,
    "segunda_mitad_ret20_pct": 2.14,
+   "p_ajustado": 1.0,
    "lectura": "no se distingue de la línea base (diferencia dentro del azar)"
   },
   "M. Cumple la condición «Volumen de compra» (sin mirar las otras)": {
@@ -270,16 +531,39 @@
    "ret20_neto_pct": 4.19,
    "positivos20_pct": 61.5,
    "exceso_vs_base20_pct": 2.6,
-   "exceso_misma_semana20_pct": 2.53,
+   "exceso_misma_semana20_pct": 1.37,
+   "por_pais": {
+    "ARG": {
+     "eventos": 174,
+     "exceso_pct": 0.4,
+     "t": 0.3
+    },
+    "USA": {
+     "eventos": 446,
+     "exceso_pct": 1.75,
+     "t": 1.85
+    }
+   },
+   "exceso_por_anio_pct": {
+    "2019": 1.35,
+    "2020": 1.79,
+    "2021": 1.69,
+    "2022": -1.23,
+    "2023": 2.68,
+    "2024": 2.2,
+    "2025": -2.23,
+    "2026": 4.75
+   },
    "semanas_con_eventos": 267,
-   "t_exceso": 2.76,
+   "t_exceso": 1.25,
    "t_exceso_ingenuo": 3.78,
    "max_alza20_medio_pct": 13.9,
    "max_caida20_medio_pct": -7.5,
    "bajo_piso_pct": 5.8,
    "primera_mitad_ret20_pct": 5.06,
    "segunda_mitad_ret20_pct": 4.32,
-   "lectura": "difiere de la línea base; confirmar que se repite en ambas mitades"
+   "p_ajustado": 1.0,
+   "lectura": "no se distingue de la línea base (diferencia dentro del azar)"
   },
   "N. Cumple la condición «FVG» (sin mirar las otras)": {
    "eventos": 9335,
@@ -291,18 +575,393 @@
    "ret20_neto_pct": 1.71,
    "positivos20_pct": 55.4,
    "exceso_vs_base20_pct": 0.12,
-   "exceso_misma_semana20_pct": 0.34,
+   "exceso_misma_semana20_pct": 0.23,
+   "por_pais": {
+    "ARG": {
+     "eventos": 1125,
+     "exceso_pct": 0.17,
+     "t": -0.69
+    },
+    "USA": {
+     "eventos": 8210,
+     "exceso_pct": 0.24,
+     "t": 1.79
+    }
+   },
+   "exceso_por_anio_pct": {
+    "2019": 0.22,
+    "2020": 0.38,
+    "2021": 0.11,
+    "2022": 0.04,
+    "2023": 0.14,
+    "2024": 0.3,
+    "2025": 0.74,
+    "2026": -0.06
+   },
    "semanas_con_eventos": 367,
-   "t_exceso": 2.14,
+   "t_exceso": 1.19,
    "t_exceso_ingenuo": 0.85,
    "max_alza20_medio_pct": 9.8,
    "max_caida20_medio_pct": -7.2,
    "bajo_piso_pct": 1.9,
    "primera_mitad_ret20_pct": 1.97,
    "segunda_mitad_ret20_pct": 2.45,
-   "lectura": "difiere de la línea base; confirmar que se repite en ambas mitades"
+   "p_ajustado": 1.0,
+   "lectura": "no se distingue de la línea base (diferencia dentro del azar)"
+  },
+  "O. Tendencia alcista completa (estado ALCISTA y Minervini 7/7)": {
+   "eventos": 5654,
+   "especies": 188,
+   "ret5_medio_pct": 0.58,
+   "ret10_medio_pct": 1.2,
+   "ret20_medio_pct": 2.29,
+   "ret20_mediana_pct": 1.1,
+   "ret20_neto_pct": 1.79,
+   "positivos20_pct": 55.5,
+   "exceso_vs_base20_pct": 0.2,
+   "exceso_misma_semana20_pct": 0.09,
+   "por_pais": {
+    "ARG": {
+     "eventos": 1003,
+     "exceso_pct": -0.1,
+     "t": -0.71
+    },
+    "USA": {
+     "eventos": 4651,
+     "exceso_pct": 0.13,
+     "t": 1.05
+    }
+   },
+   "exceso_por_anio_pct": {
+    "2019": 0.19,
+    "2020": 0.29,
+    "2021": -0.46,
+    "2022": 0.82,
+    "2023": -0.34,
+    "2024": 0.31,
+    "2025": 0.4,
+    "2026": 0.14
+   },
+   "semanas_con_eventos": 363,
+   "t_exceso": 0.44,
+   "t_exceso_ingenuo": 1.19,
+   "max_alza20_medio_pct": 9.7,
+   "max_caida20_medio_pct": -7.0,
+   "bajo_piso_pct": 0.1,
+   "primera_mitad_ret20_pct": 2.32,
+   "segunda_mitad_ret20_pct": 2.27,
+   "p_ajustado": 1.0,
+   "lectura": "no se distingue de la línea base (diferencia dentro del azar)"
+  },
+  "P. Modo continuación (ALCISTA, Minervini 6 o más de 7, flujo CMF positivo, sin FVG bajista)": {
+   "eventos": 5083,
+   "especies": 188,
+   "ret5_medio_pct": 0.55,
+   "ret10_medio_pct": 1.03,
+   "ret20_medio_pct": 2.17,
+   "ret20_mediana_pct": 1.28,
+   "ret20_neto_pct": 1.67,
+   "positivos20_pct": 56.4,
+   "exceso_vs_base20_pct": 0.08,
+   "exceso_misma_semana20_pct": 0.13,
+   "por_pais": {
+    "ARG": {
+     "eventos": 851,
+     "exceso_pct": -0.64,
+     "t": -1.82
+    },
+    "USA": {
+     "eventos": 4232,
+     "exceso_pct": 0.29,
+     "t": 0.59
+    }
+   },
+   "exceso_por_anio_pct": {
+    "2019": -0.2,
+    "2020": 0.6,
+    "2021": -0.37,
+    "2022": 0.49,
+    "2023": -0.66,
+    "2024": 0.26,
+    "2025": 0.52,
+    "2026": 0.66
+   },
+   "semanas_con_eventos": 361,
+   "t_exceso": -0.02,
+   "t_exceso_ingenuo": 0.49,
+   "max_alza20_medio_pct": 9.3,
+   "max_caida20_medio_pct": -6.8,
+   "bajo_piso_pct": 0.2,
+   "primera_mitad_ret20_pct": 2.14,
+   "segunda_mitad_ret20_pct": 2.21,
+   "p_ajustado": 1.0,
+   "lectura": "no se distingue de la línea base (diferencia dentro del azar)"
+  },
+  "Q. Giro temprano (Minervini sin tendencia completa)": {
+   "eventos": 4499,
+   "especies": 188,
+   "ret5_medio_pct": 0.36,
+   "ret10_medio_pct": 0.86,
+   "ret20_medio_pct": 1.35,
+   "ret20_mediana_pct": 0.82,
+   "ret20_neto_pct": 0.85,
+   "positivos20_pct": 54.4,
+   "exceso_vs_base20_pct": -0.74,
+   "exceso_misma_semana20_pct": -0.14,
+   "por_pais": {
+    "ARG": {
+     "eventos": 319,
+     "exceso_pct": -0.54,
+     "t": -0.96
+    },
+    "USA": {
+     "eventos": 4180,
+     "exceso_pct": -0.11,
+     "t": -1.19
+    }
+   },
+   "exceso_por_anio_pct": {
+    "2019": -0.33,
+    "2020": -0.54,
+    "2021": 0.88,
+    "2022": -0.33,
+    "2023": -0.34,
+    "2024": -0.2,
+    "2025": 0.07,
+    "2026": 0.07
+   },
+   "semanas_con_eventos": 359,
+   "t_exceso": -1.02,
+   "t_exceso_ingenuo": -4.03,
+   "max_alza20_medio_pct": 8.5,
+   "max_caida20_medio_pct": -6.6,
+   "bajo_piso_pct": 1.6,
+   "primera_mitad_ret20_pct": 0.91,
+   "segunda_mitad_ret20_pct": 1.78,
+   "p_ajustado": 1.0,
+   "lectura": "no se distingue de la línea base (diferencia dentro del azar)"
+  },
+  "R. Cumple 5 o más de 7 y sin FVG bajista reciente": {
+   "eventos": 1208,
+   "especies": 164,
+   "ret5_medio_pct": 0.38,
+   "ret10_medio_pct": 0.74,
+   "ret20_medio_pct": 1.52,
+   "ret20_mediana_pct": 0.69,
+   "ret20_neto_pct": 1.02,
+   "positivos20_pct": 53.0,
+   "exceso_vs_base20_pct": -0.57,
+   "exceso_misma_semana20_pct": 0.15,
+   "por_pais": {
+    "ARG": {
+     "eventos": 43,
+     "exceso_pct": -0.89,
+     "t": -0.02
+    },
+    "USA": {
+     "eventos": 1165,
+     "exceso_pct": 0.19,
+     "t": 0.59
+    }
+   },
+   "exceso_por_anio_pct": {
+    "2019": -1.05,
+    "2020": 1.79,
+    "2021": -0.37,
+    "2022": -0.01,
+    "2023": -0.02,
+    "2024": 0.31,
+    "2025": 0.25,
+    "2026": -0.45
+   },
+   "semanas_con_eventos": 296,
+   "t_exceso": 0.45,
+   "t_exceso_ingenuo": -1.51,
+   "max_alza20_medio_pct": 9.5,
+   "max_caida20_medio_pct": -7.2,
+   "bajo_piso_pct": 3.6,
+   "primera_mitad_ret20_pct": 1.61,
+   "segunda_mitad_ret20_pct": 1.43,
+   "p_ajustado": 1.0,
+   "lectura": "no se distingue de la línea base (diferencia dentro del azar)"
+  },
+  "S. Piso multi-factor y sin FVG bajista reciente": {
+   "eventos": 2789,
+   "especies": 171,
+   "ret5_medio_pct": 0.44,
+   "ret10_medio_pct": 1.06,
+   "ret20_medio_pct": 2.26,
+   "ret20_mediana_pct": 1.12,
+   "ret20_neto_pct": 1.76,
+   "positivos20_pct": 54.8,
+   "exceso_vs_base20_pct": 0.17,
+   "exceso_misma_semana20_pct": 0.15,
+   "por_pais": {
+    "ARG": {
+     "eventos": 331,
+     "exceso_pct": -0.03,
+     "t": -0.75
+    },
+    "USA": {
+     "eventos": 2458,
+     "exceso_pct": 0.18,
+     "t": 0.56
+    }
+   },
+   "exceso_por_anio_pct": {
+    "2019": -1.4,
+    "2020": 0.66,
+    "2021": 0.56,
+    "2022": 0.33,
+    "2023": 0.15,
+    "2024": -0.83,
+    "2025": -0.06,
+    "2026": 0.56
+   },
+   "semanas_con_eventos": 344,
+   "t_exceso": 0.18,
+   "t_exceso_ingenuo": 0.64,
+   "max_alza20_medio_pct": 10.3,
+   "max_caida20_medio_pct": -7.5,
+   "bajo_piso_pct": 6.3,
+   "primera_mitad_ret20_pct": 3.3,
+   "segunda_mitad_ret20_pct": 1.23,
+   "p_ajustado": 1.0,
+   "lectura": "no se distingue de la línea base (diferencia dentro del azar)"
+  },
+  "T. Volumen de compra 4x con tendencia completa": {
+   "eventos": 258,
+   "especies": 107,
+   "ret5_medio_pct": 1.17,
+   "ret10_medio_pct": 2.05,
+   "ret20_medio_pct": 4.75,
+   "ret20_mediana_pct": 3.29,
+   "ret20_neto_pct": 4.25,
+   "positivos20_pct": 59.3,
+   "exceso_vs_base20_pct": 2.66,
+   "exceso_misma_semana20_pct": 1.37,
+   "por_pais": {
+    "ARG": {
+     "eventos": 96,
+     "exceso_pct": 1.0,
+     "t": 0.83
+    },
+    "USA": {
+     "eventos": 162,
+     "exceso_pct": 1.59,
+     "t": 1.43
+    }
+   },
+   "exceso_por_anio_pct": {
+    "2019": 0.14,
+    "2020": 1.76,
+    "2021": 1.65,
+    "2022": 0.09,
+    "2023": 0.41,
+    "2024": 1.33,
+    "2025": -2.95,
+    "2026": 7.07
+   },
+   "semanas_con_eventos": 161,
+   "t_exceso": 1.35,
+   "t_exceso_ingenuo": 2.69,
+   "max_alza20_medio_pct": 13.2,
+   "max_caida20_medio_pct": -7.3,
+   "bajo_piso_pct": 0.0,
+   "primera_mitad_ret20_pct": 4.24,
+   "segunda_mitad_ret20_pct": 5.25,
+   "p_ajustado": 1.0,
+   "lectura": "no se distingue de la línea base (diferencia dentro del azar)"
+  },
+  "U. Volumen de compra 4x con tendencia débil o rota": {
+   "eventos": 97,
+   "especies": 69,
+   "ret5_medio_pct": 0.83,
+   "ret10_medio_pct": 1.51,
+   "ret20_medio_pct": 3.74,
+   "ret20_mediana_pct": 3.25,
+   "ret20_neto_pct": 3.24,
+   "positivos20_pct": 61.9,
+   "exceso_vs_base20_pct": 1.65,
+   "exceso_misma_semana20_pct": 1.22,
+   "por_pais": {
+    "ARG": {
+     "eventos": 14,
+     "exceso_pct": 3.34,
+     "t": 0.85
+    },
+    "USA": {
+     "eventos": 83,
+     "exceso_pct": 0.86,
+     "t": 0.83
+    }
+   },
+   "exceso_por_anio_pct": {
+    "2019": 0.6,
+    "2020": -2.13,
+    "2021": 8.27,
+    "2022": 1.37,
+    "2023": 6.0,
+    "2024": -2.12,
+    "2025": -1.8,
+    "2026": 1.77
+   },
+   "semanas_con_eventos": 83,
+   "t_exceso": 1.07,
+   "t_exceso_ingenuo": 1.07,
+   "max_alza20_medio_pct": 14.6,
+   "max_caida20_medio_pct": -8.8,
+   "bajo_piso_pct": 28.9,
+   "primera_mitad_ret20_pct": 5.94,
+   "segunda_mitad_ret20_pct": 1.58,
+   "p_ajustado": 1.0,
+   "lectura": "no se distingue de la línea base (diferencia dentro del azar)"
+  },
+  "V. Solo estado ALCISTA (referencia de tendencia)": {
+   "eventos": 8014,
+   "especies": 188,
+   "ret5_medio_pct": 0.55,
+   "ret10_medio_pct": 1.01,
+   "ret20_medio_pct": 2.01,
+   "ret20_mediana_pct": 1.05,
+   "ret20_neto_pct": 1.51,
+   "positivos20_pct": 55.6,
+   "exceso_vs_base20_pct": -0.08,
+   "exceso_misma_semana20_pct": -0.03,
+   "por_pais": {
+    "ARG": {
+     "eventos": 1176,
+     "exceso_pct": -0.47,
+     "t": -2.4
+    },
+    "USA": {
+     "eventos": 6838,
+     "exceso_pct": 0.04,
+     "t": 0.83
+    }
+   },
+   "exceso_por_anio_pct": {
+    "2019": -0.19,
+    "2020": 0.13,
+    "2021": -0.3,
+    "2022": 0.56,
+    "2023": -0.64,
+    "2024": 0.17,
+    "2025": 0.18,
+    "2026": -0.02
+   },
+   "semanas_con_eventos": 364,
+   "t_exceso": -0.04,
+   "t_exceso_ingenuo": -0.54,
+   "max_alza20_medio_pct": 9.1,
+   "max_caida20_medio_pct": -6.8,
+   "bajo_piso_pct": 0.3,
+   "primera_mitad_ret20_pct": 2.02,
+   "segunda_mitad_ret20_pct": 2.01,
+   "p_ajustado": 1.0,
+   "lectura": "no se distingue de la línea base (diferencia dentro del azar)"
   }
  },
- "fecha": "2026-12-12",
+ "fecha": "2026-12-13",
  "nota": "Análisis de datos con precios históricos de Yahoo; no es una recomendación. La línea base es el promedio de todas las ruedas analizadas. El exceso se mide contra el promedio de la misma semana (quita el efecto del mercado) y la prueba estadística usa un dato por semana. La lista actual no incluye empresas que dejaron de cotizar (sesgo de supervivencia). Resultados pasados no garantizan resultados futuros."
 }
