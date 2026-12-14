@@ -1,0 +1,221 @@
+{
+ "fecha": "2026-12-14",
+ "especies": 189,
+ "cobertura_volumen": {
+  "data912": 109,
+  "Yahoo .BA (respaldo)": 68,
+  "Sin datos": 12
+ },
+ "criticos": 15,
+ "chequeos": [
+  {
+   "chequeo": "Volumen BYMA con escala de EE. UU. (descartado)",
+   "severidad": "Crítico",
+   "cantidad": 0,
+   "especies": [],
+   "recomendacion": "Revisar el código BYMA y la fuente de esas especies: el dato parecía del mercado de EE. UU. y no se usó ni se guardó."
+  },
+  {
+   "chequeo": "Sin volumen BYMA en ninguna fuente",
+   "severidad": "Crítico",
+   "cantidad": 12,
+   "especies": [
+    "UNH",
+    "UNP",
+    "DHR",
+    "ISRG",
+    "TJX",
+    "PSX",
+    "ORLY",
+    "BKR",
+    "XYZ",
+    "TWLO",
+    "SDA",
+    "ARM"
+   ],
+   "recomendacion": "No tienen alerta de volumen BYMA. El historial propio se arma solo con el panel y servirá a partir de 20 días de datos."
+  },
+  {
+   "chequeo": "Precio en pesos que no coincide con el de BYMA",
+   "severidad": "Crítico",
+   "cantidad": 3,
+   "especies": [
+    "CVS",
+    "BX",
+    "BKR"
+   ],
+   "recomendacion": "Revisar el ratio y el dólar. Si el ratio inferido es correcto, copiarlo de ajustes_sugeridos.csv a ajustes.csv."
+  },
+  {
+   "chequeo": "Ratios corregidos automáticamente con el precio de BYMA",
+   "severidad": "Aviso",
+   "cantidad": 85,
+   "especies": [
+    "NVDA",
+    "MSFT",
+    "AMZN",
+    "GOOGL",
+    "META",
+    "AVGO",
+    "LLY",
+    "BRKB",
+    "JPM",
+    "AMD",
+    "V",
+    "XOM",
+    "JNJ",
+    "MA",
+    "CVX"
+   ],
+   "recomendacion": "El ratio estimado con el precio del Excel no coincidía con el precio real de BYMA; quedó guardado en ratios_verificados.csv."
+  },
+  {
+   "chequeo": "Ratios aún estimados con el precio del Excel (sin verificar con BYMA)",
+   "severidad": "Aviso",
+   "cantidad": 82,
+   "especies": [
+    "AAPL",
+    "TSLA",
+    "WMT",
+    "MU",
+    "ABBV",
+    "COST",
+    "PLTR",
+    "KO",
+    "MRK",
+    "BA.C",
+    "INTC",
+    "TXN",
+    "NFLX",
+    "WFC",
+    "TMO"
+   ],
+   "recomendacion": "Pueden saltar de un día a otro si el precio del Excel está viejo. Cargar el ratio en ajustes.csv (Símbolo, Ratio, valor) lo fija."
+  },
+  {
+   "chequeo": "Análisis de EE. UU. y de BYMA que no coinciden",
+   "severidad": "Aviso",
+   "cantidad": 50,
+   "especies": [
+    "AAPL",
+    "MSFT",
+    "AMZN",
+    "GOOGL",
+    "AVGO",
+    "TSLA",
+    "LLY",
+    "WMT",
+    "AMD",
+    "XOM",
+    "ABBV",
+    "PLTR",
+    "MRK",
+    "INTC",
+    "CAT"
+   ],
+   "recomendacion": "Comparar con el gráfico del CEDEAR en BYMA: la diferencia suele venir del dólar, de la liquidez local o del volumen."
+  },
+  {
+   "chequeo": "CEDEARs sin precio de BYMA para verificar",
+   "severidad": "Aviso",
+   "cantidad": 0,
+   "especies": [],
+   "recomendacion": "No se pudo contrastar el precio en pesos con el panel de BYMA."
+  },
+  {
+   "chequeo": "Sin serie BYMA con precios para el análisis nativo",
+   "severidad": "Aviso",
+   "cantidad": 30,
+   "especies": [
+    "UNH",
+    "MS",
+    "DELL",
+    "CRWD",
+    "GEV",
+    "ANET",
+    "LIN",
+    "KLAC",
+    "UNP",
+    "NEE",
+    "WELL",
+    "COP",
+    "SNDK",
+    "DHR",
+    "ISRG"
+   ],
+   "recomendacion": "Se analizan solo con el activo de EE. UU. El historial propio de precios se completa con cada corrida."
+  },
+  {
+   "chequeo": "Volumen BYMA desactualizado (más de 4 días)",
+   "severidad": "Aviso",
+   "cantidad": 0,
+   "especies": [],
+   "recomendacion": "Especies sin operaciones recientes en BYMA o fuente atrasada."
+  },
+  {
+   "chequeo": "Cubiertos solo con historial propio (menos de 12 meses)",
+   "severidad": "Aviso",
+   "cantidad": 0,
+   "especies": [],
+   "recomendacion": "El promedio mejora con los días: es menos confiable que uno de 252 ruedas."
+  },
+  {
+   "chequeo": "Vol. Alerta del Excel con escala de EE. UU.",
+   "severidad": "Aviso",
+   "cantidad": 30,
+   "especies": [
+    "NVDA",
+    "MSFT",
+    "AMZN",
+    "GOOGL",
+    "MS",
+    "DELL",
+    "CRWD",
+    "GEV",
+    "ANET",
+    "LIN",
+    "KLAC",
+    "DIS",
+    "NEE",
+    "WELL",
+    "COP"
+   ],
+   "recomendacion": "El sistema usa su cálculo propio; conviene corregir o vaciar esa columna del Excel (ver vol_alerta_sugerido.csv)."
+  },
+  {
+   "chequeo": "Alertas de volumen BYMA hoy",
+   "severidad": "Info",
+   "cantidad": 4,
+   "especies": [
+    "AMGN",
+    "TRVV",
+    "AIG",
+    "IBKR"
+   ],
+   "recomendacion": "Radar de atención; no es una señal de compra."
+  },
+  {
+   "chequeo": "Alertas de volumen BYMA en las últimas 60 ruedas que hoy ya no figuran",
+   "severidad": "Info",
+   "cantidad": 104,
+   "especies": [
+    "NVDA",
+    "GOOGL",
+    "META",
+    "AVGO",
+    "TSLA",
+    "LLY",
+    "WMT",
+    "MU",
+    "JPM",
+    "ABBV",
+    "CSCO",
+    "ORCL",
+    "PG",
+    "BA.C",
+    "HD"
+   ],
+   "recomendacion": "Mirar las fechas en la columna «Alertas BYMA 60r (fechas)» y compararlas con el gráfico."
+  }
+ ]
+}
