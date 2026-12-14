@@ -1,16 +1,16 @@
 {
  "periodo_prueba": [
-  "2025-05-07",
-  "2026-12-04"
+  "2025-05-09",
+  "2026-12-07"
  ],
- "ic_medio": -0.0017,
- "icir": -0.01,
+ "ic_medio": -0.0006,
+ "icir": -0.0,
  "canasta": {
   "periodos": 82,
-  "retorno_medio_pct": 1.73,
-  "universo_medio_pct": 0.56,
-  "exceso_pct": 1.17,
-  "periodos_que_gana_pct": 45.1
+  "retorno_medio_pct": 0.99,
+  "universo_medio_pct": 0.47,
+  "exceso_pct": 0.52,
+  "periodos_que_gana_pct": 50.0
  },
  "fecha": "2026-12-14",
  "motor": "Qlib (Alpha158 + LightGBM)",
@@ -18,67 +18,67 @@
  "tickers": 187,
  "horizonte_dias": 5,
  "tamano_canasta": 10,
- "dato_hasta": "2026-12-11",
+ "dato_hasta": "2026-12-14",
  "ranking_actual": [
   {
+   "simbolo": "SDA",
+   "puntaje": 0.3969
+  },
+  {
    "simbolo": "OKLO",
-   "puntaje": 0.236
-  },
-  {
-   "simbolo": "YPFD",
-   "puntaje": 0.1681
-  },
-  {
-   "simbolo": "TGNO4",
-   "puntaje": 0.1646
-  },
-  {
-   "simbolo": "SUPV",
-   "puntaje": 0.134
-  },
-  {
-   "simbolo": "BBAR",
-   "puntaje": 0.1165
+   "puntaje": 0.3027
   },
   {
    "simbolo": "EDN",
-   "puntaje": 0.1122
+   "puntaje": 0.2671
   },
   {
    "simbolo": "RIOT",
-   "puntaje": 0.103
+   "puntaje": 0.2159
   },
   {
-   "simbolo": "LEDE",
-   "puntaje": 0.0908
-  },
-  {
-   "simbolo": "NOW",
-   "puntaje": 0.0862
+   "simbolo": "YPFD",
+   "puntaje": 0.2115
   },
   {
    "simbolo": "TWLO",
-   "puntaje": 0.0797
+   "puntaje": 0.2099
   },
   {
-   "simbolo": "WDC",
-   "puntaje": 0.0786
-  },
-  {
-   "simbolo": "METR",
-   "puntaje": 0.0642
-  },
-  {
-   "simbolo": "TECO2",
-   "puntaje": 0.0579
-  },
-  {
-   "simbolo": "TGSU2",
-   "puntaje": 0.0575
+   "simbolo": "CRES",
+   "puntaje": 0.1635
   },
   {
    "simbolo": "LOMA",
-   "puntaje": 0.0557
+   "puntaje": 0.1459
+  },
+  {
+   "simbolo": "METR",
+   "puntaje": 0.1377
+  },
+  {
+   "simbolo": "LEDE",
+   "puntaje": 0.1312
+  },
+  {
+   "simbolo": "ARM",
+   "puntaje": 0.1219
+  },
+  {
+   "simbolo": "CEPU",
+   "puntaje": 0.1177
+  },
+  {
+   "simbolo": "IRSA",
+   "puntaje": 0.11
+  },
+  {
+   "simbolo": "TECO2",
+   "puntaje": 0.1061
+  },
+  {
+   "simbolo": "TGSU2",
+   "puntaje": 0.1014
   }
  ],
  "nota": "Experimento de investigación con precios históricos de Yahoo: no es una recomendación; resultados pasados no garantizan resultados futuros."
