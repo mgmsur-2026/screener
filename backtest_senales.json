@@ -962,6 +962,6 @@
    "lectura": "no se distingue de la línea base (diferencia dentro del azar)"
   }
  },
- "fecha": "2026-12-13",
+ "fecha": "2026-12-14",
  "nota": "Análisis de datos con precios históricos de Yahoo; no es una recomendación. La línea base es el promedio de todas las ruedas analizadas. El exceso se mide contra el promedio de la misma semana (quita el efecto del mercado) y la prueba estadística usa un dato por semana. La lista actual no incluye empresas que dejaron de cotizar (sesgo de supervivencia). Resultados pasados no garantizan resultados futuros."
 }
