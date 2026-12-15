@@ -45,10 +45,13 @@
   {
    "chequeo": "Precio del CEDEAR apartado del valor teórico (ratio confirmado, diferencia menor a 6%)",
    "severidad": "Aviso",
-   "cantidad": 2,
+   "cantidad": 5,
    "especies": [
-    "CVS",
-    "BKR"
+    "TJX",
+    "BKR",
+    "SWKS",
+    "RICH",
+    "LEDE"
    ],
    "recomendacion": "El ratio es correcto: la diferencia viene de que el último precio operado en BYMA (poco líquido) se aparta del teórico. No hace falta corregir nada."
   },
@@ -91,8 +94,11 @@
   {
    "chequeo": "Ratios corregidos automáticamente con el precio de BYMA",
    "severidad": "Aviso",
-   "cantidad": 0,
-   "especies": [],
+   "cantidad": 2,
+   "especies": [
+    "TMUS",
+    "BKNG"
+   ],
    "recomendacion": "El ratio estimado con el precio del Excel no coincidía con el precio real de BYMA; quedó guardado en ratios_verificados.csv."
   },
   {
@@ -105,7 +111,7 @@
   {
    "chequeo": "Análisis de EE. UU. y de BYMA que no coinciden",
    "severidad": "Aviso",
-   "cantidad": 52,
+   "cantidad": 54,
    "especies": [
     "AAPL",
     "MSFT",
@@ -135,7 +141,7 @@
   {
    "chequeo": "Sin serie BYMA con precios para el análisis nativo",
    "severidad": "Aviso",
-   "cantidad": 30,
+   "cantidad": 29,
    "especies": [
     "UNH",
     "MS",
@@ -195,19 +201,18 @@
   {
    "chequeo": "Alertas de volumen BYMA hoy",
    "severidad": "Info",
-   "cantidad": 4,
+   "cantidad": 3,
    "especies": [
     "AMGN",
     "TRVV",
-    "AIG",
-    "IBKR"
+    "AIG"
    ],
    "recomendacion": "Radar de atención; no es una señal de compra."
   },
   {
    "chequeo": "Alertas de volumen BYMA en las últimas 60 ruedas que hoy ya no figuran",
    "severidad": "Info",
-   "cantidad": 104,
+   "cantidad": 105,
    "especies": [
     "NVDA",
     "GOOGL",
