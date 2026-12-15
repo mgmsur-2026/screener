@@ -1,169 +1,169 @@
 Yahoo,Sector,Rubro,P/E,Fwd P/E,PEG,Beta,Cap MUSD,Div yield,Margen %,ROE %,Crec ventas %,Deuda/Patrim,Recomendación,Analistas,Objetivo USD,Upside %
-NVDA,Technology,Semiconductors,12.93,7.24,,2.32,2890080.0,0.81,62.5,117.4,103.2,14.52,buy,58,232.07,92.7
-AAPL,Technology,Consumer Electronics,36.67,31.15,,1.07,4785447.0,0.32,27.6,142.3,11.7,84.29,buy,38,350.33,6.4
-MSFT,Technology,Software - Infrastructure,22.11,17.48,,1.06,3145365.0,0.92,41.2,34.2,18.8,28.46,strong_buy,54,636.55,50.3
-AMZN,Consumer Cyclical,Internet Retail,20.1,23.12,,1.46,2732588.0,0.0,16.9,27.4,12.1,49.68,strong_buy,61,327.2,29.5
-GOOGL,Communication Services,Internet Content & Information,13.76,17.11,,1.2,3240452.0,0.33,50.0,44.3,24.7,22.19,strong_buy,55,392.34,48.9
-META,Communication Services,Internet Content & Information,22.63,18.66,,1.26,1695734.0,0.32,31.1,32.3,26.1,42.16,strong_buy,59,842.92,27.1
-AVGO,Technology,Semiconductors,38.25,11.59,,1.5,1699794.0,0.83,42.7,46.9,96.7,50.87,strong_buy,47,502.07,41.0
-TSLA,Consumer Cyclical,Auto Manufacturers,408.29,169.73,,1.71,1452480.0,0.0,3.1,3.8,-0.2,18.3,buy,43,406.72,10.7
-LLY,Healthcare,Drug Manufacturers - General,43.96,26.53,,0.4,1206479.0,0.51,31.9,86.0,38.6,122.92,buy,30,1528.23,12.8
-BRK-B,Financial Services,Insurance - Diversified,15.54,24.34,,0.55,1179937.0,0.0,19.5,10.6,11.2,17.13,hold,3,564.67,1.7
-WMT,Consumer Defensive,Discount Stores,43.8,37.45,,0.51,957264.0,0.81,2.8,20.6,5.2,77.31,buy,41,136.8,13.2
-MU,Technology,Semiconductors,10.19,3.72,,2.46,859977.0,0.08,63.8,88.3,379.3,3.74,strong_buy,45,1394.58,84.0
-JPM,Financial Services,Banks - Diversified,12.28,11.4,,1.03,777323.0,2.24,34.6,18.0,10.2,,buy,24,372.92,27.4
-AMD,Technology,Semiconductors,90.65,24.1,,2.57,702145.0,0.0,16.8,12.0,44.7,13.47,strong_buy,49,643.13,51.6
-V,Financial Services,Credit Services,33.97,24.42,,0.77,780228.0,0.73,51.2,63.5,13.2,63.57,strong_buy,38,458.29,9.5
-XOM,Energy,Oil & Gas Integrated,15.1,11.94,,0.19,598789.0,2.83,10.5,15.5,32.6,12.57,buy,23,184.43,25.6
-JNJ,Healthcare,Drug Manufacturers - General,38.96,22.75,,0.2,618065.0,2.07,16.2,20.0,5.9,54.77,buy,22,286.12,11.4
-MA,Financial Services,Credit Services,33.61,27.73,,0.75,559556.0,0.61,46.7,231.4,14.0,355.16,strong_buy,40,733.46,14.2
-ABBV,Healthcare,Drug Manufacturers - General,48.39,17.37,,0.2,497840.0,2.41,15.7,,10.3,,buy,27,320.07,13.6
-COST,Consumer Defensive,Discount Stores,49.02,40.61,,0.82,451614.0,0.57,3.1,36.0,12.6,35.62,buy,36,1117.44,9.8
-CVX,Energy,Oil & Gas Integrated,14.06,11.61,,0.49,373685.0,3.62,11.9,13.9,34.8,16.77,buy,25,243.08,26.9
-PLTR,Technology,Software - Infrastructure,119.86,70.18,,1.64,430312.0,0.0,50.3,40.9,95.9,1.99,buy,31,223.06,24.9
-CSCO,Technology,Communication Equipment,31.78,19.76,,1.01,471162.0,1.41,22.3,30.4,24.4,60.97,buy,24,129.04,8.0
-KO,Consumer Defensive,Beverages - Non-Alcoholic,27.43,26.47,,0.26,402421.0,2.27,28.7,40.6,7.4,107.45,buy,25,100.64,7.6
-ORCL,Technology,Software - Infrastructure,18.67,10.06,,,341031.0,2.03,22.8,31.6,37.6,211.28,strong_buy,40,212.43,94.2
-PG,Consumer Defensive,Household & Personal Products,25.91,23.13,,0.33,398809.0,2.52,18.2,29.6,4.0,70.34,buy,23,178.57,3.8
-UNH,Healthcare,Healthcare Plans,19.35,14.45,,0.56,303814.0,2.73,3.5,15.8,-0.4,70.43,buy,26,471.31,39.0
-MRK,Healthcare,Drug Manufacturers - General,136.31,15.2,,0.14,336038.0,2.53,3.6,5.1,4.7,119.93,buy,26,161.49,18.5
-BAC,Financial Services,Banks - Diversified,10.61,8.59,,1.19,306611.0,2.89,28.1,10.7,3.4,,buy,23,61.59,38.6
-HD,Consumer Cyclical,Home Improvement Retail,23.31,21.17,,0.91,331397.0,2.74,8.4,94.8,4.9,341.74,buy,32,375.19,13.0
-INTC,Technology,Semiconductors,,29.14,,2.44,277416.0,0.0,-20.1,-9.6,20.9,38.11,buy,42,88.24,69.1
-PM,Consumer Defensive,Tobacco,26.48,20.14,,0.39,282701.0,3.52,24.8,,5.5,,buy,16,212.06,16.9
-AMAT,Technology,Semiconductor Equipment & Materials,23.26,11.79,,1.71,231085.0,0.71,29.3,43.4,53.1,27.99,strong_buy,35,549.54,87.2
-LRCX,Technology,Semiconductor Equipment & Materials,25.95,14.21,,2.05,217481.0,0.76,32.3,70.1,54.4,26.86,strong_buy,30,344.4,97.8
-MS,Financial Services,Capital Markets,12.63,11.68,,1.23,248899.0,2.87,25.6,18.0,10.8,489.76,buy,22,209.82,31.8
-CAT,Industrials,Farm & Heavy Construction Machinery,20.83,16.54,,1.65,242923.0,1.23,15.2,56.1,17.3,210.41,buy,26,788.76,48.6
-PANW,Technology,Software - Infrastructure,775.07,89.72,,0.93,362710.0,0.0,3.7,2.4,39.2,9.46,buy,52,421.96,-4.5
-TXN,Technology,Semiconductors,34.16,22.37,,1.39,240692.0,2.32,34.3,39.7,27.7,70.65,buy,29,341.55,29.7
-RTX,Industrials,Aerospace & Defense,32.6,24.77,,0.29,270590.0,1.42,8.8,12.8,11.1,54.76,buy,24,227.67,13.5
-DELL,Technology,Computer Hardware,12.67,8.64,,1.51,187456.0,0.84,8.7,,103.4,,buy,25,477.24,58.7
-NFLX,Communication Services,Entertainment,17.02,15.67,,1.59,241842.0,0.0,29.7,53.5,11.8,59.86,buy,44,83.7,42.1
-GS,Financial Services,Capital Markets,11.17,10.45,,1.28,224143.0,2.57,31.2,17.7,23.3,756.01,buy,21,1013.86,30.5
-WFC,Financial Services,Banks - Diversified,10.33,9.22,,0.92,221161.0,2.7,27.6,12.9,0.4,,buy,25,96.8,31.4
-TMO,Healthcare,Diagnostics & Research,35.05,23.92,,0.84,246217.0,0.28,14.9,13.4,9.1,75.36,strong_buy,27,761.97,14.7
-CRWD,Technology,Software - Infrastructure,1949.04,140.95,,1.17,241041.0,0.0,1.7,2.3,28.3,13.83,buy,48,256.24,9.6
-AMGN,Healthcare,Drug Manufacturers - General,26.94,18.46,,0.42,251380.0,2.22,24.1,78.4,8.5,376.3,hold,30,445.05,-4.2
-GEV,Industrials,Specialty Industrial Machinery,18.69,26.84,,1.19,188430.0,0.28,23.5,93.0,26.8,29.89,strong_buy,33,1116.46,56.8
-ANET,Technology,Computer Hardware,51.38,31.74,,1.6,242106.0,0.0,40.0,33.5,58.5,,strong_buy,29,249.3,30.1
-IBM,Technology,Information Technology Services,22.76,20.13,,0.78,252158.0,2.5,16.0,34.8,4.7,185.44,buy,24,276.35,3.6
-LIN,Basic Materials,Specialty Chemicals,32.58,25.09,,0.66,225249.0,1.28,19.3,17.7,9.2,65.14,buy,27,558.13,13.8
-AXP,Financial Services,Credit Services,16.4,14.41,,1.07,195171.0,1.27,16.8,35.9,11.3,167.57,buy,24,364.33,25.2
-GILD,Healthcare,Drug Manufacturers - General,,15.33,,0.36,192476.0,2.05,-12.5,-22.4,6.8,202.46,buy,26,178.23,14.9
-KLAC,Technology,Semiconductor Equipment & Materials,33.86,18.95,,1.51,175587.0,0.68,36.2,91.4,28.9,91.86,buy,26,210.0,55.8
-ADI,Technology,Semiconductors,32.16,16.59,,1.3,158477.0,1.35,32.9,14.8,42.2,34.8,strong_buy,32,441.66,34.5
-C,Financial Services,Banks - Diversified,10.22,7.97,,1.16,173598.0,2.52,23.2,9.4,8.0,,buy,23,148.85,41.9
-DIS,Communication Services,Entertainment,23.18,15.2,,1.35,222864.0,1.51,9.7,9.1,15.5,40.34,buy,32,137.55,5.4
-ABT,Healthcare,Medical Devices,38.69,17.48,,0.53,179602.0,2.59,9.7,9.1,14.5,60.9,buy,27,119.24,15.0
-VZ,Communication Services,Telecom Services,12.17,9.03,,0.24,198671.0,5.83,11.8,15.8,1.5,182.02,buy,23,49.83,3.9
-PEP,Consumer Defensive,Beverages - Non-Alcoholic,17.37,16.08,,0.3,188167.0,4.26,11.1,52.2,5.6,230.72,hold,22,141.36,2.4
-MCD,Consumer Cyclical,Restaurants,22.46,20.82,,0.4,200404.0,2.69,32.4,,1.1,,buy,29,297.97,4.9
-CRM,Technology,Software - Application,14.46,10.08,,1.27,129167.0,1.07,21.2,19.0,13.4,103.17,buy,53,249.08,53.5
-UNP,Industrials,Railroads,22.08,19.41,,0.84,166782.0,2.0,28.9,38.7,15.3,141.3,buy,24,332.79,18.6
-DE,Industrials,Farm & Heavy Construction Machinery,34.16,23.17,,0.9,165313.0,1.09,10.2,17.9,-1.8,216.66,buy,24,704.05,14.8
-QCOM,Technology,Semiconductors,11.71,12.24,,1.73,159093.0,2.48,31.6,52.8,-8.4,52.6,hold,28,185.43,24.7
-NEE,Utilities,Utilities - Regulated Electric,14.35,18.22,,0.59,166988.0,3.11,40.4,14.1,1.6,153.25,buy,19,94.47,18.6
-WELL,Real Estate,REIT - Healthcare Facilities,107.07,84.93,,0.77,185369.0,1.34,12.1,3.9,38.4,42.49,buy,22,268.27,6.2
-COP,Energy,Oil & Gas E&P,12.96,11.11,,0.2,145469.0,2.97,16.8,17.7,29.3,35.25,buy,29,154.0,25.2
-PFE,Healthcare,Drug Manufacturers - General,38.48,9.02,,0.31,151331.0,6.15,6.3,4.5,-0.4,71.01,buy,26,30.38,14.4
-TMUS,Communication Services,Telecom Services,15.43,10.89,,0.35,165871.0,2.97,12.0,19.4,7.4,211.32,buy,25,220.8,41.0
-SNDK,Technology,Computer Hardware,5.31,2.34,,,94577.0,0.0,67.0,141.2,377.9,1.11,strong_buy,24,233.28,180.8
-DHR,Healthcare,Diagnostics & Research,36.89,23.92,,0.8,156750.0,0.72,16.9,8.2,8.3,51.8,strong_buy,22,262.59,17.9
-MRVL,Technology,Semiconductors,94.96,17.56,,2.4,136734.0,0.16,13.6,8.6,52.1,27.78,strong_buy,38,254.86,67.7
-ACN,Technology,Information Technology Services,16.82,14.38,,1.02,134762.0,2.92,11.3,26.0,6.2,40.28,buy,25,246.36,8.0
-ISRG,Healthcare,Medical Instruments & Supplies,48.97,32.48,,1.43,140375.0,0.0,25.5,17.9,21.7,,buy,32,488.48,20.6
-TJX,Consumer Cyclical,Apparel Retail,24.8,23.89,,0.59,148968.0,1.39,9.8,61.4,5.5,125.01,buy,20,165.15,21.3
-LMT,Industrials,Aerospace & Defense,20.97,17.72,,0.1,136431.0,2.36,8.2,80.2,11.3,203.7,buy,24,665.92,12.8
-T,Communication Services,Telecom Services,11.95,8.63,,0.46,150594.0,4.92,10.2,11.6,5.3,144.77,buy,23,27.17,21.6
-BA,Industrials,Aerospace & Defense,15.55,72.82,,1.31,119422.0,0.0,8.1,,3.9,738.52,strong_buy,27,233.07,54.7
-UBER,Technology,Software - Application,33.96,13.11,,1.29,117874.0,0.0,6.1,12.3,9.6,61.24,buy,47,95.73,65.8
-SPGI,Financial Services,Financial Data & Stock Exchanges,26.33,21.85,,1.02,127782.0,0.87,30.6,17.9,6.8,53.95,strong_buy,21,533.14,21.0
-VRTX,Healthcare,Biotechnology,34.18,26.37,,0.31,133176.0,0.0,30.7,20.8,11.8,30.99,buy,28,598.14,13.9
-WDC,Technology,Computer Hardware,11.17,8.0,,2.37,118885.0,0.22,69.2,129.6,55.5,9.86,strong_buy,24,569.5,79.3
-MO,Consumer Defensive,Tobacco,15.2,12.39,,0.47,122612.0,5.85,39.3,,3.6,,hold,7,74.43,1.0
-BMY,Healthcare,Drug Manufacturers - General,11.92,8.02,,0.19,109859.0,4.63,18.5,44.0,6.9,191.46,hold,24,64.58,20.2
-MDT,Healthcare,Medical Devices,18.34,15.0,,0.57,116054.0,3.08,17.5,13.9,4.5,57.62,buy,28,108.07,14.2
-PLD,Real Estate,REIT - Industrial,28.1,35.43,,1.28,124024.0,3.37,43.1,7.7,10.2,62.13,buy,14,151.36,18.7
-SBUX,Consumer Cyclical,Restaurants,46.9,27.81,,0.98,118160.0,2.41,6.7,,-4.5,,buy,31,111.58,7.7
-CVS,Healthcare,Healthcare Plans,9.06,8.94,,0.6,99761.0,3.34,2.6,14.4,5.4,93.32,strong_buy,26,109.19,40.1
-BKNG,Consumer Cyclical,Travel Services,15.92,11.98,,1.14,109170.0,1.11,25.5,,-1.3,,buy,35,214.49,46.1
-ADP,Technology,Software - Application,26.76,22.32,,0.76,119142.0,2.46,20.3,78.9,6.1,109.76,hold,17,314.06,4.1
-NOW,Technology,Software - Application,55.85,16.16,,1.02,80573.0,0.0,9.4,11.8,20.5,64.26,strong_buy,46,150.32,93.6
-NEM,Basic Materials,Gold,12.01,10.41,,0.57,107556.0,1.01,34.7,27.3,15.2,15.58,buy,14,131.99,27.5
-GLW,Technology,Electronic Components,40.24,21.84,,1.26,85623.0,1.12,12.1,17.9,18.4,64.19,strong_buy,18,169.94,71.0
-PSX,Energy,Oil & Gas Refining & Marketing,7.41,7.76,,0.72,89366.0,2.27,7.5,39.8,46.4,52.19,buy,21,282.65,23.4
-BNY,Financial Services,Banks - Diversified,14.79,12.83,,1.0,89869.0,1.7,29.7,14.9,11.5,,buy,15,164.1,22.9
-ABNB,Consumer Cyclical,Travel Services,33.85,28.44,,1.23,107676.0,0.0,23.0,35.8,18.9,27.01,buy,40,208.38,15.5
-ADBE,Technology,Software - Application,10.9,6.46,,1.39,77480.0,0.0,27.4,61.3,10.8,53.8,hold,33,230.42,15.7
-MRSH,Financial Services,Insurance Brokers,24.7,18.0,,0.49,98189.0,1.9,14.2,27.2,8.1,149.78,buy,21,214.14,3.7
-BX,Financial Services,Asset Management,24.36,14.86,,1.5,135028.0,4.57,23.0,32.4,-0.5,73.71,buy,23,139.57,27.6
-CEG,Utilities,Utilities - Independent Power Producers,19.61,18.23,,1.15,85777.0,0.72,12.8,18.3,45.4,70.79,buy,23,337.17,38.2
-USB,Financial Services,Banks - Regional,9.89,8.67,,1.02,79173.0,4.2,30.0,12.8,8.4,,buy,22,68.61,35.0
-MMM,Industrials,Conglomerates,26.71,18.06,,1.02,92484.0,1.72,14.0,73.0,1.0,303.5,buy,17,194.43,8.6
-MRNA,Healthcare,Biotechnology,,-52.32,,1.12,88681.0,0.0,-110.5,-34.5,29.2,61.85,hold,19,166.37,-24.1
-HWM,Industrials,Aerospace & Defense,45.42,35.47,,1.25,93750.0,0.24,21.1,37.7,29.4,80.2,strong_buy,21,296.76,25.9
-FCX,Basic Materials,Copper,20.12,11.78,,1.42,68712.0,1.23,13.0,15.7,8.2,30.81,buy,22,74.27,55.1
-ECL,Basic Materials,Specialty Chemicals,40.2,31.28,,0.84,82875.0,1.1,12.0,20.8,12.7,133.33,strong_buy,21,345.95,17.1
-SHW,Basic Materials,Specialty Chemicals,30.99,25.63,,1.01,81377.0,0.93,10.7,63.7,7.9,372.16,buy,24,375.46,11.5
-MDLZ,Consumer Defensive,Confectioners,20.0,18.87,,0.34,80241.0,3.3,10.2,15.5,2.3,83.78,buy,22,71.0,12.0
-MSI,Technology,Communication Equipment,43.86,27.88,,0.82,90128.0,0.97,16.5,77.0,12.2,345.59,buy,10,563.7,3.4
-TRV,Financial Services,Insurance - Property & Casualty,9.83,12.01,,0.39,76596.0,1.33,17.0,27.5,-0.5,33.84,hold,24,377.42,1.0
-SLB,Energy,Oil & Gas Equipment & Services,20.31,13.59,,0.81,61742.0,2.76,8.4,11.7,5.8,47.08,strong_buy,29,61.93,48.1
-HOOD,Financial Services,Capital Markets,29.7,19.73,,2.57,58032.0,0.0,39.0,21.5,11.8,223.78,buy,31,120.26,86.6
-CL,Consumer Defensive,Household & Personal Products,36.91,23.15,,0.29,75398.0,2.21,9.6,231.7,4.6,1205.62,buy,20,102.05,7.6
-GM,Consumer Cyclical,Auto Manufacturers,17.85,5.52,,1.42,68800.0,0.87,2.1,6.3,2.9,202.59,buy,24,102.08,25.2
-FDX,Industrials,Integrated Freight & Logistics,15.61,13.8,,1.3,67822.0,1.66,4.7,14.8,11.9,98.73,buy,26,357.08,23.3
-ROST,Consumer Cyclical,Apparel Retail,22.44,21.39,,0.86,61299.0,0.92,10.9,43.0,11.7,71.07,buy,19,264.79,37.4
-HPQ,Technology,Computer Hardware,10.49,7.76,,1.17,24347.0,4.51,4.0,2679.6,9.3,1975.9,underperform,17,27.85,1.3
-ORLY,Consumer Cyclical,Auto Parts,26.48,23.54,,0.53,69229.0,0.0,14.3,,8.8,,buy,27,106.41,23.3
-HON,Industrials,Conglomerates,10.85,22.16,,0.85,69429.0,1.25,18.7,44.4,1.3,76.1,buy,23,256.61,17.3
-TGT,Consumer Defensive,Discount Stores,14.76,16.26,,0.88,71900.0,2.85,4.5,29.0,7.1,104.36,hold,35,172.11,8.4
-NUE,Basic Materials,Steel,15.47,10.03,,1.82,54569.0,0.91,9.3,17.6,32.0,29.44,strong_buy,16,305.5,25.9
-OXY,Energy,Oil & Gas E&P,10.64,9.11,,0.2,47790.0,2.28,33.0,13.2,19.0,28.8,buy,28,69.57,45.6
-CAH,Healthcare,Medical Distribution,34.27,18.34,,0.48,61221.0,0.78,0.7,,5.5,,buy,15,301.13,13.7
-NKE,Consumer Cyclical,Footwear & Accessories,16.25,24.67,,1.03,50196.0,4.75,6.7,21.6,-4.3,73.09,hold,38,36.34,7.5
-DAL,Industrials,Airlines,16.12,10.81,,1.39,53140.0,1.05,4.6,15.9,21.1,88.55,strong_buy,24,102.11,26.4
-PCAR,Industrials,Farm & Heavy Construction Machinery,19.96,15.2,,0.93,55067.0,1.32,9.5,13.7,19.0,72.15,buy,16,125.98,20.4
-BKR,Energy,Oil & Gas Equipment & Services,14.77,15.49,,1.09,43124.0,2.06,10.1,15.1,14.5,88.83,strong_buy,23,68.57,57.9
-GRMN,Technology,Scientific & Technical Instruments,26.28,23.86,,0.87,52710.0,1.52,25.6,22.4,12.2,2.35,hold,8,300.75,9.9
-EBAY,Consumer Cyclical,Internet Retail,21.99,14.62,,1.29,44207.0,1.2,16.9,46.0,13.7,163.4,buy,27,127.26,26.4
-F,Consumer Cyclical,Auto Manufacturers,,6.1,,1.88,45463.0,5.18,-4.2,-18.4,-2.0,447.6,buy,19,15.02,31.9
-XYZ,Technology,Software - Infrastructure,95.74,13.47,,2.52,43988.0,0.0,1.8,2.0,9.9,32.95,buy,45,101.16,39.0
-PYPL,Financial Services,Credit Services,10.17,9.03,,1.28,44274.0,1.03,13.8,23.8,2.0,73.15,hold,35,57.08,7.1
-VST,Utilities,Utilities - Independent Power Producers,17.49,13.11,,1.4,43919.0,0.72,13.1,46.3,27.7,336.81,strong_buy,23,197.49,52.6
-AIG,Financial Services,Insurance - Diversified,11.92,8.35,,0.47,37877.0,2.7,11.8,8.2,16.4,26.75,buy,20,88.9,21.7
-CCL,Consumer Cyclical,Travel Services,12.47,11.01,,2.43,38059.0,2.11,11.4,24.0,3.5,177.11,buy,27,34.27,21.1
-COIN,Financial Services,Financial Data & Stock Exchanges,,36.59,,3.41,24125.0,0.0,-12.9,-4.7,-34.2,49.4,buy,35,177.28,94.6
-SYY,Consumer Defensive,Food Distribution,20.59,14.23,,0.65,37811.0,2.83,2.1,58.7,2.8,382.58,none,12,91.25,18.8
-BIIB,Healthcare,Drug Manufacturers - General,127.82,18.14,,0.08,43647.0,0.0,3.4,1.9,10.6,41.23,buy,32,293.32,-0.7
-IBKR,Financial Services,Capital Markets,28.95,22.95,,1.36,129228.0,0.77,16.7,23.7,13.5,154.31,buy,16,102.72,35.4
-UAL,Industrials,Airlines,9.96,8.82,,1.35,35332.0,0.0,5.5,22.3,17.4,193.16,strong_buy,23,151.39,39.2
-KMB,Consumer Defensive,Household & Personal Products,19.84,14.61,,0.27,63788.0,4.9,19.9,78.4,-0.4,211.87,buy,17,118.06,13.6
-HSY,Consumer Defensive,Confectioners,19.77,18.5,,0.04,35127.0,3.26,14.6,38.0,3.0,111.37,hold,21,180.81,3.4
-TWLO,Technology,Software - Infrastructure,21.5,25.86,,1.51,27414.0,0.0,21.8,14.9,19.9,11.53,buy,29,264.8,49.5
-FISV,,,,5.89,,,24932.0,,,,,,hold,29,65.49,39.7
-HAL,Energy,Oil & Gas Equipment & Services,11.32,9.16,,0.78,22287.0,2.54,8.9,18.8,1.8,73.45,buy,25,43.08,59.9
-VRSN,Technology,Software - Infrastructure,34.6,29.77,,0.65,29271.0,0.99,49.1,,5.7,,buy,5,347.4,6.5
-LVS,Consumer Cyclical,Resorts & Casinos,14.91,11.87,,0.73,22813.0,3.2,11.8,207.1,-3.5,,buy,19,48.36,32.9
-DOW,Basic Materials,Chemicals,,13.73,,0.43,18130.0,5.49,-2.1,-3.2,13.0,107.57,hold,18,34.06,36.0
-IFF,Basic Materials,Specialty Chemicals,227.51,20.64,,0.89,19939.0,1.97,1.7,-7.4,3.9,51.38,buy,16,98.62,23.9
-EFX,Industrials,Consulting Services,27.09,17.43,,1.27,19590.0,1.31,11.3,15.4,9.6,112.84,buy,20,206.8,23.5
-DD,Basic Materials,Specialty Chemicals,52.18,18.3,,1.04,19849.0,1.59,4.3,2.2,4.1,23.23,buy,17,174.24,16.3
-FSLR,Technology,Solar,8.09,6.03,,1.75,15028.0,0.0,37.1,18.7,-22.8,2.99,buy,30,244.2,74.7
-SNA,Industrials,Tools & Accessories,17.42,16.12,,0.74,17301.0,2.96,19.2,17.3,-0.7,21.38,buy,9,399.11,19.0
-SWKS,Technology,Semiconductors,67.51,10.17,,1.48,18074.0,0.0,4.3,3.0,-5.0,46.38,hold,18,79.94,3.9
-AVY,Consumer Cyclical,Packaging & Containers,18.82,15.75,,0.75,13133.0,2.25,7.6,30.8,5.2,151.55,buy,10,202.8,16.6
-DECK,Consumer Cyclical,Footwear & Accessories,9.68,8.94,,1.09,9760.0,0.0,19.0,44.3,3.5,23.24,hold,23,96.2,31.6
-MOS,Basic Materials,Agricultural Inputs,,17.05,,0.8,6627.0,4.22,-9.4,-9.0,-10.2,53.37,buy,18,24.89,19.4
-BABA,Consumer Cyclical,Internet Retail,12.39,9.19,,0.43,207576.0,1.23,11.0,9.7,9.6,21.57,strong_buy,40,155.1,86.0
-SPCX,Industrials,Aerospace & Defense,625.79,51.53,,,2039740.0,0.0,-8.6,,161.4,22.19,buy,39,252.42,68.1
-NBIS,Communication Services,Internet Content & Information,,-29.64,,1.66,25231.0,0.0,5.7,1.5,571.3,130.88,buy,22,224.95,161.1
-ASML,Technology,Semiconductor Equipment & Materials,31.72,20.08,,1.37,495339.0,0.73,34.1,65.6,55.2,8.9,strong_buy,16,1986.52,54.6
-TSM,Technology,Semiconductors,20.79,13.7,,1.24,1664028.0,1.25,51.1,41.9,50.9,15.19,strong_buy,20,590.09,83.9
-RKLB,Industrials,Aerospace & Defense,,803.3,,3.16,38696.0,0.0,-25.7,-6.4,72.7,2.07,buy,22,90.32,57.1
-OKLO,Utilities,Utilities - Independent Power Producers,,-15.61,,1.36,3547.0,0.0,0.0,-6.8,,0.12,buy,23,46.78,157.5
-NOK,Technology,Communication Equipment,46.91,15.55,,0.77,42470.0,1.8,3.8,3.9,9.7,15.81,buy,12,13.91,85.3
-SDA,Consumer Cyclical,Auto & Truck Dealerships,10.25,2.05,,-0.06,31.0,0.0,0.6,8.0,29.5,91.51,none,,,
-RIOT,Financial Services,Capital Markets,,-17.93,,3.77,6076.0,0.0,-210.8,-50.5,0.7,32.31,strong_buy,23,32.89,103.1
-ARM,Technology,Semiconductors,183.0,51.45,,3.98,170355.0,0.0,17.1,11.3,27.1,5.5,buy,40,267.73,68.2
+NVDA,Technology,Semiconductors,12.81,7.17,,2.32,2861280.0,0.81,62.5,117.4,103.2,14.52,buy,58,232.07,94.7
+AAPL,Technology,Consumer Electronics,36.49,30.99,,1.07,4761906.0,0.32,27.6,142.3,11.7,84.29,buy,38,350.33,6.9
+MSFT,Technology,Software - Infrastructure,22.04,17.45,,1.06,3135933.0,0.92,41.2,34.2,18.8,28.46,strong_buy,54,636.55,50.7
+AMZN,Consumer Cyclical,Internet Retail,20.28,22.95,,1.46,2712692.0,0.0,16.9,27.4,12.1,49.68,strong_buy,61,327.2,30.4
+GOOGL,Communication Services,Internet Content & Information,13.71,17.04,,1.2,3228035.0,0.33,50.0,44.3,24.7,22.19,strong_buy,55,392.34,49.4
+META,Communication Services,Internet Content & Information,22.44,18.5,,1.26,1681291.0,0.32,31.1,32.3,26.1,42.16,strong_buy,59,842.92,28.2
+AVGO,Technology,Semiconductors,37.59,11.4,,1.5,1670532.0,0.83,42.7,46.9,96.7,50.87,strong_buy,47,502.07,43.5
+TSLA,Consumer Cyclical,Auto Manufacturers,406.87,169.14,,1.71,1447421.0,0.0,3.1,3.8,-0.2,18.3,buy,43,406.72,11.1
+LLY,Healthcare,Drug Manufacturers - General,43.73,26.39,,0.4,1199985.0,0.51,31.9,86.0,38.6,122.92,buy,30,1528.23,13.4
+BRK-B,Financial Services,Insurance - Diversified,15.51,24.3,,0.55,1177685.0,0.0,19.5,10.6,11.2,17.13,hold,3,564.67,1.9
+WMT,Consumer Defensive,Discount Stores,45.76,37.3,,0.51,953067.0,0.81,2.8,20.6,5.2,77.31,buy,41,136.8,13.7
+MU,Technology,Semiconductors,10.0,3.65,,2.46,843551.0,0.08,63.8,88.3,379.3,3.74,strong_buy,45,1394.58,87.6
+JPM,Financial Services,Banks - Diversified,12.18,11.31,,1.03,771295.0,2.24,34.6,18.0,10.2,,buy,24,372.92,28.4
+AMD,Technology,Semiconductors,88.84,23.57,,2.57,688160.0,0.0,16.8,12.0,44.7,13.47,strong_buy,49,643.13,54.7
+V,Financial Services,Credit Services,33.86,24.35,,0.77,777618.0,0.73,51.2,63.5,13.2,63.57,strong_buy,38,458.29,9.9
+XOM,Energy,Oil & Gas Integrated,15.09,11.93,,0.19,598259.0,2.83,10.5,15.5,32.6,12.57,buy,23,184.43,25.8
+JNJ,Healthcare,Drug Manufacturers - General,38.81,22.66,,0.2,615670.0,2.07,16.2,20.0,5.9,54.77,buy,22,286.12,11.9
+MA,Financial Services,Credit Services,33.5,27.61,,0.75,557688.0,0.61,46.7,231.4,14.0,355.16,strong_buy,40,733.46,14.6
+ABBV,Healthcare,Drug Manufacturers - General,48.21,17.29,,0.2,495922.0,2.41,15.7,,10.3,,buy,27,320.07,14.1
+COST,Consumer Defensive,Discount Stores,46.16,40.32,,0.82,449042.0,0.57,3.1,36.0,12.6,35.62,buy,36,1117.44,10.4
+CVX,Energy,Oil & Gas Integrated,14.04,11.57,,0.49,373646.0,3.62,11.9,13.9,34.8,16.77,buy,25,243.08,26.9
+PLTR,Technology,Software - Infrastructure,117.08,69.35,,1.64,428794.0,0.0,50.3,40.9,95.9,1.99,buy,31,223.06,25.3
+CSCO,Technology,Communication Equipment,31.5,19.58,,1.01,466944.0,1.41,22.3,30.4,24.4,60.97,buy,24,129.04,9.0
+KO,Consumer Defensive,Beverages - Non-Alcoholic,27.38,26.42,,0.26,401626.0,2.27,28.7,40.6,7.4,107.45,buy,25,100.64,7.8
+ORCL,Technology,Software - Infrastructure,18.49,9.97,,,337804.0,2.03,22.8,31.6,37.6,211.28,strong_buy,40,212.43,96.1
+PG,Consumer Defensive,Household & Personal Products,25.89,23.1,,0.33,398381.0,2.52,18.2,29.6,4.0,70.34,buy,23,178.57,3.9
+UNH,Healthcare,Healthcare Plans,19.27,14.4,,0.56,302578.0,2.73,3.5,15.8,-0.4,70.43,buy,26,471.31,39.6
+MRK,Healthcare,Drug Manufacturers - General,137.33,15.26,,0.14,335175.0,2.53,3.6,5.1,4.7,119.93,buy,26,161.49,18.8
+BAC,Financial Services,Banks - Diversified,10.55,8.55,,1.19,305127.0,2.89,28.1,10.7,3.4,,buy,23,61.59,39.3
+HD,Consumer Cyclical,Home Improvement Retail,22.95,21.09,,0.91,329710.0,2.74,8.4,94.8,4.9,341.74,buy,32,375.19,13.5
+INTC,Technology,Semiconductors,,28.65,,2.44,272766.0,0.0,-20.1,-9.6,20.9,38.11,buy,42,88.24,71.9
+PM,Consumer Defensive,Tobacco,26.36,20.05,,0.39,281415.0,3.52,24.8,,5.5,,buy,16,212.06,17.5
+AMAT,Technology,Semiconductor Equipment & Materials,22.99,11.65,,1.71,228369.0,0.71,29.3,43.4,53.1,27.99,strong_buy,35,549.54,89.4
+LRCX,Technology,Semiconductor Equipment & Materials,25.52,13.96,,2.05,213946.0,0.76,32.3,70.1,54.4,26.86,strong_buy,30,344.4,101.1
+MS,Financial Services,Capital Markets,12.55,11.62,,1.23,247414.0,2.87,25.6,18.0,10.8,489.76,buy,22,209.82,32.6
+CAT,Industrials,Farm & Heavy Construction Machinery,20.75,16.47,,1.65,241903.0,1.23,15.2,56.1,17.3,210.41,buy,26,788.76,49.2
+PANW,Technology,Software - Infrastructure,771.3,89.29,,0.93,360944.0,0.0,3.7,2.4,39.2,9.46,buy,52,421.96,-4.0
+TXN,Technology,Semiconductors,33.6,22.0,,1.39,236703.0,2.32,34.3,39.7,27.7,70.65,buy,29,341.55,31.9
+RTX,Industrials,Aerospace & Defense,32.46,24.66,,0.29,269375.0,1.42,8.8,12.8,11.1,54.76,buy,24,227.67,14.1
+DELL,Technology,Computer Hardware,12.29,8.53,,1.51,186000.0,0.84,8.7,,103.4,,buy,25,477.24,60.0
+NFLX,Communication Services,Entertainment,16.93,15.59,,1.59,240508.0,0.0,29.7,53.5,11.8,59.86,buy,44,83.7,42.9
+GS,Financial Services,Capital Markets,11.13,10.41,,1.28,223289.0,2.57,31.2,17.7,23.3,756.01,buy,21,1013.86,31.0
+WFC,Financial Services,Banks - Diversified,10.27,9.16,,0.92,219826.0,2.7,27.6,12.9,0.4,,buy,25,96.8,32.2
+TMO,Healthcare,Diagnostics & Research,34.96,23.86,,0.84,245602.0,0.28,14.9,13.4,9.1,75.36,strong_buy,27,761.97,15.0
+CRWD,Technology,Software - Infrastructure,1931.25,139.67,,1.17,238841.0,0.0,1.7,2.3,28.3,13.83,buy,48,256.24,10.6
+AMGN,Healthcare,Drug Manufacturers - General,26.9,18.43,,0.42,251026.0,2.22,24.1,78.4,8.5,376.3,hold,30,445.05,-4.1
+GEV,Industrials,Specialty Industrial Machinery,18.54,26.63,,1.19,186949.0,0.28,23.5,93.0,26.8,29.89,strong_buy,33,1116.46,58.1
+ANET,Technology,Computer Hardware,51.05,31.54,,1.6,240564.0,0.0,40.0,33.5,58.5,,strong_buy,29,249.3,30.9
+IBM,Technology,Information Technology Services,22.67,20.05,,0.78,251071.0,2.5,16.0,34.8,4.7,185.44,buy,24,276.35,4.0
+LIN,Basic Materials,Specialty Chemicals,32.4,24.94,,0.66,223978.0,1.28,19.3,17.7,9.2,65.14,buy,27,558.13,14.4
+AXP,Financial Services,Credit Services,16.32,14.33,,1.07,194192.0,1.27,16.8,35.9,11.3,167.57,buy,24,364.33,25.8
+GILD,Healthcare,Drug Manufacturers - General,,15.25,,0.36,191545.0,2.05,-12.5,-22.4,6.8,202.46,buy,26,178.23,15.4
+KLAC,Technology,Semiconductor Equipment & Materials,33.26,18.71,,1.51,172916.0,0.68,36.2,91.4,28.9,91.86,buy,26,210.0,58.2
+ADI,Technology,Semiconductors,31.65,16.33,,1.3,155996.0,1.35,32.9,14.8,42.2,34.8,strong_buy,32,441.66,36.7
+C,Financial Services,Banks - Diversified,10.17,7.93,,1.16,172654.0,2.52,23.2,9.4,8.0,,buy,23,148.85,42.7
+DIS,Communication Services,Entertainment,23.04,15.11,,1.35,221549.0,1.51,9.7,9.1,15.5,40.34,buy,32,137.55,6.0
+ABT,Healthcare,Medical Devices,38.6,17.44,,0.53,179152.0,2.59,9.7,9.1,14.5,60.9,buy,27,119.24,15.3
+VZ,Communication Services,Telecom Services,12.2,9.01,,0.24,198195.0,5.83,11.8,15.8,1.5,182.02,buy,23,49.83,4.2
+PEP,Consumer Defensive,Beverages - Non-Alcoholic,17.28,15.99,,0.3,187186.0,4.26,11.1,52.2,5.6,230.72,hold,22,141.36,2.9
+MCD,Consumer Cyclical,Restaurants,22.37,20.73,,0.4,199554.0,2.69,32.4,,1.1,,buy,29,297.97,5.4
+CRM,Technology,Software - Application,14.37,10.01,,1.27,128299.0,1.07,21.2,19.0,13.4,103.17,buy,53,249.08,54.5
+UNP,Industrials,Railroads,21.8,19.33,,0.84,166114.0,2.0,28.9,38.7,15.3,141.3,buy,24,332.79,19.1
+DE,Industrials,Farm & Heavy Construction Machinery,34.54,23.25,,0.9,165040.0,1.09,10.2,17.9,-1.8,216.66,buy,24,704.05,15.0
+QCOM,Technology,Semiconductors,11.49,12.02,,1.73,156199.0,2.48,31.6,52.8,-8.4,52.6,hold,28,185.43,27.0
+NEE,Utilities,Utilities - Regulated Electric,14.35,18.12,,0.59,166107.0,3.11,40.4,14.1,1.6,153.25,buy,19,94.47,19.3
+WELL,Real Estate,REIT - Healthcare Facilities,106.52,84.5,,0.77,184422.0,1.34,12.1,3.9,38.4,42.49,buy,22,268.27,6.7
+COP,Energy,Oil & Gas E&P,12.9,10.82,,0.2,145534.0,2.97,16.8,17.7,29.3,35.25,buy,29,154.0,25.1
+PFE,Healthcare,Drug Manufacturers - General,38.55,9.03,,0.31,151616.0,6.15,6.3,4.5,-0.4,71.01,buy,26,30.38,14.2
+TMUS,Communication Services,Telecom Services,15.03,10.96,,0.35,165098.0,2.97,12.0,19.4,7.4,211.32,buy,25,220.8,41.7
+SNDK,Technology,Computer Hardware,5.26,2.32,,,93626.0,0.0,67.0,141.2,377.9,1.11,strong_buy,24,233.28,183.6
+DHR,Healthcare,Diagnostics & Research,36.74,23.83,,0.8,156106.0,0.72,16.9,8.2,8.3,51.8,strong_buy,22,262.59,18.3
+MRVL,Technology,Semiconductors,46.32,17.04,,2.4,134241.0,0.16,13.6,8.6,52.1,27.78,strong_buy,38,254.86,70.9
+ACN,Technology,Information Technology Services,16.8,14.36,,1.02,134600.0,2.92,11.3,26.0,6.2,40.28,buy,25,246.36,8.1
+ISRG,Healthcare,Medical Instruments & Supplies,49.54,32.22,,1.43,139278.0,0.0,25.5,17.9,21.7,,buy,32,488.48,21.6
+TJX,Consumer Cyclical,Apparel Retail,24.74,23.92,,0.59,149137.0,1.39,9.8,61.4,5.5,125.01,buy,20,165.15,21.2
+LMT,Industrials,Aerospace & Defense,20.89,17.65,,0.1,135905.0,2.36,8.2,80.2,11.3,203.7,buy,24,665.92,13.2
+T,Communication Services,Telecom Services,11.93,8.61,,0.46,150291.0,4.92,10.2,11.6,5.3,144.77,buy,23,27.17,21.8
+BA,Industrials,Aerospace & Defense,15.49,72.54,,1.31,118978.0,0.0,8.1,,3.9,738.52,strong_buy,27,233.07,55.2
+UBER,Technology,Software - Application,34.7,13.08,,1.29,117634.0,0.0,6.1,12.3,9.6,61.24,buy,47,95.73,66.2
+SPGI,Financial Services,Financial Data & Stock Exchanges,26.25,21.78,,1.02,127386.0,0.87,30.6,17.9,6.8,53.95,strong_buy,21,533.14,21.3
+VRTX,Healthcare,Biotechnology,33.82,26.1,,0.31,131802.0,0.0,30.7,20.8,11.8,30.99,buy,28,598.14,15.1
+WDC,Technology,Computer Hardware,11.02,7.89,,2.37,117223.0,0.22,69.2,129.6,55.5,9.86,strong_buy,24,569.5,81.9
+MO,Consumer Defensive,Tobacco,15.18,12.38,,0.47,122479.0,5.85,39.3,,3.6,,hold,7,74.43,1.1
+BMY,Healthcare,Drug Manufacturers - General,11.86,7.99,,0.19,109379.0,4.63,18.5,44.0,6.9,191.46,hold,24,64.58,20.7
+MDT,Healthcare,Medical Devices,23.17,14.72,,0.57,115649.0,3.08,17.5,13.9,4.5,57.62,buy,28,108.07,14.6
+PLD,Real Estate,REIT - Industrial,28.02,35.34,,1.28,123702.0,3.37,43.1,7.7,10.2,62.13,buy,14,151.36,19.0
+SBUX,Consumer Cyclical,Restaurants,46.56,27.61,,0.98,117316.0,2.41,6.7,,-4.5,,buy,31,111.58,8.4
+CVS,Healthcare,Healthcare Plans,9.04,8.93,,0.6,99633.0,3.34,2.6,14.4,5.4,93.32,strong_buy,26,109.19,40.2
+BKNG,Consumer Cyclical,Travel Services,15.89,11.96,,1.14,108960.0,1.11,25.5,,-1.3,,buy,35,214.49,46.4
+ADP,Technology,Software - Application,26.66,22.24,,0.76,118708.0,2.46,20.3,78.9,6.1,109.76,hold,17,314.06,4.4
+NOW,Technology,Software - Application,55.59,16.08,,1.02,80200.0,0.0,9.4,11.8,20.5,64.26,strong_buy,46,150.32,94.5
+NEM,Basic Materials,Gold,11.96,10.36,,0.57,107120.0,1.01,34.7,27.3,15.2,15.58,buy,14,131.99,28.0
+GLW,Technology,Electronic Components,39.48,21.77,,1.26,85365.0,1.12,12.1,17.9,18.4,64.19,strong_buy,18,169.94,71.5
+PSX,Energy,Oil & Gas Refining & Marketing,7.38,8.03,,0.72,89701.0,2.27,7.5,39.8,46.4,52.19,buy,21,282.65,22.9
+BNY,Financial Services,Banks - Diversified,14.72,12.73,,1.0,89415.0,1.7,29.7,14.9,11.5,,buy,15,164.1,23.5
+ABNB,Consumer Cyclical,Travel Services,33.79,28.38,,1.23,107485.0,0.0,23.0,35.8,18.9,27.01,buy,40,208.38,15.7
+ADBE,Technology,Software - Application,10.84,6.43,,1.39,77108.0,0.0,27.4,61.3,10.8,53.8,hold,33,230.42,16.3
+MRSH,Financial Services,Insurance Brokers,24.93,17.94,,0.49,97904.0,1.9,14.2,27.2,8.1,149.78,buy,21,214.14,4.0
+BX,Financial Services,Asset Management,24.21,14.77,,1.5,134201.0,4.57,23.0,32.4,-0.5,73.71,buy,23,139.57,28.4
+CEG,Utilities,Utilities - Independent Power Producers,19.48,18.08,,1.15,85188.0,0.72,12.8,18.3,45.4,70.79,buy,23,337.17,39.2
+USB,Financial Services,Banks - Regional,9.83,8.62,,1.02,78705.0,4.2,30.0,12.8,8.4,,buy,22,68.61,35.8
+MMM,Industrials,Conglomerates,26.61,17.99,,1.02,92133.0,1.72,14.0,73.0,1.0,303.5,buy,17,194.43,9.0
+MRNA,Healthcare,Biotechnology,,-53.96,,1.12,88462.0,0.0,-110.5,-34.5,29.2,61.85,hold,19,166.37,-23.9
+HWM,Industrials,Aerospace & Defense,45.84,35.38,,1.25,93506.0,0.24,21.1,37.7,29.4,80.2,strong_buy,21,296.76,26.2
+FCX,Basic Materials,Copper,20.07,11.75,,1.42,68547.0,1.23,13.0,15.7,8.2,30.81,buy,22,74.27,55.5
+ECL,Basic Materials,Specialty Chemicals,40.02,31.13,,0.84,82502.0,1.1,12.0,20.8,12.7,133.33,strong_buy,21,345.95,17.6
+SHW,Basic Materials,Specialty Chemicals,30.84,25.51,,1.01,80978.0,0.93,10.7,63.7,7.9,372.16,buy,24,375.46,12.0
+MDLZ,Consumer Defensive,Confectioners,19.97,18.87,,0.34,80153.0,3.3,10.2,15.5,2.3,83.78,buy,22,71.0,12.1
+MSI,Technology,Communication Equipment,43.62,27.74,,0.82,89649.0,0.97,16.5,77.0,12.2,345.59,buy,10,563.7,4.0
+TRV,Financial Services,Insurance - Property & Casualty,9.8,11.98,,0.39,76384.0,1.33,17.0,27.5,-0.5,33.84,hold,24,377.42,1.3
+SLB,Energy,Oil & Gas Equipment & Services,20.29,13.58,,0.81,61691.0,2.76,8.4,11.7,5.8,47.08,strong_buy,29,61.93,48.2
+HOOD,Financial Services,Capital Markets,29.46,19.58,,2.57,57568.0,0.0,39.0,21.5,11.8,223.78,buy,31,120.26,88.1
+CL,Consumer Defensive,Household & Personal Products,36.86,23.12,,0.29,75311.0,2.21,9.6,231.7,4.6,1205.62,buy,20,102.05,7.7
+GM,Consumer Cyclical,Auto Manufacturers,17.7,5.47,,1.42,68235.0,0.87,2.1,6.3,2.9,202.59,buy,24,102.08,26.2
+FDX,Industrials,Integrated Freight & Logistics,15.62,13.81,,1.3,67876.0,1.66,4.7,14.8,11.9,98.73,buy,26,357.08,23.2
+ROST,Consumer Cyclical,Apparel Retail,22.65,21.37,,0.86,61226.0,0.92,10.9,43.0,11.7,71.07,buy,19,264.79,37.5
+HPQ,Technology,Computer Hardware,10.44,7.76,,1.17,24236.0,4.51,4.0,2679.6,9.3,1975.9,underperform,17,27.85,1.8
+ORLY,Consumer Cyclical,Auto Parts,26.33,23.41,,0.53,68840.0,0.0,14.3,,8.8,,buy,27,106.41,24.0
+HON,Industrials,Conglomerates,10.77,22.0,,0.85,68956.0,1.25,18.7,44.4,1.3,76.1,buy,23,256.61,18.1
+TGT,Consumer Defensive,Discount Stores,14.74,16.24,,0.88,71818.0,2.85,4.5,29.0,7.1,104.36,hold,35,172.11,8.5
+NUE,Basic Materials,Steel,15.51,9.97,,1.82,54232.0,0.91,9.3,17.6,32.0,29.44,strong_buy,16,305.5,26.7
+OXY,Energy,Oil & Gas E&P,10.66,9.12,,0.2,47845.0,2.28,33.0,13.2,19.0,28.8,buy,28,69.57,45.4
+CAH,Healthcare,Medical Distribution,34.14,18.27,,0.48,61002.0,0.78,0.7,,5.5,,buy,15,301.13,14.1
+NKE,Consumer Cyclical,Footwear & Accessories,16.26,24.68,,1.03,50233.0,4.75,6.7,21.6,-4.3,73.09,hold,38,36.34,7.5
+DAL,Industrials,Airlines,16.04,10.76,,1.39,52876.0,1.05,4.6,15.9,21.1,88.55,strong_buy,24,102.11,27.0
+PCAR,Industrials,Farm & Heavy Construction Machinery,19.76,15.05,,0.93,54514.0,1.32,9.5,13.7,19.0,72.15,buy,16,125.98,21.7
+BKR,Energy,Oil & Gas Equipment & Services,14.99,15.43,,1.09,43318.0,2.06,10.1,15.1,14.5,88.83,strong_buy,23,68.57,57.2
+GRMN,Technology,Scientific & Technical Instruments,26.04,23.65,,0.87,52236.0,1.52,25.6,22.4,12.2,2.35,hold,8,300.75,10.9
+EBAY,Consumer Cyclical,Internet Retail,21.89,14.56,,1.29,44019.0,1.2,16.9,46.0,13.7,163.4,buy,27,127.26,26.9
+F,Consumer Cyclical,Auto Manufacturers,,6.13,,1.88,45363.0,5.18,-4.2,-18.4,-2.0,447.6,buy,19,15.02,32.2
+XYZ,Technology,Software - Infrastructure,95.0,13.41,,2.52,43646.0,0.0,1.8,2.0,9.9,32.95,buy,45,101.16,40.1
+PYPL,Financial Services,Credit Services,10.12,8.99,,1.28,44066.0,1.03,13.8,23.8,2.0,73.15,hold,35,57.08,7.6
+VST,Utilities,Utilities - Independent Power Producers,17.49,13.5,,1.4,43918.0,0.72,13.1,46.3,27.7,336.81,strong_buy,23,197.49,52.6
+AIG,Financial Services,Insurance - Diversified,11.88,8.32,,0.47,37753.0,2.7,11.8,8.2,16.4,26.75,buy,20,88.9,22.1
+CCL,Consumer Cyclical,Travel Services,12.48,11.02,,2.43,38086.0,2.11,11.4,24.0,3.5,177.11,buy,27,34.27,21.0
+COIN,Financial Services,Financial Data & Stock Exchanges,,36.26,,3.41,23908.0,0.0,-12.9,-4.7,-34.2,49.4,buy,35,177.28,96.3
+SYY,Consumer Defensive,Food Distribution,20.3,14.14,,0.65,37575.0,2.83,2.1,58.7,2.8,382.58,none,12,91.25,19.5
+BIIB,Healthcare,Drug Manufacturers - General,127.45,18.13,,0.08,43518.0,0.0,3.4,1.9,10.6,41.23,buy,32,293.32,-0.4
+IBKR,Financial Services,Capital Markets,28.68,22.74,,1.36,128027.0,0.77,16.7,23.7,13.5,154.31,buy,16,102.72,36.7
+UAL,Industrials,Airlines,9.89,8.76,,1.35,35098.0,0.0,5.5,22.3,17.4,193.16,strong_buy,23,151.39,40.1
+KMB,Consumer Defensive,Household & Personal Products,19.78,14.58,,0.27,63614.0,4.9,19.9,78.4,-0.4,211.87,buy,17,118.06,13.9
+HSY,Consumer Defensive,Confectioners,19.61,18.34,,0.04,34838.0,3.26,14.6,38.0,3.0,111.37,hold,21,180.81,4.3
+TWLO,Technology,Software - Infrastructure,21.44,25.78,,1.51,27338.0,0.0,21.8,14.9,19.9,11.53,buy,29,264.8,49.9
+FISV,,,,5.89,,,24910.0,,,,,,hold,29,65.49,39.9
+HAL,Energy,Oil & Gas Equipment & Services,11.34,9.18,,0.78,22316.0,2.54,8.9,18.8,1.8,73.45,buy,25,43.08,59.7
+VRSN,Technology,Software - Infrastructure,34.39,29.58,,0.65,29089.0,0.99,49.1,,5.7,,buy,5,347.4,7.1
+LVS,Consumer Cyclical,Resorts & Casinos,14.94,11.89,,0.73,22860.0,3.2,11.8,207.1,-3.5,,buy,19,48.36,32.6
+DOW,Basic Materials,Chemicals,,13.85,,0.43,18162.0,5.49,-2.1,-3.2,13.0,107.57,hold,18,34.06,35.7
+IFF,Basic Materials,Specialty Chemicals,226.63,20.56,,0.89,19861.0,1.97,1.7,-7.4,3.9,51.38,buy,16,98.62,24.3
+EFX,Industrials,Consulting Services,26.93,17.33,,1.27,19478.0,1.31,11.3,15.4,9.6,112.84,buy,20,206.8,24.2
+DD,Basic Materials,Specialty Chemicals,51.87,18.19,,1.04,19730.0,1.59,4.3,2.2,4.1,23.23,buy,17,174.24,17.0
+FSLR,Technology,Solar,7.99,5.96,,1.75,14853.0,0.0,37.1,18.7,-22.8,2.99,buy,30,244.2,76.7
+SNA,Industrials,Tools & Accessories,17.24,16.07,,0.74,17245.0,2.96,19.2,17.3,-0.7,21.38,buy,9,399.11,19.4
+SWKS,Technology,Semiconductors,67.04,10.18,,1.48,17950.0,0.0,4.3,3.0,-5.0,46.38,hold,18,79.94,4.6
+AVY,Consumer Cyclical,Packaging & Containers,18.71,15.66,,0.75,13055.0,2.25,7.6,30.8,5.2,151.55,buy,10,202.8,17.3
+DECK,Consumer Cyclical,Footwear & Accessories,9.67,8.92,,1.09,9742.0,0.0,19.0,44.3,3.5,23.24,hold,23,96.2,31.8
+MOS,Basic Materials,Agricultural Inputs,,17.05,,0.8,6628.0,4.22,-9.4,-9.0,-10.2,53.37,buy,18,24.89,19.4
+BABA,Consumer Cyclical,Internet Retail,12.32,9.13,,0.43,206331.0,1.23,11.0,9.7,9.6,21.57,strong_buy,40,155.1,87.1
+SPCX,Industrials,Aerospace & Defense,621.88,54.42,,,2026974.0,0.0,-8.6,,161.4,22.19,buy,39,252.42,69.1
+NBIS,Communication Services,Internet Content & Information,,-29.44,,1.66,25064.0,0.0,5.7,1.5,571.3,130.88,buy,22,224.95,162.9
+ASML,Technology,Semiconductor Equipment & Materials,31.39,19.87,,1.37,490247.0,0.73,34.1,65.6,55.2,8.9,strong_buy,16,1986.31,56.2
+TSM,Technology,Semiconductors,20.57,13.55,,1.24,1646135.0,1.25,51.1,41.9,50.9,15.19,strong_buy,20,590.09,85.9
+RKLB,Industrials,Aerospace & Defense,,796.59,,3.16,38373.0,0.0,-25.7,-6.4,72.7,2.07,buy,22,90.32,58.4
+OKLO,Utilities,Utilities - Independent Power Producers,,-16.04,,1.36,3560.0,0.0,0.0,-6.8,,0.12,buy,23,46.78,156.6
+NOK,Technology,Communication Equipment,46.56,15.46,,0.77,42159.0,1.8,3.8,3.9,9.7,15.81,buy,12,13.91,86.7
+SDA,Consumer Cyclical,Auto & Truck Dealerships,9.71,1.94,,-0.06,29.0,0.0,0.6,8.0,29.5,91.51,none,,,
+RIOT,Financial Services,Capital Markets,,-18.02,,3.77,6108.0,0.0,-210.8,-50.5,0.7,32.31,strong_buy,23,32.89,102.0
+ARM,Technology,Semiconductors,179.82,50.56,,3.98,167391.0,0.0,17.1,11.3,27.1,5.5,buy,40,267.73,71.1
