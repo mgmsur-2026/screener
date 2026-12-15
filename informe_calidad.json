@@ -97,11 +97,8 @@
   {
    "chequeo": "Ratios corregidos automáticamente con el precio de BYMA",
    "severidad": "Aviso",
-   "cantidad": 2,
-   "especies": [
-    "LIN",
-    "ISRG"
-   ],
+   "cantidad": 0,
+   "especies": [],
    "recomendacion": "El ratio estimado con el precio del Excel no coincidía con el precio real de BYMA; quedó guardado en ratios_verificados.csv."
   },
   {
@@ -204,10 +201,11 @@
   {
    "chequeo": "Alertas de volumen BYMA hoy",
    "severidad": "Info",
-   "cantidad": 7,
+   "cantidad": 8,
    "especies": [
     "ORCL",
     "AMGN",
+    "AXP",
     "MRSH",
     "MMM",
     "HWM",
@@ -219,7 +217,7 @@
   {
    "chequeo": "Alertas de volumen BYMA en las últimas 60 ruedas que hoy ya no figuran",
    "severidad": "Info",
-   "cantidad": 102,
+   "cantidad": 101,
    "especies": [
     "NVDA",
     "GOOGL",
