@@ -1,11 +1,12 @@
 {
  "fecha": "2026-12-15",
+ "ventana_anios": 10,
  "umbral_giro_pct": 20.0,
  "tickers_estudiados": 185,
  "tickers_totales": 190,
  "global": {
   "alza_meses": {
-   "n": 2025,
+   "n": 2027,
    "mediana": 3.2,
    "p25": 1.3,
    "p75": 8.8
@@ -20,7 +21,7 @@
  "por_pais": {
   "USA": {
    "alza_meses": {
-    "n": 1592,
+    "n": 1594,
     "mediana": 3.6,
     "p25": 1.4,
     "p75": 10.8
@@ -134,10 +135,10 @@
   },
   "Energy": {
    "alza_meses": {
-    "n": 87,
-    "mediana": 3.6,
-    "p25": 1.9,
-    "p75": 8.5
+    "n": 88,
+    "mediana": 3.7,
+    "p25": 2.0,
+    "p75": 8.4
    },
    "caida_meses": {
     "n": 86,
@@ -148,10 +149,10 @@
   },
   "Industrials": {
    "alza_meses": {
-    "n": 152,
+    "n": 153,
     "mediana": 4.0,
     "p25": 1.8,
-    "p75": 11.7
+    "p75": 11.8
    },
    "caida_meses": {
     "n": 148,
@@ -219,13 +220,13 @@
  },
  "chequeo_umbral_15": {
   "alza_meses": {
-   "n": 3420,
+   "n": 3419,
    "mediana": 2.0,
    "p25": 0.8,
    "p75": 4.7
   },
   "caida_meses": {
-   "n": 3375,
+   "n": 3376,
    "mediana": 1.4,
    "p25": 0.7,
    "p75": 2.7
@@ -242,12 +243,12 @@
   "rho": -0.069,
   "p_una_cola": 0.9995,
   "tickers": 175,
-  "pares": 1859
+  "pares": 1861
  },
  "advertencias": [
   "Solo se estudian los tickers que hoy están en el listado: las especies que quebraron o salieron no están (sesgo de supervivencia).",
   "Los giros del ZigZag se confirman después de que el precio se aleja 20%: sirve para estudiar plazos, no para decir cuándo se habría detectado un giro.",
-  "Con 20% y 8-10 años cada ticker tiene pocos tramos (a menudo 4 a 12): las medianas por ticker son orientativas.",
+  "Con 20% y 10 años cada ticker tiene pocos tramos (a menudo 4 a 12): las medianas por ticker son orientativas. Los mercados de hace 8-10 años (p. ej. tecnológicas) pudieron comportarse distinto que los actuales.",
   "La etapa compara el tramo actual con los tramos completos anteriores del MISMO ticker; no es un pronóstico de cuándo termina.",
   "La prueba contra el azar usa series con los mismos retornos en orden mezclado: elimina la estructura temporal pero también el agrupamiento de volatilidad."
  ]
