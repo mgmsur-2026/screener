@@ -47,11 +47,12 @@
   {
    "chequeo": "Precio del CEDEAR apartado del valor teórico (ratio confirmado, diferencia menor a 6%)",
    "severidad": "Aviso",
-   "cantidad": 3,
+   "cantidad": 4,
    "especies": [
-    "TJX",
-    "BKR",
-    "LOMA"
+    "UNP",
+    "ROST",
+    "LVS",
+    "IFF"
    ],
    "recomendacion": "El ratio es correcto: la diferencia viene de que el último precio operado en BYMA (poco líquido) se aparta del teórico. No hace falta corregir nada."
   },
@@ -96,7 +97,7 @@
    "severidad": "Aviso",
    "cantidad": 1,
    "especies": [
-    "BKNG"
+    "SHW"
    ],
    "recomendacion": "El ratio estimado con el precio del Excel no coincidía con el precio real de BYMA; quedó guardado en ratios_verificados.csv."
   },
@@ -200,9 +201,11 @@
   {
    "chequeo": "Alertas de volumen BYMA hoy",
    "severidad": "Info",
-   "cantidad": 3,
+   "cantidad": 5,
    "especies": [
+    "ORCL",
     "AMGN",
+    "MRSH",
     "TRVV",
     "AIG"
    ],
@@ -211,7 +214,7 @@
   {
    "chequeo": "Alertas de volumen BYMA en las últimas 60 ruedas que hoy ya no figuran",
    "severidad": "Info",
-   "cantidad": 105,
+   "cantidad": 104,
    "especies": [
     "NVDA",
     "GOOGL",
@@ -224,10 +227,10 @@
     "JPM",
     "ABBV",
     "CSCO",
-    "ORCL",
     "PG",
     "BA.C",
-    "HD"
+    "HD",
+    "INTC"
    ],
    "recomendacion": "Mirar las fechas en la columna «Alertas BYMA 60r (fechas)» y compararlas con el gráfico."
   }
