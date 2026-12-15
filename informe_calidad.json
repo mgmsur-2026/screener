@@ -6,7 +6,7 @@
   "Yahoo .BA (respaldo)": 68,
   "Sin datos": 12
  },
- "criticos": 12,
+ "criticos": 13,
  "chequeos": [
   {
    "chequeo": "Volumen BYMA con escala de EE. UU. (descartado)",
@@ -38,20 +38,20 @@
   {
    "chequeo": "Precio en pesos que no coincide con el de BYMA",
    "severidad": "Crítico",
-   "cantidad": 0,
-   "especies": [],
+   "cantidad": 1,
+   "especies": [
+    "SDA"
+   ],
    "recomendacion": "Revisar el ratio y el dólar. Si el ratio inferido es correcto, copiarlo de ajustes_sugeridos.csv a ajustes.csv."
   },
   {
    "chequeo": "Precio del CEDEAR apartado del valor teórico (ratio confirmado, diferencia menor a 6%)",
    "severidad": "Aviso",
-   "cantidad": 5,
+   "cantidad": 3,
    "especies": [
     "TJX",
     "BKR",
-    "SWKS",
-    "RICH",
-    "LEDE"
+    "LOMA"
    ],
    "recomendacion": "El ratio es correcto: la diferencia viene de que el último precio operado en BYMA (poco líquido) se aparta del teórico. No hace falta corregir nada."
   },
@@ -94,9 +94,8 @@
   {
    "chequeo": "Ratios corregidos automáticamente con el precio de BYMA",
    "severidad": "Aviso",
-   "cantidad": 2,
+   "cantidad": 1,
    "especies": [
-    "TMUS",
     "BKNG"
    ],
    "recomendacion": "El ratio estimado con el precio del Excel no coincidía con el precio real de BYMA; quedó guardado en ratios_verificados.csv."
