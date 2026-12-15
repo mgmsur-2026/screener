@@ -1,0 +1,254 @@
+{
+ "fecha": "2026-12-15",
+ "umbral_giro_pct": 20.0,
+ "tickers_estudiados": 185,
+ "tickers_totales": 190,
+ "global": {
+  "alza_meses": {
+   "n": 2025,
+   "mediana": 3.2,
+   "p25": 1.3,
+   "p75": 8.8
+  },
+  "caida_meses": {
+   "n": 1981,
+   "mediana": 2.1,
+   "p25": 1.0,
+   "p75": 4.2
+  }
+ },
+ "por_pais": {
+  "USA": {
+   "alza_meses": {
+    "n": 1592,
+    "mediana": 3.6,
+    "p25": 1.4,
+    "p75": 10.8
+   },
+   "caida_meses": {
+    "n": 1559,
+    "mediana": 2.4,
+    "p25": 1.1,
+    "p75": 4.8
+   }
+  },
+  "ARG": {
+   "alza_meses": {
+    "n": 433,
+    "mediana": 2.4,
+    "p25": 1.1,
+    "p75": 4.6
+   },
+   "caida_meses": {
+    "n": 422,
+    "mediana": 1.5,
+    "p25": 0.7,
+    "p75": 2.5
+   }
+  }
+ },
+ "por_sector": {
+  "Technology": {
+   "alza_meses": {
+    "n": 511,
+    "mediana": 3.4,
+    "p25": 1.5,
+    "p75": 9.3
+   },
+   "caida_meses": {
+    "n": 495,
+    "mediana": 2.0,
+    "p25": 1.1,
+    "p75": 3.8
+   }
+  },
+  "Consumer Cyclical": {
+   "alza_meses": {
+    "n": 210,
+    "mediana": 2.9,
+    "p25": 1.3,
+    "p75": 9.0
+   },
+   "caida_meses": {
+    "n": 206,
+    "mediana": 2.2,
+    "p25": 1.1,
+    "p75": 4.0
+   }
+  },
+  "Communication Services": {
+   "alza_meses": {
+    "n": 50,
+    "mediana": 4.8,
+    "p25": 2.0,
+    "p75": 17.3
+   },
+   "caida_meses": {
+    "n": 48,
+    "mediana": 3.9,
+    "p25": 2.0,
+    "p75": 6.1
+   }
+  },
+  "Healthcare": {
+   "alza_meses": {
+    "n": 134,
+    "mediana": 5.4,
+    "p25": 2.2,
+    "p75": 15.5
+   },
+   "caida_meses": {
+    "n": 135,
+    "mediana": 3.5,
+    "p25": 1.7,
+    "p75": 6.6
+   }
+  },
+  "Financial Services": {
+   "alza_meses": {
+    "n": 220,
+    "mediana": 2.5,
+    "p25": 0.7,
+    "p75": 11.7
+   },
+   "caida_meses": {
+    "n": 214,
+    "mediana": 1.8,
+    "p25": 0.9,
+    "p75": 3.8
+   }
+  },
+  "Consumer Defensive": {
+   "alza_meses": {
+    "n": 61,
+    "mediana": 12.1,
+    "p25": 3.7,
+    "p75": 22.3
+   },
+   "caida_meses": {
+    "n": 66,
+    "mediana": 4.3,
+    "p25": 2.6,
+    "p75": 9.3
+   }
+  },
+  "Energy": {
+   "alza_meses": {
+    "n": 87,
+    "mediana": 3.6,
+    "p25": 1.9,
+    "p75": 8.5
+   },
+   "caida_meses": {
+    "n": 86,
+    "mediana": 3.0,
+    "p25": 1.5,
+    "p75": 4.9
+   }
+  },
+  "Industrials": {
+   "alza_meses": {
+    "n": 152,
+    "mediana": 4.0,
+    "p25": 1.8,
+    "p75": 11.7
+   },
+   "caida_meses": {
+    "n": 148,
+    "mediana": 3.0,
+    "p25": 1.4,
+    "p75": 5.0
+   }
+  },
+  "Basic Materials": {
+   "alza_meses": {
+    "n": 98,
+    "mediana": 3.3,
+    "p25": 1.8,
+    "p75": 9.0
+   },
+   "caida_meses": {
+    "n": 96,
+    "mediana": 3.0,
+    "p25": 1.6,
+    "p75": 5.7
+   }
+  },
+  "Utilities": {
+   "alza_meses": {
+    "n": 51,
+    "mediana": 1.1,
+    "p25": 0.4,
+    "p75": 3.8
+   },
+   "caida_meses": {
+    "n": 48,
+    "mediana": 1.3,
+    "p25": 0.5,
+    "p75": 2.8
+   }
+  },
+  "Real Estate": {
+   "alza_meses": {
+    "n": 14,
+    "mediana": 3.0,
+    "p25": 1.0,
+    "p75": 13.7
+   },
+   "caida_meses": {
+    "n": 14,
+    "mediana": 1.7,
+    "p25": 1.0,
+    "p75": 5.9
+   }
+  },
+  "?": {
+   "alza_meses": {
+    "n": 437,
+    "mediana": 2.4,
+    "p25": 1.1,
+    "p75": 4.7
+   },
+   "caida_meses": {
+    "n": 425,
+    "mediana": 1.6,
+    "p25": 0.7,
+    "p75": 2.5
+   }
+  }
+ },
+ "chequeo_umbral_15": {
+  "alza_meses": {
+   "n": 3420,
+   "mediana": 2.0,
+   "p25": 0.8,
+   "p75": 4.7
+  },
+  "caida_meses": {
+   "n": 3375,
+   "mediana": 1.4,
+   "p25": 0.7,
+   "p75": 2.7
+  }
+ },
+ "ritmo_regular": {
+  "evaluados": 178,
+  "regulares": 6,
+  "esperado_por_azar": 17.8,
+  "p_binomial_una_cola": 0.9998,
+  "lectura": "La cantidad de tickers con plazos parejos NO supera lo esperable por azar: no hay evidencia de plazos repetidos."
+ },
+ "caida_larga_alza_grande": {
+  "rho": -0.069,
+  "p_una_cola": 0.9995,
+  "tickers": 175,
+  "pares": 1859
+ },
+ "advertencias": [
+  "Solo se estudian los tickers que hoy están en el listado: las especies que quebraron o salieron no están (sesgo de supervivencia).",
+  "Los giros del ZigZag se confirman después de que el precio se aleja 20%: sirve para estudiar plazos, no para decir cuándo se habría detectado un giro.",
+  "Con 20% y 8-10 años cada ticker tiene pocos tramos (a menudo 4 a 12): las medianas por ticker son orientativas.",
+  "La etapa compara el tramo actual con los tramos completos anteriores del MISMO ticker; no es un pronóstico de cuándo termina.",
+  "La prueba contra el azar usa series con los mismos retornos en orden mezclado: elimina la estructura temporal pero también el agrupamiento de volatilidad."
+ ]
+}
