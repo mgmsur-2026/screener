@@ -1,13 +1,13 @@
 {
- "fecha": "2026-12-14",
+ "fecha": "2026-12-15",
  "total": {
   "n": 189,
-  "sobre_sma50": 28.6,
+  "sobre_sma50": 27.0,
   "sobre_sma200": 39.7,
   "alcistas": 19.0,
-  "suben_hoy": 32.8,
+  "suben_hoy": 32.3,
   "maximos_52s": 2,
-  "minimos_52s": 11,
+  "minimos_52s": 10,
   "regimen": "Débil"
  },
  "cedears": {
@@ -22,35 +22,35 @@
  },
  "locales": {
   "n": 22,
-  "sobre_sma50": 40.9,
+  "sobre_sma50": 27.3,
   "sobre_sma200": 18.2,
   "alcistas": 9.1,
-  "suben_hoy": 72.7,
+  "suben_hoy": 68.2,
   "maximos_52s": 0,
-  "minimos_52s": 2,
-  "regimen": "Neutro"
+  "minimos_52s": 1,
+  "regimen": "Débil"
  },
  "sectores": [
   {
    "sector": "ARG · Materiales",
    "n": 3,
-   "perf_1m_pct": 9.8,
+   "perf_1m_pct": 9.1,
    "fr_3m_pct": null,
    "sobre_sma50": 100.0
   },
   {
    "sector": "ARG · Energía",
    "n": 5,
-   "perf_1m_pct": 7.4,
+   "perf_1m_pct": 3.3,
    "fr_3m_pct": null,
-   "sobre_sma50": 20.0
+   "sobre_sma50": 0.0
   },
   {
    "sector": "ARG · Finanzas",
    "n": 6,
-   "perf_1m_pct": -0.3,
+   "perf_1m_pct": -0.4,
    "fr_3m_pct": null,
-   "sobre_sma50": 33.3
+   "sobre_sma50": 16.7
   },
   {
    "sector": "Consumer Defensive",

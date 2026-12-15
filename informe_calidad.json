@@ -1,12 +1,12 @@
 {
- "fecha": "2026-12-14",
+ "fecha": "2026-12-15",
  "especies": 189,
  "cobertura_volumen": {
   "data912": 109,
   "Yahoo .BA (respaldo)": 68,
   "Sin datos": 12
  },
- "criticos": 15,
+ "criticos": 28,
  "chequeos": [
   {
    "chequeo": "Volumen BYMA con escala de EE. UU. (descartado)",
@@ -38,64 +38,48 @@
   {
    "chequeo": "Precio en pesos que no coincide con el de BYMA",
    "severidad": "Crítico",
-   "cantidad": 3,
+   "cantidad": 16,
    "especies": [
     "CVS",
     "BX",
-    "BKR"
+    "BKR",
+    "RICH",
+    "YPFD",
+    "PAMP",
+    "BYMA",
+    "TXAR",
+    "LOMA",
+    "CEPU",
+    "TGNO4",
+    "EDN",
+    "TECO2",
+    "CRES",
+    "IRSA"
    ],
    "recomendacion": "Revisar el ratio y el dólar. Si el ratio inferido es correcto, copiarlo de ajustes_sugeridos.csv a ajustes.csv."
   },
   {
    "chequeo": "Ratios corregidos automáticamente con el precio de BYMA",
    "severidad": "Aviso",
-   "cantidad": 85,
-   "especies": [
-    "NVDA",
-    "MSFT",
-    "AMZN",
-    "GOOGL",
-    "META",
-    "AVGO",
-    "LLY",
-    "BRKB",
-    "JPM",
-    "AMD",
-    "V",
-    "XOM",
-    "JNJ",
-    "MA",
-    "CVX"
-   ],
+   "cantidad": 0,
+   "especies": [],
    "recomendacion": "El ratio estimado con el precio del Excel no coincidía con el precio real de BYMA; quedó guardado en ratios_verificados.csv."
   },
   {
    "chequeo": "Ratios aún estimados con el precio del Excel (sin verificar con BYMA)",
    "severidad": "Aviso",
-   "cantidad": 82,
+   "cantidad": 3,
    "especies": [
-    "AAPL",
-    "TSLA",
-    "WMT",
-    "MU",
-    "ABBV",
-    "COST",
-    "PLTR",
-    "KO",
-    "MRK",
-    "BA.C",
-    "INTC",
-    "TXN",
-    "NFLX",
-    "WFC",
-    "TMO"
+    "CVS",
+    "BX",
+    "BKR"
    ],
    "recomendacion": "Pueden saltar de un día a otro si el precio del Excel está viejo. Cargar el ratio en ajustes.csv (Símbolo, Ratio, valor) lo fija."
   },
   {
    "chequeo": "Análisis de EE. UU. y de BYMA que no coinciden",
    "severidad": "Aviso",
-   "cantidad": 50,
+   "cantidad": 51,
    "especies": [
     "AAPL",
     "MSFT",
