@@ -6,7 +6,7 @@
   "Yahoo .BA (respaldo)": 68,
   "Sin datos": 12
  },
- "criticos": 13,
+ "criticos": 12,
  "chequeos": [
   {
    "chequeo": "Volumen BYMA con escala de EE. UU. (descartado)",
@@ -38,21 +38,23 @@
   {
    "chequeo": "Precio en pesos que no coincide con el de BYMA",
    "severidad": "Crítico",
-   "cantidad": 1,
-   "especies": [
-    "SDA"
-   ],
+   "cantidad": 0,
+   "especies": [],
    "recomendacion": "Revisar el ratio y el dólar. Si el ratio inferido es correcto, copiarlo de ajustes_sugeridos.csv a ajustes.csv."
   },
   {
    "chequeo": "Precio del CEDEAR apartado del valor teórico (ratio confirmado, diferencia menor a 6%)",
    "severidad": "Aviso",
-   "cantidad": 4,
+   "cantidad": 8,
    "especies": [
+    "BRKB",
     "TJX",
+    "HOOD",
     "GRMN",
+    "VST",
     "IFF",
-    "TXAR"
+    "RKLB",
+    "SDA"
    ],
    "recomendacion": "El ratio es correcto: la diferencia viene de que el último precio operado en BYMA (poco líquido) se aparta del teórico. No hace falta corregir nada."
   },
@@ -95,8 +97,11 @@
   {
    "chequeo": "Ratios corregidos automáticamente con el precio de BYMA",
    "severidad": "Aviso",
-   "cantidad": 0,
-   "especies": [],
+   "cantidad": 2,
+   "especies": [
+    "LIN",
+    "ISRG"
+   ],
    "recomendacion": "El ratio estimado con el precio del Excel no coincidía con el precio real de BYMA; quedó guardado en ratios_verificados.csv."
   },
   {
@@ -109,7 +114,7 @@
   {
    "chequeo": "Análisis de EE. UU. y de BYMA que no coinciden",
    "severidad": "Aviso",
-   "cantidad": 54,
+   "cantidad": 53,
    "especies": [
     "AAPL",
     "MSFT",
@@ -199,20 +204,22 @@
   {
    "chequeo": "Alertas de volumen BYMA hoy",
    "severidad": "Info",
-   "cantidad": 5,
+   "cantidad": 7,
    "especies": [
     "ORCL",
     "AMGN",
     "MRSH",
+    "MMM",
+    "HWM",
     "TRVV",
-    "AIG"
+    "NUE"
    ],
    "recomendacion": "Radar de atención; no es una señal de compra."
   },
   {
    "chequeo": "Alertas de volumen BYMA en las últimas 60 ruedas que hoy ya no figuran",
    "severidad": "Info",
-   "cantidad": 104,
+   "cantidad": 102,
    "especies": [
     "NVDA",
     "GOOGL",
