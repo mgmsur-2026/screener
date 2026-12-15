@@ -68,7 +68,7 @@
     "n": 210,
     "mediana": 2.9,
     "p25": 1.3,
-    "p75": 9.0
+    "p75": 8.9
    },
    "caida_meses": {
     "n": 206,
@@ -107,10 +107,10 @@
   },
   "Financial Services": {
    "alza_meses": {
-    "n": 220,
+    "n": 221,
     "mediana": 2.5,
     "p25": 0.7,
-    "p75": 11.7
+    "p75": 11.8
    },
    "caida_meses": {
     "n": 214,
@@ -191,10 +191,10 @@
   },
   "Real Estate": {
    "alza_meses": {
-    "n": 14,
-    "mediana": 3.0,
-    "p25": 1.0,
-    "p75": 13.7
+    "n": 13,
+    "mediana": 2.3,
+    "p25": 0.8,
+    "p75": 16.2
    },
    "caida_meses": {
     "n": 14,
@@ -220,13 +220,13 @@
  },
  "chequeo_umbral_15": {
   "alza_meses": {
-   "n": 3419,
+   "n": 3420,
    "mediana": 2.0,
    "p25": 0.8,
    "p75": 4.7
   },
   "caida_meses": {
-   "n": 3376,
+   "n": 3375,
    "mediana": 1.4,
    "p25": 0.7,
    "p75": 2.7
@@ -234,16 +234,16 @@
  },
  "ritmo_regular": {
   "evaluados": 178,
-  "regulares": 6,
+  "regulares": 5,
   "esperado_por_azar": 17.8,
-  "p_binomial_una_cola": 0.9998,
+  "p_binomial_una_cola": 0.9999,
   "lectura": "La cantidad de tickers con plazos parejos NO supera lo esperable por azar: no hay evidencia de plazos repetidos."
  },
  "caida_larga_alza_grande": {
   "rho": -0.069,
-  "p_una_cola": 0.9995,
+  "p_una_cola": 1.0,
   "tickers": 175,
-  "pares": 1861
+  "pares": 1862
  },
  "advertencias": [
   "Solo se estudian los tickers que hoy están en el listado: las especies que quebraron o salieron no están (sesgo de supervivencia).",
