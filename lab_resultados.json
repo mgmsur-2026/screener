@@ -1,16 +1,16 @@
 {
  "periodo_prueba": [
-  "2025-05-09",
-  "2026-12-07"
+  "2025-05-12",
+  "2026-12-08"
  ],
- "ic_medio": -0.001,
- "icir": -0.01,
+ "ic_medio": -0.0094,
+ "icir": -0.05,
  "canasta": {
   "periodos": 82,
-  "retorno_medio_pct": 0.85,
-  "universo_medio_pct": 0.46,
-  "exceso_pct": 0.4,
-  "periodos_que_gana_pct": 50.0
+  "retorno_medio_pct": 0.68,
+  "universo_medio_pct": 0.25,
+  "exceso_pct": 0.43,
+  "periodos_que_gana_pct": 46.3
  },
  "fecha": "2026-12-15",
  "motor": "Qlib (Alpha158 + LightGBM)",
@@ -18,67 +18,67 @@
  "tickers": 187,
  "horizonte_dias": 5,
  "tamano_canasta": 10,
- "dato_hasta": "2026-12-14",
+ "dato_hasta": "2026-12-15",
  "ranking_actual": [
   {
-   "simbolo": "SDA",
-   "puntaje": 0.3969
+   "simbolo": "INTC",
+   "puntaje": 0.2195
   },
   {
    "simbolo": "OKLO",
-   "puntaje": 0.3027
-  },
-  {
-   "simbolo": "RIOT",
-   "puntaje": 0.2159
-  },
-  {
-   "simbolo": "TWLO",
-   "puntaje": 0.2099
-  },
-  {
-   "simbolo": "ARM",
-   "puntaje": 0.1219
-  },
-  {
-   "simbolo": "PANW",
-   "puntaje": 0.0972
+   "puntaje": 0.2132
   },
   {
    "simbolo": "NBIS",
-   "puntaje": 0.0964
+   "puntaje": 0.1941
   },
   {
-   "simbolo": "INTC",
-   "puntaje": 0.0911
+   "simbolo": "ARM",
+   "puntaje": 0.1104
   },
   {
-   "simbolo": "CRWD",
-   "puntaje": 0.0789
+   "simbolo": "RIOT",
+   "puntaje": 0.0979
   },
   {
-   "simbolo": "NOW",
-   "puntaje": 0.0532
+   "simbolo": "CRES",
+   "puntaje": 0.0714
   },
   {
-   "simbolo": "XYZ",
-   "puntaje": 0.0489
+   "simbolo": "HOOD",
+   "puntaje": 0.0587
   },
   {
-   "simbolo": "GILD",
-   "puntaje": 0.0479
+   "simbolo": "SDA",
+   "puntaje": 0.0579
   },
   {
-   "simbolo": "CSCO",
-   "puntaje": 0.046
+   "simbolo": "EDN",
+   "puntaje": 0.0529
   },
   {
-   "simbolo": "NOKA",
-   "puntaje": 0.0453
+   "simbolo": "METR",
+   "puntaje": 0.0455
   },
   {
-   "simbolo": "SLB",
-   "puntaje": 0.0432
+   "simbolo": "CEPU",
+   "puntaje": 0.0409
+  },
+  {
+   "simbolo": "PAMP",
+   "puntaje": 0.0409
+  },
+  {
+   "simbolo": "BYMA",
+   "puntaje": 0.0393
+  },
+  {
+   "simbolo": "FISV",
+   "puntaje": 0.0377
+  },
+  {
+   "simbolo": "YPFD",
+   "puntaje": 0.0318
   }
  ],
  "nota": "Experimento de investigación con precios históricos de Yahoo: no es una recomendación; resultados pasados no garantizan resultados futuros."
