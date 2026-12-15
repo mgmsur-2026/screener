@@ -47,14 +47,12 @@
   {
    "chequeo": "Precio del CEDEAR apartado del valor teórico (ratio confirmado, diferencia menor a 6%)",
    "severidad": "Aviso",
-   "cantidad": 6,
+   "cantidad": 4,
    "especies": [
-    "UNP",
     "TJX",
-    "LVS",
+    "GRMN",
     "IFF",
-    "SWKS",
-    "LEDE"
+    "TXAR"
    ],
    "recomendacion": "El ratio es correcto: la diferencia viene de que el último precio operado en BYMA (poco líquido) se aparta del teórico. No hace falta corregir nada."
   },
@@ -97,10 +95,8 @@
   {
    "chequeo": "Ratios corregidos automáticamente con el precio de BYMA",
    "severidad": "Aviso",
-   "cantidad": 1,
-   "especies": [
-    "SHW"
-   ],
+   "cantidad": 0,
+   "especies": [],
    "recomendacion": "El ratio estimado con el precio del Excel no coincidía con el precio real de BYMA; quedó guardado en ratios_verificados.csv."
   },
   {
