@@ -6,7 +6,7 @@
   "Yahoo .BA (respaldo)": 68,
   "Sin datos": 12
  },
- "criticos": 15,
+ "criticos": 12,
  "chequeos": [
   {
    "chequeo": "Volumen BYMA con escala de EE. UU. (descartado)",
@@ -38,13 +38,20 @@
   {
    "chequeo": "Precio en pesos que no coincide con el de BYMA",
    "severidad": "Crítico",
+   "cantidad": 0,
+   "especies": [],
+   "recomendacion": "Revisar el ratio y el dólar. Si el ratio inferido es correcto, copiarlo de ajustes_sugeridos.csv a ajustes.csv."
+  },
+  {
+   "chequeo": "Precio del CEDEAR apartado del valor teórico (ratio confirmado, diferencia menor a 6%)",
+   "severidad": "Aviso",
    "cantidad": 3,
    "especies": [
     "CVS",
     "BKR",
     "RICH"
    ],
-   "recomendacion": "Revisar el ratio y el dólar. Si el ratio inferido es correcto, copiarlo de ajustes_sugeridos.csv a ajustes.csv."
+   "recomendacion": "El ratio es correcto: la diferencia viene de que el último precio operado en BYMA (poco líquido) se aparta del teórico. No hace falta corregir nada."
   },
   {
    "chequeo": "CEDEARs cuya condición 6 (volumen de compra) usó el respaldo de EE. UU. por no tener serie BYMA",
