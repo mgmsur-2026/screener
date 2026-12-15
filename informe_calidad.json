@@ -47,12 +47,14 @@
   {
    "chequeo": "Precio del CEDEAR apartado del valor teórico (ratio confirmado, diferencia menor a 6%)",
    "severidad": "Aviso",
-   "cantidad": 4,
+   "cantidad": 6,
    "especies": [
     "UNP",
-    "ROST",
+    "TJX",
     "LVS",
-    "IFF"
+    "IFF",
+    "SWKS",
+    "LEDE"
    ],
    "recomendacion": "El ratio es correcto: la diferencia viene de que el último precio operado en BYMA (poco líquido) se aparta del teórico. No hace falta corregir nada."
   },
