@@ -59,6 +59,41 @@
    "recomendacion": "Revisar el ratio y el dólar. Si el ratio inferido es correcto, copiarlo de ajustes_sugeridos.csv a ajustes.csv."
   },
   {
+   "chequeo": "CEDEARs cuya condición 6 (volumen de compra) usó el respaldo de EE. UU. por no tener serie BYMA",
+   "severidad": "Aviso",
+   "cantidad": 14,
+   "especies": [
+    "UNH",
+    "UNP",
+    "DHR",
+    "ISRG",
+    "TJX",
+    "PSX",
+    "BNY",
+    "MRSH",
+    "ORLY",
+    "BKR",
+    "XYZ",
+    "TWLO",
+    "SDA",
+    "ARM"
+   ],
+   "recomendacion": "Sin serie BYMA con precios y volumen no se puede evaluar el volumen del CEDEAR; se usa el de EE. UU. hasta juntar historial."
+  },
+  {
+   "chequeo": "Picos de compra de EE. UU. (≥3x) en las últimas 10 ruedas",
+   "severidad": "Info",
+   "cantidad": 5,
+   "especies": [
+    "IBM",
+    "CRM",
+    "ADBE",
+    "BIIB",
+    "SDA"
+   ],
+   "recomendacion": "Alerta independiente: mirar si BYMA lo reflejó en las ruedas siguientes (columna «EE. UU. → BYMA»). No es una señal de compra."
+  },
+  {
    "chequeo": "Ratios corregidos automáticamente con el precio de BYMA",
    "severidad": "Aviso",
    "cantidad": 0,
@@ -79,7 +114,7 @@
   {
    "chequeo": "Análisis de EE. UU. y de BYMA que no coinciden",
    "severidad": "Aviso",
-   "cantidad": 51,
+   "cantidad": 50,
    "especies": [
     "AAPL",
     "MSFT",
