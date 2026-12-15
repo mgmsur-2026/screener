@@ -6,7 +6,7 @@
   "Yahoo .BA (respaldo)": 68,
   "Sin datos": 12
  },
- "criticos": 28,
+ "criticos": 15,
  "chequeos": [
   {
    "chequeo": "Volumen BYMA con escala de EE. UU. (descartado)",
@@ -38,45 +38,34 @@
   {
    "chequeo": "Precio en pesos que no coincide con el de BYMA",
    "severidad": "Crítico",
-   "cantidad": 16,
+   "cantidad": 3,
    "especies": [
     "CVS",
-    "BX",
     "BKR",
-    "RICH",
-    "YPFD",
-    "PAMP",
-    "BYMA",
-    "TXAR",
-    "LOMA",
-    "CEPU",
-    "TGNO4",
-    "EDN",
-    "TECO2",
-    "CRES",
-    "IRSA"
+    "RICH"
    ],
    "recomendacion": "Revisar el ratio y el dólar. Si el ratio inferido es correcto, copiarlo de ajustes_sugeridos.csv a ajustes.csv."
   },
   {
    "chequeo": "CEDEARs cuya condición 6 (volumen de compra) usó el respaldo de EE. UU. por no tener serie BYMA",
    "severidad": "Aviso",
-   "cantidad": 14,
+   "cantidad": 33,
    "especies": [
     "UNH",
+    "PM",
+    "TMO",
+    "LIN",
     "UNP",
+    "WELL",
     "DHR",
     "ISRG",
     "TJX",
+    "PLD",
     "PSX",
     "BNY",
     "MRSH",
-    "ORLY",
-    "BKR",
-    "XYZ",
-    "TWLO",
-    "SDA",
-    "ARM"
+    "BX",
+    "USB"
    ],
    "recomendacion": "Sin serie BYMA con precios y volumen no se puede evaluar el volumen del CEDEAR; se usa el de EE. UU. hasta juntar historial."
   },
@@ -103,18 +92,14 @@
   {
    "chequeo": "Ratios aún estimados con el precio del Excel (sin verificar con BYMA)",
    "severidad": "Aviso",
-   "cantidad": 3,
-   "especies": [
-    "CVS",
-    "BX",
-    "BKR"
-   ],
+   "cantidad": 0,
+   "especies": [],
    "recomendacion": "Pueden saltar de un día a otro si el precio del Excel está viejo. Cargar el ratio en ajustes.csv (Símbolo, Ratio, valor) lo fija."
   },
   {
    "chequeo": "Análisis de EE. UU. y de BYMA que no coinciden",
    "severidad": "Aviso",
-   "cantidad": 50,
+   "cantidad": 52,
    "especies": [
     "AAPL",
     "MSFT",
