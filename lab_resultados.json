@@ -3,16 +3,16 @@
   "2025-05-09",
   "2026-12-07"
  ],
- "ic_medio": -0.0006,
- "icir": -0.0,
+ "ic_medio": -0.001,
+ "icir": -0.01,
  "canasta": {
   "periodos": 82,
-  "retorno_medio_pct": 0.99,
-  "universo_medio_pct": 0.47,
-  "exceso_pct": 0.52,
+  "retorno_medio_pct": 0.85,
+  "universo_medio_pct": 0.46,
+  "exceso_pct": 0.4,
   "periodos_que_gana_pct": 50.0
  },
- "fecha": "2026-12-14",
+ "fecha": "2026-12-15",
  "motor": "Qlib (Alpha158 + LightGBM)",
  "error_qlib": "",
  "tickers": 187,
@@ -29,56 +29,56 @@
    "puntaje": 0.3027
   },
   {
-   "simbolo": "EDN",
-   "puntaje": 0.2671
-  },
-  {
    "simbolo": "RIOT",
    "puntaje": 0.2159
-  },
-  {
-   "simbolo": "YPFD",
-   "puntaje": 0.2115
   },
   {
    "simbolo": "TWLO",
    "puntaje": 0.2099
   },
   {
-   "simbolo": "CRES",
-   "puntaje": 0.1635
-  },
-  {
-   "simbolo": "LOMA",
-   "puntaje": 0.1459
-  },
-  {
-   "simbolo": "METR",
-   "puntaje": 0.1377
-  },
-  {
-   "simbolo": "LEDE",
-   "puntaje": 0.1312
-  },
-  {
    "simbolo": "ARM",
    "puntaje": 0.1219
   },
   {
-   "simbolo": "CEPU",
-   "puntaje": 0.1177
+   "simbolo": "PANW",
+   "puntaje": 0.0972
   },
   {
-   "simbolo": "IRSA",
-   "puntaje": 0.11
+   "simbolo": "NBIS",
+   "puntaje": 0.0964
   },
   {
-   "simbolo": "TECO2",
-   "puntaje": 0.1061
+   "simbolo": "INTC",
+   "puntaje": 0.0911
   },
   {
-   "simbolo": "TGSU2",
-   "puntaje": 0.1014
+   "simbolo": "CRWD",
+   "puntaje": 0.0789
+  },
+  {
+   "simbolo": "NOW",
+   "puntaje": 0.0532
+  },
+  {
+   "simbolo": "XYZ",
+   "puntaje": 0.0489
+  },
+  {
+   "simbolo": "GILD",
+   "puntaje": 0.0479
+  },
+  {
+   "simbolo": "CSCO",
+   "puntaje": 0.046
+  },
+  {
+   "simbolo": "NOKA",
+   "puntaje": 0.0453
+  },
+  {
+   "simbolo": "SLB",
+   "puntaje": 0.0432
   }
  ],
  "nota": "Experimento de investigación con precios históricos de Yahoo: no es una recomendación; resultados pasados no garantizan resultados futuros."
