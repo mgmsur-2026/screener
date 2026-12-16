@@ -47,7 +47,7 @@
   {
    "chequeo": "Precio del CEDEAR apartado del valor teórico (ratio confirmado, diferencia menor a 6%)",
    "severidad": "Aviso",
-   "cantidad": 58,
+   "cantidad": 57,
    "especies": [
     "NVDA",
     "TSLA",
@@ -106,22 +106,8 @@
   {
    "chequeo": "Ratios corregidos automáticamente con el precio de BYMA",
    "severidad": "Aviso",
-   "cantidad": 13,
-   "especies": [
-    "AVGO",
-    "PANW",
-    "CRWD",
-    "GEV",
-    "SNDK",
-    "ACN",
-    "ADBE",
-    "CEG",
-    "ORLY",
-    "COIN",
-    "TWLO",
-    "ASML",
-    "ARM"
-   ],
+   "cantidad": 0,
+   "especies": [],
    "recomendacion": "El ratio estimado con el precio del Excel no coincidía con el precio real de BYMA; quedó guardado en ratios_verificados.csv."
   },
   {
@@ -134,7 +120,7 @@
   {
    "chequeo": "Análisis de EE. UU. y de BYMA que no coinciden",
    "severidad": "Aviso",
-   "cantidad": 52,
+   "cantidad": 53,
    "especies": [
     "AAPL",
     "MSFT",
@@ -224,15 +210,13 @@
   {
    "chequeo": "Alertas de volumen BYMA hoy",
    "severidad": "Info",
-   "cantidad": 8,
+   "cantidad": 6,
    "especies": [
     "ORCL",
     "AMGN",
     "AXP",
-    "MRSH",
     "MMM",
     "HWM",
-    "TRVV",
     "NUE"
    ],
    "recomendacion": "Radar de atención; no es una señal de compra."
@@ -240,7 +224,7 @@
   {
    "chequeo": "Alertas de volumen BYMA en las últimas 60 ruedas que hoy ya no figuran",
    "severidad": "Info",
-   "cantidad": 101,
+   "cantidad": 102,
    "especies": [
     "NVDA",
     "GOOGL",
