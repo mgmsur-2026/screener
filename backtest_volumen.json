@@ -1,8 +1,8 @@
 {
- "muestra_base": 322568,
+ "muestra_base": 322401,
  "base_ret5_pct": 0.44,
- "base_ret10_pct": 0.94,
- "base_ret20_pct": 1.99,
+ "base_ret10_pct": 0.95,
+ "base_ret20_pct": 2.0,
  "base_por_pais_ret20_pct": {
   "ARG": 5.85,
   "USA": 1.51
@@ -20,7 +20,7 @@
     "ret20_mediana_pct": 1.31,
     "positivos20_pct": 55.9,
     "exceso20_pct": -0.01,
-    "t": 0.2,
+    "t": 0.19,
     "exceso_por_anio_pct": {
      "2019": -0.3,
      "2020": 0.1,
@@ -45,7 +45,7 @@
     "ret20_mediana_pct": 1.04,
     "positivos20_pct": 55.1,
     "exceso20_pct": 0.05,
-    "t": 1.18,
+    "t": 1.17,
     "exceso_por_anio_pct": {
      "2019": -0.2,
      "2020": 0.3,
@@ -95,7 +95,7 @@
     "ret20_mediana_pct": 1.33,
     "positivos20_pct": 56.2,
     "exceso20_pct": 0.02,
-    "t": 0.74,
+    "t": 0.73,
     "exceso_por_anio_pct": {
      "2019": -0.4,
      "2020": -0.1,
@@ -170,7 +170,7 @@
     "ret20_mediana_pct": 0.81,
     "positivos20_pct": 53.3,
     "exceso20_pct": -0.34,
-    "t": -2.05,
+    "t": -2.06,
     "exceso_por_anio_pct": {
      "2019": -0.7,
      "2020": 0.6,
@@ -204,7 +204,7 @@
      "2023": 5.0,
      "2024": 1.6,
      "2025": 0.9,
-     "2026": -1.8
+     "2026": -1.9
     },
     "anios_positivos": "4 de 8",
     "p_ajustado": 1.0,
@@ -213,16 +213,16 @@
   },
   "2x": {
    "todos": {
-    "eventos": 5218,
+    "eventos": 5217,
     "especies": 189,
     "semanas": 369,
-    "ret5_pct": 0.7,
-    "ret10_pct": 1.15,
-    "ret20_pct": 2.64,
+    "ret5_pct": 0.71,
+    "ret10_pct": 1.16,
+    "ret20_pct": 2.65,
     "ret20_mediana_pct": 1.21,
     "positivos20_pct": 55.9,
-    "exceso20_pct": 0.08,
-    "t": -0.15,
+    "exceso20_pct": 0.09,
+    "t": -0.1,
     "exceso_por_anio_pct": {
      "2019": -0.6,
      "2020": 0.4,
@@ -238,16 +238,16 @@
     "lectura": "no se distingue de la línea base"
    },
    "EE. UU.": {
-    "eventos": 4168,
+    "eventos": 4167,
     "especies": 167,
     "semanas": 361,
-    "ret5_pct": 0.4,
-    "ret10_pct": 0.57,
-    "ret20_pct": 1.43,
+    "ret5_pct": 0.41,
+    "ret10_pct": 0.58,
+    "ret20_pct": 1.44,
     "ret20_mediana_pct": 0.83,
     "positivos20_pct": 54.6,
-    "exceso20_pct": 0.1,
-    "t": 0.65,
+    "exceso20_pct": 0.11,
+    "t": 0.69,
     "exceso_por_anio_pct": {
      "2019": -0.8,
      "2020": 0.5,
@@ -256,7 +256,7 @@
      "2023": -0.0,
      "2024": 0.1,
      "2025": -0.1,
-     "2026": 0.3
+     "2026": 0.4
     },
     "anios_positivos": "4 de 8",
     "p_ajustado": 1.0,
@@ -313,16 +313,16 @@
     "lectura": "no se distingue de la línea base"
    },
    "bajo SMA200": {
-    "eventos": 1624,
-    "especies": 188,
+    "eventos": 1623,
+    "especies": 187,
     "semanas": 314,
-    "ret5_pct": 0.23,
-    "ret10_pct": 0.24,
-    "ret20_pct": 1.94,
+    "ret5_pct": 0.24,
+    "ret10_pct": 0.25,
+    "ret20_pct": 1.96,
     "ret20_mediana_pct": 0.73,
     "positivos20_pct": 53.8,
-    "exceso20_pct": 0.0,
-    "t": -1.22,
+    "exceso20_pct": 0.02,
+    "t": -1.19,
     "exceso_por_anio_pct": {
      "2019": 0.4,
      "2020": 0.3,
@@ -331,7 +331,7 @@
      "2023": 1.6,
      "2024": -0.3,
      "2025": -0.9,
-     "2026": -0.3
+     "2026": -0.1
     },
     "anios_positivos": "4 de 8",
     "p_ajustado": 1.0,
@@ -372,7 +372,7 @@
     "ret20_mediana_pct": 0.69,
     "positivos20_pct": 53.1,
     "exceso20_pct": -0.06,
-    "t": -1.77,
+    "t": -1.78,
     "exceso_por_anio_pct": {
      "2019": -0.9,
      "2020": 2.1,
@@ -388,16 +388,16 @@
     "lectura": "no se distingue de la línea base"
    },
    "caída de más de 30%": {
-    "eventos": 826,
+    "eventos": 825,
     "especies": 154,
     "semanas": 263,
-    "ret5_pct": 0.75,
-    "ret10_pct": 1.59,
-    "ret20_pct": 4.29,
+    "ret5_pct": 0.78,
+    "ret10_pct": 1.62,
+    "ret20_pct": 4.34,
     "ret20_mediana_pct": 2.78,
     "positivos20_pct": 57.3,
-    "exceso20_pct": 0.6,
-    "t": 0.34,
+    "exceso20_pct": 0.63,
+    "t": 0.39,
     "exceso_por_anio_pct": {
      "2019": 0.2,
      "2020": -0.5,
@@ -406,7 +406,7 @@
      "2023": 6.3,
      "2024": 2.2,
      "2025": 0.1,
-     "2026": -2.1
+     "2026": -1.9
     },
     "anios_positivos": "5 de 8",
     "p_ajustado": 1.0,
@@ -524,7 +524,7 @@
     "ret20_mediana_pct": 1.63,
     "positivos20_pct": 55.4,
     "exceso20_pct": 1.29,
-    "t": 0.58,
+    "t": 0.57,
     "exceso_por_anio_pct": {
      "2019": 2.3,
      "2020": 1.8,
@@ -617,16 +617,16 @@
   },
   "4x": {
    "todos": {
-    "eventos": 730,
+    "eventos": 729,
     "especies": 163,
-    "semanas": 289,
-    "ret5_pct": 1.02,
-    "ret10_pct": 2.36,
-    "ret20_pct": 5.16,
-    "ret20_mediana_pct": 2.44,
-    "positivos20_pct": 60.7,
-    "exceso20_pct": 1.6,
-    "t": 1.17,
+    "semanas": 288,
+    "ret5_pct": 1.04,
+    "ret10_pct": 2.38,
+    "ret20_pct": 5.2,
+    "ret20_mediana_pct": 2.45,
+    "positivos20_pct": 60.8,
+    "exceso20_pct": 1.63,
+    "t": 1.27,
     "exceso_por_anio_pct": {
      "2019": 0.7,
      "2020": 1.8,
@@ -635,23 +635,23 @@
      "2023": 4.5,
      "2024": 2.2,
      "2025": 0.3,
-     "2026": 2.5
+     "2026": 2.8
     },
     "anios_positivos": "7 de 8",
     "p_ajustado": 1.0,
     "lectura": "no se distingue de la línea base"
    },
    "EE. UU.": {
-    "eventos": 518,
+    "eventos": 517,
     "especies": 142,
-    "semanas": 241,
-    "ret5_pct": 0.7,
-    "ret10_pct": 1.43,
-    "ret20_pct": 3.18,
+    "semanas": 240,
+    "ret5_pct": 0.73,
+    "ret10_pct": 1.45,
+    "ret20_pct": 3.23,
     "ret20_mediana_pct": 1.36,
-    "positivos20_pct": 57.7,
-    "exceso20_pct": 1.6,
-    "t": 1.28,
+    "positivos20_pct": 57.8,
+    "exceso20_pct": 1.64,
+    "t": 1.34,
     "exceso_por_anio_pct": {
      "2019": 1.1,
      "2020": 1.9,
@@ -660,7 +660,7 @@
      "2023": 3.5,
      "2024": 2.5,
      "2025": -0.1,
-     "2026": 2.2
+     "2026": 2.6
     },
     "anios_positivos": "6 de 8",
     "p_ajustado": 1.0,
@@ -717,16 +717,16 @@
     "lectura": "no se distingue de la línea base"
    },
    "bajo SMA200": {
-    "eventos": 190,
-    "especies": 97,
-    "semanas": 133,
-    "ret5_pct": 1.54,
-    "ret10_pct": 2.59,
-    "ret20_pct": 6.3,
-    "ret20_mediana_pct": 2.96,
-    "positivos20_pct": 60.0,
-    "exceso20_pct": 3.11,
-    "t": 1.45,
+    "eventos": 189,
+    "especies": 96,
+    "semanas": 132,
+    "ret5_pct": 1.62,
+    "ret10_pct": 2.67,
+    "ret20_pct": 6.46,
+    "ret20_mediana_pct": 2.98,
+    "positivos20_pct": 60.3,
+    "exceso20_pct": 3.23,
+    "t": 1.51,
     "exceso_por_anio_pct": {
      "2019": 5.4,
      "2020": 7.8,
@@ -735,9 +735,9 @@
      "2023": 13.5,
      "2024": 4.8,
      "2025": -0.0,
-     "2026": -0.2
+     "2026": 0.6
     },
-    "anios_positivos": "5 de 8",
+    "anios_positivos": "6 de 8",
     "p_ajustado": 1.0,
     "lectura": "no se distingue de la línea base"
    },
@@ -792,16 +792,16 @@
     "lectura": "no se distingue de la línea base"
    },
    "caída de más de 30%": {
-    "eventos": 125,
-    "especies": 68,
-    "semanas": 99,
-    "ret5_pct": 2.6,
-    "ret10_pct": 4.89,
-    "ret20_pct": 9.37,
-    "ret20_mediana_pct": 2.94,
-    "positivos20_pct": 59.2,
-    "exceso20_pct": 5.54,
-    "t": 1.49,
+    "eventos": 124,
+    "especies": 67,
+    "semanas": 98,
+    "ret5_pct": 2.73,
+    "ret10_pct": 5.02,
+    "ret20_pct": 9.64,
+    "ret20_mediana_pct": 3.01,
+    "positivos20_pct": 59.7,
+    "exceso20_pct": 5.74,
+    "t": 1.55,
     "exceso_por_anio_pct": {
      "2019": 3.3,
      "2020": 8.4,
@@ -810,9 +810,9 @@
      "2023": 22.5,
      "2024": 12.7,
      "2025": 0.2,
-     "2026": -0.2
+     "2026": 1.2
     },
-    "anios_positivos": "5 de 8",
+    "anios_positivos": "6 de 8",
     "p_ajustado": 1.0,
     "lectura": "no se distingue de la línea base"
    }
@@ -1200,6 +1200,6 @@
    }
   }
  },
- "fecha": "2026-12-15",
+ "fecha": "2026-12-16",
  "nota": "Análisis de datos con precios históricos de Yahoo; no es una recomendación. Evento = vela alcista con volumen mayor a X veces el promedio de 20 ruedas; entrada en la apertura siguiente. El exceso se mide contra el promedio de la misma semana y país; la prueba usa un dato por semana. La lista actual no incluye empresas que dejaron de cotizar (sesgo de supervivencia). Resultados pasados no garantizan resultados futuros."
 }

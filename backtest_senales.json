@@ -1,172 +1,173 @@
 {
- "muestra_base": 64224,
+ "muestra_base": 64218,
  "base_ret20_medio_pct": 2.1,
  "base_ret20_mediana_pct": 1.23,
  "base_ret5_medio_pct": 0.53,
- "base_ret10_medio_pct": 1.04,
+ "base_ret10_medio_pct": 1.05,
  "base_max_caida20_medio_pct": -7.1,
  "paso_dias": 5,
  "costo_supuesto_pct": 0.5,
  "conjuntos": {
   "A. Estricta: POTENCIAL ALTO": {
-   "eventos": 8,
-   "especies": 8,
-   "ret5_medio_pct": 3.35,
-   "ret10_medio_pct": 8.37,
-   "ret20_medio_pct": 7.76,
-   "ret20_mediana_pct": 0.87,
-   "ret20_neto_pct": 7.26,
-   "positivos20_pct": 62.5,
-   "exceso_vs_base20_pct": 5.66,
-   "exceso_misma_semana20_pct": 6.37,
+   "eventos": 13,
+   "especies": 9,
+   "ret5_medio_pct": 2.12,
+   "ret10_medio_pct": 6.02,
+   "ret20_medio_pct": 5.26,
+   "ret20_mediana_pct": 1.58,
+   "ret20_neto_pct": 4.76,
+   "positivos20_pct": 69.2,
+   "exceso_vs_base20_pct": 3.16,
+   "exceso_misma_semana20_pct": 3.63,
    "por_pais": {
     "USA": {
-     "eventos": 8,
-     "exceso_pct": 6.37,
-     "t": 0.82
+     "eventos": 13,
+     "exceso_pct": 3.63,
+     "t": 0.75
     }
    },
    "exceso_por_anio_pct": {
     "2020": 5.48,
-    "2023": 12.73,
-    "2024": 2.76,
+    "2023": 7.09,
+    "2024": 2.07,
+    "2025": 1.83,
     "2026": -10.95
    },
-   "semanas_con_eventos": 8,
-   "t_exceso": 0.82,
-   "t_exceso_ingenuo": null,
-   "max_alza20_medio_pct": 15.5,
-   "max_caida20_medio_pct": -5.2,
+   "semanas_con_eventos": 13,
+   "t_exceso": 0.75,
+   "t_exceso_ingenuo": 0.58,
+   "max_alza20_medio_pct": 12.8,
+   "max_caida20_medio_pct": -5.6,
    "bajo_piso_pct": 0.0,
-   "primera_mitad_ret20_pct": 17.32,
-   "segunda_mitad_ret20_pct": -1.81,
+   "primera_mitad_ret20_pct": 9.94,
+   "segunda_mitad_ret20_pct": 1.24,
    "p_ajustado": 1.0,
    "lectura": "muestra insuficiente (menos de 30 eventos o 8 semanas distintas): no concluyente"
   },
   "B. Relajada: POTENCIAL ALTO con volumen 3x, baja de 6 meses y caída de 15%": {
-   "eventos": 31,
-   "especies": 26,
-   "ret5_medio_pct": 0.13,
-   "ret10_medio_pct": 2.65,
-   "ret20_medio_pct": 1.64,
-   "ret20_mediana_pct": -0.34,
-   "ret20_neto_pct": 1.14,
-   "positivos20_pct": 45.2,
-   "exceso_vs_base20_pct": -0.46,
-   "exceso_misma_semana20_pct": 1.98,
+   "eventos": 52,
+   "especies": 35,
+   "ret5_medio_pct": 0.07,
+   "ret10_medio_pct": 1.91,
+   "ret20_medio_pct": 0.39,
+   "ret20_mediana_pct": -0.27,
+   "ret20_neto_pct": -0.11,
+   "positivos20_pct": 48.1,
+   "exceso_vs_base20_pct": -1.71,
+   "exceso_misma_semana20_pct": 0.6,
    "por_pais": {
     "USA": {
-     "eventos": 31,
-     "exceso_pct": 1.98,
-     "t": 0.93
+     "eventos": 52,
+     "exceso_pct": 0.6,
+     "t": 0.4
     }
    },
    "exceso_por_anio_pct": {
     "2019": -8.29,
     "2020": 7.62,
-    "2021": 5.68,
-    "2022": 0.8,
-    "2023": 6.86,
-    "2024": 3.26,
-    "2025": 3.78,
-    "2026": -7.12
+    "2021": -3.13,
+    "2022": 0.47,
+    "2023": 1.14,
+    "2024": 3.04,
+    "2025": 2.2,
+    "2026": -7.21
    },
-   "semanas_con_eventos": 29,
-   "t_exceso": 0.93,
-   "t_exceso_ingenuo": -0.17,
-   "max_alza20_medio_pct": 11.2,
+   "semanas_con_eventos": 48,
+   "t_exceso": 0.4,
+   "t_exceso_ingenuo": -0.98,
+   "max_alza20_medio_pct": 9.6,
    "max_caida20_medio_pct": -7.4,
    "bajo_piso_pct": 0.0,
-   "primera_mitad_ret20_pct": -2.0,
-   "segunda_mitad_ret20_pct": 4.64,
+   "primera_mitad_ret20_pct": -3.75,
+   "segunda_mitad_ret20_pct": 4.53,
    "p_ajustado": 1.0,
    "lectura": "no se distingue de la línea base (diferencia dentro del azar)"
   },
   "C. Cumple 5 o más de 7 condiciones": {
-   "eventos": 1382,
-   "especies": 169,
-   "ret5_medio_pct": 0.38,
-   "ret10_medio_pct": 0.96,
-   "ret20_medio_pct": 1.79,
-   "ret20_mediana_pct": 0.78,
-   "ret20_neto_pct": 1.29,
-   "positivos20_pct": 54.1,
-   "exceso_vs_base20_pct": -0.31,
-   "exceso_misma_semana20_pct": 0.51,
+   "eventos": 1500,
+   "especies": 173,
+   "ret5_medio_pct": 0.32,
+   "ret10_medio_pct": 0.98,
+   "ret20_medio_pct": 2.07,
+   "ret20_mediana_pct": 0.92,
+   "ret20_neto_pct": 1.57,
+   "positivos20_pct": 54.5,
+   "exceso_vs_base20_pct": -0.03,
+   "exceso_misma_semana20_pct": 0.72,
    "por_pais": {
     "ARG": {
-     "eventos": 53,
-     "exceso_pct": -1.03,
-     "t": -0.61
+     "eventos": 66,
+     "exceso_pct": -0.39,
+     "t": -0.57
     },
     "USA": {
-     "eventos": 1329,
-     "exceso_pct": 0.57,
-     "t": 0.55
+     "eventos": 1434,
+     "exceso_pct": 0.78,
+     "t": 1.43
     }
    },
    "exceso_por_anio_pct": {
-    "2019": -0.26,
-    "2020": 1.61,
-    "2021": 0.28,
-    "2022": -0.02,
-    "2023": 0.36,
-    "2024": 0.23,
-    "2025": 1.63,
-    "2026": 0.0
+    "2019": 0.67,
+    "2020": 2.74,
+    "2021": 0.36,
+    "2022": -0.21,
+    "2023": 0.28,
+    "2024": 0.36,
+    "2025": 1.55,
+    "2026": 1.12
    },
-   "semanas_con_eventos": 301,
-   "t_exceso": 0.39,
-   "t_exceso_ingenuo": -0.83,
-   "max_alza20_medio_pct": 10.0,
-   "max_caida20_medio_pct": -7.3,
-   "bajo_piso_pct": 4.8,
-   "primera_mitad_ret20_pct": 1.33,
-   "segunda_mitad_ret20_pct": 2.26,
+   "semanas_con_eventos": 315,
+   "t_exceso": 1.48,
+   "t_exceso_ingenuo": -0.09,
+   "max_alza20_medio_pct": 10.3,
+   "max_caida20_medio_pct": -7.4,
+   "bajo_piso_pct": 4.7,
+   "primera_mitad_ret20_pct": 1.79,
+   "segunda_mitad_ret20_pct": 2.34,
    "p_ajustado": 1.0,
    "lectura": "no se distingue de la línea base (diferencia dentro del azar)"
   },
   "D. Cumple 5 o más de 7 y piso multi-factor": {
-   "eventos": 887,
-   "especies": 138,
-   "ret5_medio_pct": 0.35,
+   "eventos": 925,
+   "especies": 140,
+   "ret5_medio_pct": 0.37,
    "ret10_medio_pct": 0.92,
-   "ret20_medio_pct": 1.09,
-   "ret20_mediana_pct": 0.49,
-   "ret20_neto_pct": 0.59,
-   "positivos20_pct": 52.9,
-   "exceso_vs_base20_pct": -1.01,
-   "exceso_misma_semana20_pct": 0.16,
+   "ret20_medio_pct": 1.35,
+   "ret20_mediana_pct": 0.6,
+   "ret20_neto_pct": 0.85,
+   "positivos20_pct": 53.5,
+   "exceso_vs_base20_pct": -0.75,
+   "exceso_misma_semana20_pct": 0.38,
    "por_pais": {
     "ARG": {
-     "eventos": 28,
-     "exceso_pct": -1.65,
-     "t": -0.84
+     "eventos": 31,
+     "exceso_pct": -1.46,
+     "t": -0.82
     },
     "USA": {
-     "eventos": 859,
-     "exceso_pct": 0.22,
-     "t": 0.49
+     "eventos": 894,
+     "exceso_pct": 0.44,
+     "t": 1.09
     }
    },
    "exceso_por_anio_pct": {
-    "2019": -1.46,
-    "2020": 0.4,
-    "2021": -1.58,
-    "2022": 0.46,
-    "2023": -0.04,
-    "2024": -1.18,
-    "2025": 1.63,
-    "2026": 0.73
+    "2019": -1.89,
+    "2020": 2.93,
+    "2021": -0.83,
+    "2022": 0.17,
+    "2023": -0.03,
+    "2024": -1.13,
+    "2025": 1.93,
+    "2026": 1.08
    },
-   "semanas_con_eventos": 270,
-   "t_exceso": 0.24,
-   "t_exceso_ingenuo": -2.3,
-   "max_alza20_medio_pct": 9.5,
+   "semanas_con_eventos": 276,
+   "t_exceso": 1.02,
+   "t_exceso_ingenuo": -1.61,
+   "max_alza20_medio_pct": 9.8,
    "max_caida20_medio_pct": -7.3,
-   "bajo_piso_pct": 4.3,
-   "primera_mitad_ret20_pct": 0.7,
-   "segunda_mitad_ret20_pct": 1.47,
+   "bajo_piso_pct": 4.4,
+   "primera_mitad_ret20_pct": 1.05,
+   "segunda_mitad_ret20_pct": 1.65,
    "p_ajustado": 1.0,
    "lectura": "no se distingue de la línea base (diferencia dentro del azar)"
   },
@@ -190,7 +191,7 @@
     "USA": {
      "eventos": 2307,
      "exceso_pct": 0.33,
-     "t": -0.13
+     "t": -0.14
     }
    },
    "exceso_por_anio_pct": {
@@ -201,10 +202,10 @@
     "2023": 0.04,
     "2024": -0.44,
     "2025": 0.37,
-    "2026": 0.79
+    "2026": 0.78
    },
    "semanas_con_eventos": 343,
-   "t_exceso": -0.42,
+   "t_exceso": -0.43,
    "t_exceso_ingenuo": 0.08,
    "max_alza20_medio_pct": 10.3,
    "max_caida20_medio_pct": -7.4,
@@ -215,16 +216,16 @@
    "lectura": "no se distingue de la línea base (diferencia dentro del azar)"
   },
   "F. Estructura completa (quiebre + polaridad + gatillo)": {
-   "eventos": 964,
+   "eventos": 963,
    "especies": 185,
-   "ret5_medio_pct": 0.27,
-   "ret10_medio_pct": 1.13,
-   "ret20_medio_pct": 2.2,
+   "ret5_medio_pct": 0.28,
+   "ret10_medio_pct": 1.15,
+   "ret20_medio_pct": 2.22,
    "ret20_mediana_pct": 0.99,
-   "ret20_neto_pct": 1.7,
-   "positivos20_pct": 53.8,
-   "exceso_vs_base20_pct": 0.1,
-   "exceso_misma_semana20_pct": -0.07,
+   "ret20_neto_pct": 1.72,
+   "positivos20_pct": 53.9,
+   "exceso_vs_base20_pct": 0.12,
+   "exceso_misma_semana20_pct": -0.06,
    "por_pais": {
     "ARG": {
      "eventos": 198,
@@ -232,9 +233,9 @@
      "t": 0.11
     },
     "USA": {
-     "eventos": 766,
-     "exceso_pct": -0.13,
-     "t": 0.35
+     "eventos": 765,
+     "exceso_pct": -0.11,
+     "t": 0.36
     }
    },
    "exceso_por_anio_pct": {
@@ -245,30 +246,30 @@
     "2023": -0.35,
     "2024": 0.46,
     "2025": -0.27,
-    "2026": 0.16
+    "2026": 0.23
    },
    "semanas_con_eventos": 313,
-   "t_exceso": 0.28,
-   "t_exceso_ingenuo": 0.24,
-   "max_alza20_medio_pct": 10.3,
+   "t_exceso": 0.29,
+   "t_exceso_ingenuo": 0.28,
+   "max_alza20_medio_pct": 10.4,
    "max_caida20_medio_pct": -7.8,
    "bajo_piso_pct": 3.2,
    "primera_mitad_ret20_pct": 1.36,
-   "segunda_mitad_ret20_pct": 3.04,
+   "segunda_mitad_ret20_pct": 3.08,
    "p_ajustado": 1.0,
    "lectura": "no se distingue de la línea base (diferencia dentro del azar)"
   },
   "G. CHoCH confirmado y retroceso a la zona": {
-   "eventos": 2531,
+   "eventos": 2529,
    "especies": 188,
-   "ret5_medio_pct": 0.35,
-   "ret10_medio_pct": 1.21,
-   "ret20_medio_pct": 2.38,
-   "ret20_mediana_pct": 1.33,
-   "ret20_neto_pct": 1.88,
+   "ret5_medio_pct": 0.36,
+   "ret10_medio_pct": 1.22,
+   "ret20_medio_pct": 2.4,
+   "ret20_mediana_pct": 1.34,
+   "ret20_neto_pct": 1.9,
    "positivos20_pct": 55.4,
-   "exceso_vs_base20_pct": 0.28,
-   "exceso_misma_semana20_pct": -0.17,
+   "exceso_vs_base20_pct": 0.3,
+   "exceso_misma_semana20_pct": -0.16,
    "por_pais": {
     "ARG": {
      "eventos": 450,
@@ -276,9 +277,9 @@
      "t": -1.4
     },
     "USA": {
-     "eventos": 2081,
-     "exceso_pct": -0.08,
-     "t": -0.58
+     "eventos": 2079,
+     "exceso_pct": -0.07,
+     "t": -0.54
     }
    },
    "exceso_por_anio_pct": {
@@ -289,16 +290,16 @@
     "2023": 0.77,
     "2024": 0.19,
     "2025": -1.35,
-    "2026": 0.42
+    "2026": 0.5
    },
    "semanas_con_eventos": 358,
-   "t_exceso": -0.86,
-   "t_exceso_ingenuo": 1.01,
+   "t_exceso": -0.81,
+   "t_exceso_ingenuo": 1.08,
    "max_alza20_medio_pct": 10.9,
    "max_caida20_medio_pct": -8.0,
    "bajo_piso_pct": 3.2,
    "primera_mitad_ret20_pct": 1.8,
-   "segunda_mitad_ret20_pct": 2.96,
+   "segunda_mitad_ret20_pct": 2.99,
    "p_ajustado": 1.0,
    "lectura": "no se distingue de la línea base (diferencia dentro del azar)"
   },
@@ -366,7 +367,7 @@
     "USA": {
      "eventos": 3058,
      "exceso_pct": -0.16,
-     "t": -0.75
+     "t": -0.76
     }
    },
    "exceso_por_anio_pct": {
@@ -377,7 +378,7 @@
     "2023": 0.39,
     "2024": -0.07,
     "2025": -0.52,
-    "2026": -0.85
+    "2026": -0.86
    },
    "semanas_con_eventos": 319,
    "t_exceso": -1.19,
@@ -391,10 +392,10 @@
    "lectura": "no se distingue de la línea base (diferencia dentro del azar)"
   },
   "J. Cumple la condición «Liquidez» (sin mirar las otras)": {
-   "eventos": 15024,
+   "eventos": 15023,
    "especies": 186,
    "ret5_medio_pct": 0.21,
-   "ret10_medio_pct": 0.73,
+   "ret10_medio_pct": 0.74,
    "ret20_medio_pct": 1.69,
    "ret20_mediana_pct": 0.98,
    "ret20_neto_pct": 1.19,
@@ -408,7 +409,7 @@
      "t": -0.44
     },
     "USA": {
-     "eventos": 14254,
+     "eventos": 14253,
      "exceso_pct": -0.02,
      "t": 2.11
     }
@@ -421,11 +422,11 @@
     "2023": -0.23,
     "2024": 0.02,
     "2025": 0.04,
-    "2026": 0.01
+    "2026": 0.02
    },
    "semanas_con_eventos": 326,
    "t_exceso": 1.63,
-   "t_exceso_ingenuo": -4.35,
+   "t_exceso_ingenuo": -4.33,
    "max_alza20_medio_pct": 8.7,
    "max_caida20_medio_pct": -7.0,
    "bajo_piso_pct": 5.4,
@@ -435,9 +436,9 @@
    "lectura": "no se distingue de la línea base (diferencia dentro del azar)"
   },
   "K. Cumple la condición «Agotamiento de baja» (sin mirar las otras)": {
-   "eventos": 6562,
+   "eventos": 6561,
    "especies": 187,
-   "ret5_medio_pct": 0.46,
+   "ret5_medio_pct": 0.47,
    "ret10_medio_pct": 1.29,
    "ret20_medio_pct": 2.59,
    "ret20_mediana_pct": 1.37,
@@ -452,7 +453,7 @@
      "t": -0.27
     },
     "USA": {
-     "eventos": 5218,
+     "eventos": 5217,
      "exceso_pct": 0.13,
      "t": 0.76
     }
@@ -469,24 +470,24 @@
    },
    "semanas_con_eventos": 364,
    "t_exceso": 0.76,
-   "t_exceso_ingenuo": 2.93,
+   "t_exceso_ingenuo": 2.94,
    "max_alza20_medio_pct": 10.5,
    "max_caida20_medio_pct": -7.5,
    "bajo_piso_pct": 3.4,
    "primera_mitad_ret20_pct": 2.39,
-   "segunda_mitad_ret20_pct": 2.78,
+   "segunda_mitad_ret20_pct": 2.79,
    "p_ajustado": 1.0,
    "lectura": "no se distingue de la línea base (diferencia dentro del azar)"
   },
   "L. Cumple la condición «Ruptura del máximo» (sin mirar las otras)": {
-   "eventos": 13124,
+   "eventos": 13121,
    "especies": 189,
-   "ret5_medio_pct": 0.45,
+   "ret5_medio_pct": 0.46,
    "ret10_medio_pct": 0.92,
    "ret20_medio_pct": 1.9,
    "ret20_mediana_pct": 0.95,
    "ret20_neto_pct": 1.4,
-   "positivos20_pct": 54.8,
+   "positivos20_pct": 54.9,
    "exceso_vs_base20_pct": -0.2,
    "exceso_misma_semana20_pct": 0.03,
    "por_pais": {
@@ -496,9 +497,9 @@
      "t": 0.36
     },
     "USA": {
-     "eventos": 11644,
+     "eventos": 11641,
      "exceso_pct": 0.05,
-     "t": -0.51
+     "t": -0.5
     }
    },
    "exceso_por_anio_pct": {
@@ -509,74 +510,74 @@
     "2023": -0.21,
     "2024": -0.01,
     "2025": 0.21,
-    "2026": 0.07
+    "2026": 0.08
    },
    "semanas_con_eventos": 365,
-   "t_exceso": -0.61,
-   "t_exceso_ingenuo": -1.89,
+   "t_exceso": -0.6,
+   "t_exceso_ingenuo": -1.85,
    "max_alza20_medio_pct": 9.1,
    "max_caida20_medio_pct": -6.9,
    "bajo_piso_pct": 2.6,
    "primera_mitad_ret20_pct": 1.73,
-   "segunda_mitad_ret20_pct": 2.07,
+   "segunda_mitad_ret20_pct": 2.08,
    "p_ajustado": 1.0,
    "lectura": "no se distingue de la línea base (diferencia dentro del azar)"
   },
   "M. Cumple la condición «Volumen de compra» (sin mirar las otras)": {
-   "eventos": 740,
+   "eventos": 1121,
    "especies": 163,
-   "ret5_medio_pct": 1.37,
-   "ret10_medio_pct": 2.56,
-   "ret20_medio_pct": 4.94,
-   "ret20_mediana_pct": 2.7,
-   "ret20_neto_pct": 4.44,
-   "positivos20_pct": 60.8,
-   "exceso_vs_base20_pct": 2.84,
-   "exceso_misma_semana20_pct": 1.52,
+   "ret5_medio_pct": 0.91,
+   "ret10_medio_pct": 2.33,
+   "ret20_medio_pct": 4.5,
+   "ret20_mediana_pct": 2.46,
+   "ret20_neto_pct": 4.0,
+   "positivos20_pct": 59.4,
+   "exceso_vs_base20_pct": 2.4,
+   "exceso_misma_semana20_pct": 1.26,
    "por_pais": {
     "ARG": {
-     "eventos": 216,
-     "exceso_pct": 1.52,
-     "t": 1.06
+     "eventos": 324,
+     "exceso_pct": 1.03,
+     "t": 0.44
     },
     "USA": {
-     "eventos": 524,
-     "exceso_pct": 1.52,
-     "t": 1.59
+     "eventos": 797,
+     "exceso_pct": 1.36,
+     "t": 2.04
     }
    },
    "exceso_por_anio_pct": {
-    "2019": 2.31,
-    "2020": 2.34,
-    "2021": 0.96,
-    "2022": -0.9,
-    "2023": 1.97,
-    "2024": 2.21,
-    "2025": 0.31,
-    "2026": 3.54
+    "2019": 2.04,
+    "2020": 2.85,
+    "2021": 0.77,
+    "2022": -0.48,
+    "2023": 1.53,
+    "2024": 0.98,
+    "2025": 0.07,
+    "2026": 3.32
    },
-   "semanas_con_eventos": 287,
-   "t_exceso": 2.0,
-   "t_exceso_ingenuo": 4.46,
-   "max_alza20_medio_pct": 14.2,
-   "max_caida20_medio_pct": -7.4,
-   "bajo_piso_pct": 4.9,
-   "primera_mitad_ret20_pct": 5.21,
-   "segunda_mitad_ret20_pct": 4.67,
-   "p_ajustado": 1.0,
+   "semanas_con_eventos": 333,
+   "t_exceso": 2.2,
+   "t_exceso_ingenuo": 4.93,
+   "max_alza20_medio_pct": 13.5,
+   "max_caida20_medio_pct": -7.6,
+   "bajo_piso_pct": 4.3,
+   "primera_mitad_ret20_pct": 4.78,
+   "segunda_mitad_ret20_pct": 4.21,
+   "p_ajustado": 0.612,
    "lectura": "indicio débil: no resiste la corrección por 22 comparaciones"
   },
   "N. Cumple la condición «FVG» (sin mirar las otras)": {
-   "eventos": 9323,
+   "eventos": 9320,
    "especies": 189,
    "ret5_medio_pct": 0.48,
-   "ret10_medio_pct": 1.06,
+   "ret10_medio_pct": 1.07,
    "ret20_medio_pct": 2.12,
-   "ret20_mediana_pct": 1.22,
+   "ret20_mediana_pct": 1.23,
    "ret20_neto_pct": 1.62,
    "positivos20_pct": 55.4,
    "exceso_vs_base20_pct": 0.02,
-   "exceso_misma_semana20_pct": 0.21,
+   "exceso_misma_semana20_pct": 0.22,
    "por_pais": {
     "ARG": {
      "eventos": 1114,
@@ -584,9 +585,9 @@
      "t": -0.29
     },
     "USA": {
-     "eventos": 8209,
+     "eventos": 8206,
      "exceso_pct": 0.23,
-     "t": 1.65
+     "t": 1.67
     }
    },
    "exceso_por_anio_pct": {
@@ -597,16 +598,16 @@
     "2023": -0.03,
     "2024": 0.39,
     "2025": 0.45,
-    "2026": 0.2
+    "2026": 0.22
    },
    "semanas_con_eventos": 364,
-   "t_exceso": 1.92,
-   "t_exceso_ingenuo": 0.12,
+   "t_exceso": 1.94,
+   "t_exceso_ingenuo": 0.17,
    "max_alza20_medio_pct": 9.8,
    "max_caida20_medio_pct": -7.3,
    "bajo_piso_pct": 2.0,
    "primera_mitad_ret20_pct": 1.8,
-   "segunda_mitad_ret20_pct": 2.43,
+   "segunda_mitad_ret20_pct": 2.45,
    "p_ajustado": 1.0,
    "lectura": "no se distingue de la línea base (diferencia dentro del azar)"
   },
@@ -629,7 +630,7 @@
     },
     "USA": {
      "eventos": 4709,
-     "exceso_pct": 0.19,
+     "exceso_pct": 0.18,
      "t": 1.51
     }
    },
@@ -641,7 +642,7 @@
     "2023": -0.29,
     "2024": 0.26,
     "2025": 0.14,
-    "2026": 0.59
+    "2026": 0.58
    },
    "semanas_con_eventos": 361,
    "t_exceso": 1.47,
@@ -674,7 +675,7 @@
     "USA": {
      "eventos": 4248,
      "exceso_pct": 0.36,
-     "t": 1.07
+     "t": 1.06
     }
    },
    "exceso_por_anio_pct": {
@@ -685,10 +686,10 @@
     "2023": -0.64,
     "2024": 0.2,
     "2025": 0.32,
-    "2026": 0.75
+    "2026": 0.74
    },
    "semanas_con_eventos": 354,
-   "t_exceso": 1.05,
+   "t_exceso": 1.04,
    "t_exceso_ingenuo": 0.09,
    "max_alza20_medio_pct": 9.2,
    "max_caida20_medio_pct": -6.9,
@@ -718,7 +719,7 @@
     "USA": {
      "eventos": 4183,
      "exceso_pct": -0.27,
-     "t": -1.34
+     "t": -1.35
     }
    },
    "exceso_por_anio_pct": {
@@ -729,7 +730,7 @@
     "2023": -0.49,
     "2024": -0.27,
     "2025": -0.16,
-    "2026": -0.21
+    "2026": -0.22
    },
    "semanas_con_eventos": 358,
    "t_exceso": -1.6,
@@ -743,46 +744,46 @@
    "lectura": "no se distingue de la línea base (diferencia dentro del azar)"
   },
   "R. Cumple 5 o más de 7 y sin FVG bajista reciente": {
-   "eventos": 1229,
-   "especies": 168,
-   "ret5_medio_pct": 0.33,
-   "ret10_medio_pct": 0.95,
-   "ret20_medio_pct": 1.79,
-   "ret20_mediana_pct": 0.81,
-   "ret20_neto_pct": 1.29,
-   "positivos20_pct": 53.3,
-   "exceso_vs_base20_pct": -0.31,
-   "exceso_misma_semana20_pct": 0.43,
+   "eventos": 1335,
+   "especies": 173,
+   "ret5_medio_pct": 0.35,
+   "ret10_medio_pct": 0.98,
+   "ret20_medio_pct": 2.06,
+   "ret20_mediana_pct": 0.93,
+   "ret20_neto_pct": 1.56,
+   "positivos20_pct": 53.9,
+   "exceso_vs_base20_pct": -0.04,
+   "exceso_misma_semana20_pct": 0.65,
    "por_pais": {
     "ARG": {
-     "eventos": 48,
-     "exceso_pct": -1.54,
-     "t": -0.61
+     "eventos": 59,
+     "exceso_pct": -1.23,
+     "t": -0.46
     },
     "USA": {
-     "eventos": 1181,
-     "exceso_pct": 0.51,
-     "t": 1.0
+     "eventos": 1276,
+     "exceso_pct": 0.74,
+     "t": 1.74
     }
    },
    "exceso_por_anio_pct": {
-    "2019": -0.53,
-    "2020": 1.89,
-    "2021": 0.35,
-    "2022": -0.06,
-    "2023": -0.3,
+    "2019": 0.47,
+    "2020": 3.22,
+    "2021": 0.09,
+    "2022": -0.24,
+    "2023": -0.21,
     "2024": 0.9,
-    "2025": 1.17,
-    "2026": 0.49
+    "2025": 0.84,
+    "2026": 1.46
    },
-   "semanas_con_eventos": 292,
-   "t_exceso": 0.77,
-   "t_exceso_ingenuo": -0.82,
-   "max_alza20_medio_pct": 9.9,
-   "max_caida20_medio_pct": -7.2,
-   "bajo_piso_pct": 3.7,
-   "primera_mitad_ret20_pct": 1.32,
-   "segunda_mitad_ret20_pct": 2.25,
+   "semanas_con_eventos": 304,
+   "t_exceso": 1.59,
+   "t_exceso_ingenuo": -0.11,
+   "max_alza20_medio_pct": 10.2,
+   "max_caida20_medio_pct": -7.3,
+   "bajo_piso_pct": 3.6,
+   "primera_mitad_ret20_pct": 1.79,
+   "segunda_mitad_ret20_pct": 2.32,
    "p_ajustado": 1.0,
    "lectura": "no se distingue de la línea base (diferencia dentro del azar)"
   },
@@ -817,7 +818,7 @@
     "2023": 0.02,
     "2024": -0.56,
     "2025": -0.39,
-    "2026": 0.48
+    "2026": 0.47
    },
    "semanas_con_eventos": 341,
    "t_exceso": 0.32,
@@ -831,90 +832,90 @@
    "lectura": "no se distingue de la línea base (diferencia dentro del azar)"
   },
   "T. Volumen de compra 4x con tendencia completa": {
-   "eventos": 320,
-   "especies": 116,
-   "ret5_medio_pct": 0.61,
-   "ret10_medio_pct": 2.91,
-   "ret20_medio_pct": 4.51,
-   "ret20_mediana_pct": 2.78,
-   "ret20_neto_pct": 4.01,
-   "positivos20_pct": 59.7,
-   "exceso_vs_base20_pct": 2.41,
-   "exceso_misma_semana20_pct": 0.93,
+   "eventos": 510,
+   "especies": 128,
+   "ret5_medio_pct": 0.89,
+   "ret10_medio_pct": 2.88,
+   "ret20_medio_pct": 4.66,
+   "ret20_mediana_pct": 2.95,
+   "ret20_neto_pct": 4.16,
+   "positivos20_pct": 59.8,
+   "exceso_vs_base20_pct": 2.56,
+   "exceso_misma_semana20_pct": 1.37,
    "por_pais": {
     "ARG": {
-     "eventos": 128,
-     "exceso_pct": 0.67,
-     "t": -0.39
+     "eventos": 201,
+     "exceso_pct": 1.22,
+     "t": 0.33
     },
     "USA": {
-     "eventos": 192,
-     "exceso_pct": 1.1,
-     "t": 1.06
+     "eventos": 309,
+     "exceso_pct": 1.46,
+     "t": 1.16
     }
    },
    "exceso_por_anio_pct": {
-    "2019": 0.23,
-    "2020": 3.54,
-    "2021": 0.59,
-    "2022": 1.22,
-    "2023": 0.01,
-    "2024": 1.19,
-    "2025": -0.07,
-    "2026": 0.1
+    "2019": 0.73,
+    "2020": 5.44,
+    "2021": 0.46,
+    "2022": 0.79,
+    "2023": 0.79,
+    "2024": 0.79,
+    "2025": -2.15,
+    "2026": 4.46
    },
-   "semanas_con_eventos": 187,
-   "t_exceso": 1.01,
-   "t_exceso_ingenuo": 2.59,
-   "max_alza20_medio_pct": 13.4,
+   "semanas_con_eventos": 255,
+   "t_exceso": 1.51,
+   "t_exceso_ingenuo": 3.36,
+   "max_alza20_medio_pct": 13.6,
    "max_caida20_medio_pct": -7.5,
-   "bajo_piso_pct": 0.0,
-   "primera_mitad_ret20_pct": 4.97,
-   "segunda_mitad_ret20_pct": 4.05,
+   "bajo_piso_pct": 0.4,
+   "primera_mitad_ret20_pct": 5.04,
+   "segunda_mitad_ret20_pct": 4.27,
    "p_ajustado": 1.0,
    "lectura": "no se distingue de la línea base (diferencia dentro del azar)"
   },
   "U. Volumen de compra 4x con tendencia débil o rota": {
-   "eventos": 112,
-   "especies": 74,
-   "ret5_medio_pct": 1.77,
-   "ret10_medio_pct": 2.39,
-   "ret20_medio_pct": 4.23,
-   "ret20_mediana_pct": 2.84,
-   "ret20_neto_pct": 3.73,
-   "positivos20_pct": 59.8,
-   "exceso_vs_base20_pct": 2.13,
-   "exceso_misma_semana20_pct": 0.91,
+   "eventos": 176,
+   "especies": 97,
+   "ret5_medio_pct": 1.38,
+   "ret10_medio_pct": 1.35,
+   "ret20_medio_pct": 2.83,
+   "ret20_mediana_pct": 2.17,
+   "ret20_neto_pct": 2.33,
+   "positivos20_pct": 57.4,
+   "exceso_vs_base20_pct": 0.73,
+   "exceso_misma_semana20_pct": -0.87,
    "por_pais": {
     "ARG": {
-     "eventos": 18,
-     "exceso_pct": 3.76,
-     "t": 1.09
+     "eventos": 29,
+     "exceso_pct": 0.16,
+     "t": 0.09
     },
     "USA": {
-     "eventos": 94,
-     "exceso_pct": 0.36,
-     "t": 0.12
+     "eventos": 147,
+     "exceso_pct": -1.08,
+     "t": -0.94
     }
    },
    "exceso_por_anio_pct": {
     "2019": 4.13,
-    "2020": -0.14,
-    "2021": 1.29,
-    "2022": -1.84,
-    "2023": 3.23,
-    "2024": 2.52,
-    "2025": 1.21,
-    "2026": 0.75
+    "2020": -0.67,
+    "2021": -1.08,
+    "2022": -3.27,
+    "2023": 3.69,
+    "2024": -0.22,
+    "2025": 0.63,
+    "2026": -3.89
    },
-   "semanas_con_eventos": 92,
-   "t_exceso": 0.66,
-   "t_exceso_ingenuo": 1.29,
-   "max_alza20_medio_pct": 15.0,
-   "max_caida20_medio_pct": -8.7,
-   "bajo_piso_pct": 27.7,
-   "primera_mitad_ret20_pct": 5.01,
-   "segunda_mitad_ret20_pct": 3.45,
+   "semanas_con_eventos": 136,
+   "t_exceso": -0.61,
+   "t_exceso_ingenuo": 0.61,
+   "max_alza20_medio_pct": 12.6,
+   "max_caida20_medio_pct": -8.9,
+   "bajo_piso_pct": 23.9,
+   "primera_mitad_ret20_pct": 4.11,
+   "segunda_mitad_ret20_pct": 1.55,
    "p_ajustado": 1.0,
    "lectura": "no se distingue de la línea base (diferencia dentro del azar)"
   },
@@ -928,7 +929,7 @@
    "ret20_neto_pct": 1.5,
    "positivos20_pct": 54.8,
    "exceso_vs_base20_pct": -0.1,
-   "exceso_misma_semana20_pct": -0.01,
+   "exceso_misma_semana20_pct": -0.02,
    "por_pais": {
     "ARG": {
      "eventos": 1171,
@@ -949,10 +950,10 @@
     "2023": -0.7,
     "2024": 0.21,
     "2025": 0.03,
-    "2026": 0.17
+    "2026": 0.16
    },
    "semanas_con_eventos": 365,
-   "t_exceso": -0.3,
+   "t_exceso": -0.31,
    "t_exceso_ingenuo": -0.72,
    "max_alza20_medio_pct": 9.1,
    "max_caida20_medio_pct": -6.8,
@@ -963,6 +964,6 @@
    "lectura": "no se distingue de la línea base (diferencia dentro del azar)"
   }
  },
- "fecha": "2026-12-15",
+ "fecha": "2026-12-16",
  "nota": "Análisis de datos con precios históricos de Yahoo; no es una recomendación. La línea base es el promedio de todas las ruedas analizadas. El exceso se mide contra el promedio de la misma semana (quita el efecto del mercado) y la prueba estadística usa un dato por semana. La lista actual no incluye empresas que dejaron de cotizar (sesgo de supervivencia). Resultados pasados no garantizan resultados futuros."
 }
