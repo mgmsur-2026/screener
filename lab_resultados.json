@@ -1,18 +1,18 @@
 {
  "periodo_prueba": [
   "2025-05-12",
-  "2026-12-08"
+  "2026-12-07"
  ],
- "ic_medio": -0.0094,
- "icir": -0.05,
+ "ic_medio": -0.0095,
+ "icir": -0.06,
  "canasta": {
   "periodos": 82,
-  "retorno_medio_pct": 0.68,
+  "retorno_medio_pct": 0.69,
   "universo_medio_pct": 0.25,
-  "exceso_pct": 0.43,
+  "exceso_pct": 0.44,
   "periodos_que_gana_pct": 46.3
  },
- "fecha": "2026-12-15",
+ "fecha": "2026-12-16",
  "motor": "Qlib (Alpha158 + LightGBM)",
  "error_qlib": "",
  "tickers": 187,
@@ -21,64 +21,64 @@
  "dato_hasta": "2026-12-15",
  "ranking_actual": [
   {
-   "simbolo": "INTC",
-   "puntaje": 0.2195
+   "simbolo": "EDN",
+   "puntaje": 0.0738
   },
   {
-   "simbolo": "OKLO",
-   "puntaje": 0.2132
+   "simbolo": "PAMP",
+   "puntaje": 0.0498
   },
   {
-   "simbolo": "NBIS",
-   "puntaje": 0.1941
-  },
-  {
-   "simbolo": "ARM",
-   "puntaje": 0.1104
-  },
-  {
-   "simbolo": "RIOT",
-   "puntaje": 0.0979
+   "simbolo": "GGAL",
+   "puntaje": 0.0454
   },
   {
    "simbolo": "CRES",
-   "puntaje": 0.0714
-  },
-  {
-   "simbolo": "HOOD",
-   "puntaje": 0.0587
-  },
-  {
-   "simbolo": "SDA",
-   "puntaje": 0.0579
-  },
-  {
-   "simbolo": "EDN",
-   "puntaje": 0.0529
-  },
-  {
-   "simbolo": "METR",
-   "puntaje": 0.0455
+   "puntaje": 0.045
   },
   {
    "simbolo": "CEPU",
    "puntaje": 0.0409
   },
   {
-   "simbolo": "PAMP",
+   "simbolo": "METR",
    "puntaje": 0.0409
   },
   {
-   "simbolo": "BYMA",
-   "puntaje": 0.0393
+   "simbolo": "BMA",
+   "puntaje": 0.0298
   },
   {
-   "simbolo": "FISV",
-   "puntaje": 0.0377
+   "simbolo": "BYMA",
+   "puntaje": 0.0241
+  },
+  {
+   "simbolo": "TECO2",
+   "puntaje": 0.0213
+  },
+  {
+   "simbolo": "LEDE",
+   "puntaje": 0.0197
+  },
+  {
+   "simbolo": "ALUA",
+   "puntaje": 0.0185
+  },
+  {
+   "simbolo": "TXAR",
+   "puntaje": 0.0185
+  },
+  {
+   "simbolo": "TGNO4",
+   "puntaje": 0.0171
+  },
+  {
+   "simbolo": "GARO",
+   "puntaje": 0.0039
   },
   {
    "simbolo": "YPFD",
-   "puntaje": 0.0318
+   "puntaje": 0.0016
   }
  ],
  "nota": "Experimento de investigación con precios históricos de Yahoo: no es una recomendación; resultados pasados no garantizan resultados futuros."
