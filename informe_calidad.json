@@ -1,12 +1,12 @@
 {
- "fecha": "2026-12-15",
+ "fecha": "2026-12-16",
  "especies": 189,
  "cobertura_volumen": {
   "data912": 109,
   "Yahoo .BA (respaldo)": 68,
   "Sin datos": 12
  },
- "criticos": 12,
+ "criticos": 13,
  "chequeos": [
   {
    "chequeo": "Volumen BYMA con escala de EE. UU. (descartado)",
@@ -38,23 +38,32 @@
   {
    "chequeo": "Precio en pesos que no coincide con el de BYMA",
    "severidad": "Crítico",
-   "cantidad": 0,
-   "especies": [],
+   "cantidad": 1,
+   "especies": [
+    "ORCL"
+   ],
    "recomendacion": "Revisar el ratio y el dólar. Si el ratio inferido es correcto, copiarlo de ajustes_sugeridos.csv a ajustes.csv."
   },
   {
    "chequeo": "Precio del CEDEAR apartado del valor teórico (ratio confirmado, diferencia menor a 6%)",
    "severidad": "Aviso",
-   "cantidad": 8,
+   "cantidad": 58,
    "especies": [
+    "NVDA",
+    "TSLA",
     "BRKB",
-    "TJX",
-    "HOOD",
-    "GRMN",
-    "VST",
-    "IFF",
-    "RKLB",
-    "SDA"
+    "MU",
+    "AMD",
+    "V",
+    "CVX",
+    "PLTR",
+    "BA.C",
+    "HD",
+    "AMAT",
+    "ANET",
+    "AXP",
+    "GILD",
+    "PFE"
    ],
    "recomendacion": "El ratio es correcto: la diferencia viene de que el último precio operado en BYMA (poco líquido) se aparta del teórico. No hace falta corregir nada."
   },
@@ -97,8 +106,22 @@
   {
    "chequeo": "Ratios corregidos automáticamente con el precio de BYMA",
    "severidad": "Aviso",
-   "cantidad": 0,
-   "especies": [],
+   "cantidad": 13,
+   "especies": [
+    "AVGO",
+    "PANW",
+    "CRWD",
+    "GEV",
+    "SNDK",
+    "ACN",
+    "ADBE",
+    "CEG",
+    "ORLY",
+    "COIN",
+    "TWLO",
+    "ASML",
+    "ARM"
+   ],
    "recomendacion": "El ratio estimado con el precio del Excel no coincidía con el precio real de BYMA; quedó guardado en ratios_verificados.csv."
   },
   {
@@ -111,7 +134,7 @@
   {
    "chequeo": "Análisis de EE. UU. y de BYMA que no coinciden",
    "severidad": "Aviso",
-   "cantidad": 54,
+   "cantidad": 52,
    "especies": [
     "AAPL",
     "MSFT",
