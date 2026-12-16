@@ -1,18 +1,18 @@
 {
- "fecha": "2026-12-15",
+ "fecha": "2026-12-16",
  "ventana_anios": 10,
  "umbral_giro_pct": 20.0,
- "tickers_estudiados": 185,
+ "tickers_estudiados": 184,
  "tickers_totales": 190,
  "global": {
   "alza_meses": {
-   "n": 2027,
+   "n": 2008,
    "mediana": 3.2,
    "p25": 1.3,
-   "p75": 8.8
+   "p75": 8.6
   },
   "caida_meses": {
-   "n": 1981,
+   "n": 1968,
    "mediana": 2.1,
    "p25": 1.0,
    "p75": 4.2
@@ -21,13 +21,13 @@
  "por_pais": {
   "USA": {
    "alza_meses": {
-    "n": 1594,
+    "n": 1575,
     "mediana": 3.6,
     "p25": 1.4,
     "p75": 10.8
    },
    "caida_meses": {
-    "n": 1559,
+    "n": 1546,
     "mediana": 2.4,
     "p25": 1.1,
     "p75": 4.8
@@ -51,13 +51,13 @@
  "por_sector": {
   "Technology": {
    "alza_meses": {
-    "n": 511,
-    "mediana": 3.4,
+    "n": 497,
+    "mediana": 3.5,
     "p25": 1.5,
-    "p75": 9.3
+    "p75": 9.1
    },
    "caida_meses": {
-    "n": 495,
+    "n": 482,
     "mediana": 2.0,
     "p25": 1.1,
     "p75": 3.8
@@ -93,10 +93,10 @@
   },
   "Healthcare": {
    "alza_meses": {
-    "n": 134,
-    "mediana": 5.4,
-    "p25": 2.2,
-    "p75": 15.5
+    "n": 133,
+    "mediana": 5.1,
+    "p25": 2.1,
+    "p75": 15.6
    },
    "caida_meses": {
     "n": 135,
@@ -107,10 +107,10 @@
   },
   "Financial Services": {
    "alza_meses": {
-    "n": 221,
+    "n": 220,
     "mediana": 2.5,
     "p25": 0.7,
-    "p75": 11.8
+    "p75": 11.7
    },
    "caida_meses": {
     "n": 214,
@@ -135,10 +135,10 @@
   },
   "Energy": {
    "alza_meses": {
-    "n": 88,
-    "mediana": 3.7,
-    "p25": 2.0,
-    "p75": 8.4
+    "n": 86,
+    "mediana": 3.5,
+    "p25": 1.9,
+    "p75": 8.5
    },
    "caida_meses": {
     "n": 86,
@@ -149,10 +149,10 @@
   },
   "Industrials": {
    "alza_meses": {
-    "n": 153,
+    "n": 152,
     "mediana": 4.0,
     "p25": 1.8,
-    "p75": 11.8
+    "p75": 11.7
    },
    "caida_meses": {
     "n": 148,
@@ -220,30 +220,30 @@
  },
  "chequeo_umbral_15": {
   "alza_meses": {
-   "n": 3420,
+   "n": 3394,
    "mediana": 2.0,
    "p25": 0.8,
-   "p75": 4.7
+   "p75": 4.6
   },
   "caida_meses": {
-   "n": 3375,
+   "n": 3354,
    "mediana": 1.4,
    "p25": 0.7,
    "p75": 2.7
   }
  },
  "ritmo_regular": {
-  "evaluados": 178,
-  "regulares": 5,
-  "esperado_por_azar": 17.8,
-  "p_binomial_una_cola": 0.9999,
+  "evaluados": 177,
+  "regulares": 6,
+  "esperado_por_azar": 17.7,
+  "p_binomial_una_cola": 0.9998,
   "lectura": "La cantidad de tickers con plazos parejos NO supera lo esperable por azar: no hay evidencia de plazos repetidos."
  },
  "caida_larga_alza_grande": {
   "rho": -0.069,
   "p_una_cola": 1.0,
-  "tickers": 175,
-  "pares": 1862
+  "tickers": 174,
+  "pares": 1844
  },
  "advertencias": [
   "Solo se estudian los tickers que hoy están en el listado: las especies que quebraron o salieron no están (sesgo de supervivencia).",
