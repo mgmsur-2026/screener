@@ -1,84 +1,84 @@
 {
  "periodo_prueba": [
-  "2025-05-12",
-  "2026-12-07"
+  "2025-05-14",
+  "2026-12-11"
  ],
- "ic_medio": -0.0095,
- "icir": -0.06,
+ "ic_medio": -0.0026,
+ "icir": -0.02,
  "canasta": {
   "periodos": 82,
-  "retorno_medio_pct": 0.69,
-  "universo_medio_pct": 0.25,
-  "exceso_pct": 0.44,
-  "periodos_que_gana_pct": 46.3
+  "retorno_medio_pct": 0.87,
+  "universo_medio_pct": 0.45,
+  "exceso_pct": 0.42,
+  "periodos_que_gana_pct": 42.7
  },
- "fecha": "2026-12-16",
+ "fecha": "2026-12-20",
  "motor": "Qlib (Alpha158 + LightGBM)",
  "error_qlib": "",
  "tickers": 187,
  "horizonte_dias": 5,
  "tamano_canasta": 10,
- "dato_hasta": "2026-12-15",
+ "dato_hasta": "2026-12-18",
  "ranking_actual": [
   {
-   "simbolo": "EDN",
-   "puntaje": 0.0738
+   "simbolo": "SDA",
+   "puntaje": 0.2774
   },
   {
-   "simbolo": "PAMP",
-   "puntaje": 0.0498
+   "simbolo": "SUPV",
+   "puntaje": 0.0388
   },
   {
-   "simbolo": "GGAL",
-   "puntaje": 0.0454
-  },
-  {
-   "simbolo": "CRES",
-   "puntaje": 0.045
-  },
-  {
-   "simbolo": "CEPU",
-   "puntaje": 0.0409
-  },
-  {
-   "simbolo": "METR",
-   "puntaje": 0.0409
-  },
-  {
-   "simbolo": "BMA",
-   "puntaje": 0.0298
-  },
-  {
-   "simbolo": "BYMA",
-   "puntaje": 0.0241
-  },
-  {
-   "simbolo": "TECO2",
-   "puntaje": 0.0213
-  },
-  {
-   "simbolo": "LEDE",
-   "puntaje": 0.0197
-  },
-  {
-   "simbolo": "ALUA",
-   "puntaje": 0.0185
-  },
-  {
-   "simbolo": "TXAR",
-   "puntaje": 0.0185
-  },
-  {
-   "simbolo": "TGNO4",
-   "puntaje": 0.0171
-  },
-  {
-   "simbolo": "GARO",
-   "puntaje": 0.0039
+   "simbolo": "BBAR",
+   "puntaje": 0.0388
   },
   {
    "simbolo": "YPFD",
-   "puntaje": 0.0016
+   "puntaje": 0.0336
+  },
+  {
+   "simbolo": "GGAL",
+   "puntaje": 0.029
+  },
+  {
+   "simbolo": "BMA",
+   "puntaje": 0.029
+  },
+  {
+   "simbolo": "TGNO4",
+   "puntaje": 0.029
+  },
+  {
+   "simbolo": "PAMP",
+   "puntaje": 0.0179
+  },
+  {
+   "simbolo": "TGSU2",
+   "puntaje": 0.0179
+  },
+  {
+   "simbolo": "TWLO",
+   "puntaje": 0.0157
+  },
+  {
+   "simbolo": "GARO",
+   "puntaje": 0.0149
+  },
+  {
+   "simbolo": "BYMA",
+   "puntaje": 0.0126
+  },
+  {
+   "simbolo": "TXAR",
+   "puntaje": 0.0121
+  },
+  {
+   "simbolo": "ALUA",
+   "puntaje": 0.0103
+  },
+  {
+   "simbolo": "CRES",
+   "puntaje": 0.0101
   }
  ],
  "nota": "Experimento de investigación con precios históricos de Yahoo: no es una recomendación; resultados pasados no garantizan resultados futuros."
