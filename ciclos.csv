@@ -1,189 +1,189 @@
 Símbolo,Yahoo,País,Sector,Años de historia,Tramo actual,Meses en el tramo,Percentil del tramo,Etapa del ciclo,Mediana del mismo tipo (m),Variación desde el giro %,Último giro,Alzas (n),Caídas (n),Alza mediana (m),Alza p25 (m),Alza p75 (m),Caída mediana (m),Caída p25 (m),Caída p75 (m),Ritmo (dispersión),Prob. de azar (ritmo),Ritmo regular,Pivotes (n)
-NVDA,NVDA,USA,Technology,10.0,Caída en curso,0.7,19,Inicio,1.5,-25.1,2026-11-23,17.0,16.0,3.5,0.5,8.6,1.5,0.9,1.9,1.49,0.881,No,34.0
-AAPL,AAPL,USA,Technology,10.0,Alza en curso,20.1,67,Maduro,14.4,92.9,2025-04-08,6.0,6.0,14.4,7.4,19.7,3.1,1.7,4.3,0.84,0.505,No,13.0
-MSFT,MSFT,USA,Technology,10.0,Caída en curso,1.3,33,Medio,3.8,-23.0,2026-11-04,7.0,6.0,6.7,3.2,20.1,3.8,1.5,6.2,1.88,0.95,No,14.0
-AMZN,AMZN,USA,Consumer Cyclical,10.0,Alza en curso,10.0,43,Medio,13.8,27.4,2026-02-13,7.0,7.0,13.8,4.6,18.0,3.3,2.2,4.0,0.77,0.259,No,15.0
-GOOGL,GOOGL,USA,Communication Services,10.0,Caída en curso,7.0,83,Maduro,2.1,-33.8,2026-05-13,7.0,6.0,13.8,7.3,19.4,2.1,1.9,4.2,1.0,0.532,No,14.0
-META,META,USA,Communication Services,10.0,Alza en curso,0.7,33,Medio,3.0,17.5,2026-11-20,12.0,12.0,3.0,0.7,13.0,2.0,1.7,3.8,2.6,0.995,No,25.0
-AVGO,AVGO,USA,Technology,10.0,Alza en curso,1.2,0,Inicio,8.2,19.4,2026-11-05,9.0,9.0,8.2,4.3,10.7,3.5,1.7,5.2,0.89,0.303,No,19.0
-TSLA,TSLA,USA,Consumer Cyclical,10.0,Alza en curso,4.6,78,Maduro,2.2,21.5,2026-07-29,23.0,23.0,2.2,1.3,4.5,1.5,1.1,2.5,1.21,0.597,No,47.0
-LLY,LLY,USA,Healthcare,10.0,Alza en curso,7.5,60,Maduro,3.6,60.2,2026-04-29,5.0,5.0,3.6,1.4,42.2,3.9,3.3,4.5,5.8,1.0,No,11.0
-BRKB,BRK-B,USA,Financial Services,10.0,Alza en curso,49.8,,Sin historial suficiente,,112.6,2022-10-12,2.0,2.0,30.0,27.1,32.9,4.3,3.2,5.4,,,Sin datos,5.0
-WMT,WMT,USA,Consumer Defensive,10.0,Alza en curso,3.6,0,Inicio,22.5,19.5,2026-08-27,4.0,4.0,22.5,13.0,35.5,2.6,1.9,3.5,0.81,0.55,No,9.0
-MU,MU,USA,Technology,10.0,Alza en curso,0.7,16,Inicio,2.7,24.4,2026-11-20,19.0,19.0,2.7,1.4,5.5,1.4,1.0,2.5,1.29,0.791,No,39.0
-JPM,JPM,USA,Financial Services,10.0,Alza en curso,20.2,75,Maduro,15.7,39.9,2025-04-04,4.0,4.0,15.7,11.4,21.3,6.3,2.4,10.4,0.95,0.572,No,9.0
-AMD,AMD,USA,Technology,10.0,Alza en curso,0.6,14,Inicio,2.2,0.6,2026-11-25,21.0,21.0,2.2,1.1,5.5,1.5,1.0,2.3,1.45,0.891,No,43.0
-V,V,USA,Financial Services,10.0,Alza en curso,8.6,25,Medio,24.1,45.1,2026-03-27,4.0,4.0,24.1,12.6,33.5,6.1,3.5,8.3,0.83,0.53,No,9.0
-XOM,XOM,USA,Energy,10.0,Alza en curso,5.6,40,Medio,11.5,11.1,2026-06-29,5.0,6.0,11.5,3.9,19.3,5.4,3.4,9.8,1.26,0.821,No,12.0
-JNJ,JNJ,USA,Healthcare,10.0,Alza en curso,23.0,,Sin historial suficiente,,82.7,2025-01-10,2.0,2.0,30.7,27.9,33.5,17.0,9.2,24.7,,,Sin datos,5.0
-MA,MA,USA,Financial Services,10.0,Alza en curso,6.4,57,Medio,5.8,39.3,2026-06-03,7.0,7.0,5.8,3.7,17.4,2.8,1.6,6.3,2.04,0.985,No,15.0
-ABBV,ABBV,USA,Healthcare,10.0,Alza en curso,19.8,86,Extendido,5.9,68.4,2025-04-21,7.0,7.0,5.9,3.5,14.6,5.6,2.4,7.0,1.35,0.859,No,15.0
-COST,COST,USA,Consumer Defensive,10.0,Alza en curso,11.7,0,Inicio,18.4,21.9,2025-12-22,4.0,4.0,18.4,13.5,25.5,3.3,2.7,5.1,0.69,0.401,No,9.0
-CVX,CVX,USA,Energy,10.0,Alza en curso,5.5,43,Medio,6.2,18.8,2026-07-01,7.0,7.0,6.2,3.8,8.9,4.8,2.1,11.4,1.39,0.871,No,15.0
-PLTR,PLTR,USA,Technology,6.2,Alza en curso,0.7,14,Inicio,1.8,22.6,2026-11-20,21.0,21.0,1.8,1.1,2.3,0.8,0.6,1.4,0.82,0.109,No,43.0
-CSCO,CSCO,USA,Technology,10.0,Alza en curso,0.7,0,Inicio,14.0,31.3,2026-11-20,5.0,5.0,14.0,10.6,21.9,8.0,5.6,9.4,0.64,0.275,No,11.0
-KO,KO,USA,Consumer Defensive,10.0,Alza en curso,38.1,,Sin historial suficiente,,78.4,2023-10-05,2.0,2.0,30.5,27.8,33.3,9.2,5.1,13.3,,,Sin datos,5.0
-ORCL,ORCL,USA,Technology,10.0,Caída en curso,3.2,62,Maduro,3.0,-39.3,2026-09-08,9.0,8.0,4.7,2.1,11.2,3.0,1.7,5.1,1.54,0.96,No,18.0
-PG,PG,USA,Consumer Defensive,10.0,Alza en curso,11.2,0,Inicio,21.5,25.1,2026-01-07,3.0,4.0,21.5,21.3,23.6,8.2,5.9,10.1,0.31,0.044,Sí,8.0
-UNH,UNH,USA,Healthcare,10.0,Caída en curso,4.9,67,Maduro,4.0,-22.1,2026-07-21,7.0,6.0,7.0,3.0,15.8,4.0,3.4,5.3,1.15,0.667,No,14.0
-MRK,MRK,USA,Healthcare,10.0,Alza en curso,19.0,0,Inicio,21.0,89.2,2025-05-14,3.0,3.0,21.0,20.3,25.7,2.6,1.8,6.6,1.04,0.732,No,7.0
-BA.C,BAC,USA,Financial Services,10.0,Caída en curso,4.1,57,Medio,4.1,-31.7,2026-08-12,8.0,7.0,12.6,4.0,14.8,4.1,2.9,4.7,0.64,0.154,No,16.0
-HD,HD,USA,Consumer Cyclical,10.0,Alza en curso,2.3,17,Inicio,17.0,20.8,2026-10-05,6.0,6.0,17.0,7.3,20.5,3.7,3.2,5.8,0.75,0.391,No,13.0
-INTC,INTC,USA,Technology,10.0,Alza en curso,0.7,15,Inicio,2.7,1.1,2026-11-20,13.0,13.0,2.7,1.8,7.8,1.7,1.2,4.8,2.17,0.99,No,27.0
-PM,PM,USA,Consumer Defensive,10.0,Alza en curso,13.3,67,Maduro,5.0,26.1,2025-10-31,6.0,6.0,5.0,3.4,18.5,4.3,1.8,5.6,1.95,0.965,No,13.0
-LRCX,LRCX,USA,Technology,10.0,Caída en curso,1.0,23,Inicio,1.5,-26.0,2026-11-11,14.0,13.0,3.4,0.7,11.0,1.5,1.1,2.5,1.99,0.99,No,28.0
-MS,MS,USA,Financial Services,10.0,Caída en curso,5.0,60,Maduro,4.2,-29.8,2026-07-15,6.0,5.0,14.0,11.3,15.2,4.2,2.1,8.4,0.88,0.408,No,12.0
-CAT,CAT,USA,Industrials,10.0,Caída en curso,5.5,89,Extendido,4.3,-50.0,2026-06-30,10.0,9.0,5.0,3.4,11.8,4.3,3.0,5.0,1.07,0.587,No,20.0
-PANW,PANW,USA,Technology,10.0,Alza en curso,0.9,8,Inicio,7.0,39.1,2026-11-17,12.0,12.0,7.0,3.2,12.1,1.6,1.2,2.6,1.05,0.502,No,25.0
-TXN,TXN,USA,Technology,10.0,Alza en curso,3.4,14,Inicio,12.7,3.4,2026-09-01,7.0,7.0,12.7,9.6,13.0,4.4,2.8,6.7,0.58,0.06,Sí,15.0
-RTX,RTX,USA,Industrials,10.0,Caída en curso,3.9,57,Medio,3.0,-9.0,2026-08-18,8.0,7.0,10.0,0.8,18.2,3.0,1.0,5.0,1.52,0.92,No,16.0
-DELL,DELL,USA,Technology,10.0,Caída en curso,0.3,8,Inicio,2.2,-20.6,2026-12-03,13.0,12.0,4.0,2.8,9.7,2.2,1.5,3.4,1.28,0.756,No,26.0
-NFLX,NFLX,USA,Communication Services,10.0,Caída en curso,3.4,80,Maduro,2.9,-28.2,2026-09-02,11.0,10.0,4.2,1.8,13.3,2.9,1.7,3.2,1.63,0.935,No,22.0
-GS,GS,USA,Financial Services,10.0,Caída en curso,5.0,40,Medio,7.5,-32.4,2026-07-15,6.0,5.0,13.9,10.2,15.4,7.5,2.1,9.5,0.68,0.165,No,12.0
-WFC,WFC,USA,Financial Services,10.0,Alza en curso,7.0,50,Medio,6.3,0.7,2026-05-15,8.0,8.0,6.3,2.8,10.6,3.9,1.8,4.4,0.96,0.527,No,17.0
-TMO,TMO,USA,Healthcare,10.0,Alza en curso,7.0,0,Inicio,10.3,53.4,2026-05-15,5.0,5.0,10.3,7.1,21.4,5.5,3.8,9.1,1.18,0.741,No,11.0
-CRWD,CRWD,USA,Technology,7.5,Alza en curso,0.7,27,Medio,2.1,8.8,2026-11-23,15.0,15.0,2.1,0.7,7.4,1.1,0.9,1.6,1.94,0.985,No,31.0
-AMGN,AMGN,USA,Healthcare,10.0,Alza en curso,23.1,100,Extendido,11.3,83.6,2025-01-06,5.0,5.0,11.3,6.6,15.6,6.7,3.5,8.0,0.74,0.386,No,11.0
-ANET,ANET,USA,Technology,10.0,Alza en curso,0.6,6,Inicio,2.7,15.4,2026-11-25,17.0,17.0,2.7,1.6,6.1,1.7,0.9,2.3,1.27,0.697,No,35.0
-IBM,IBM,USA,Technology,10.0,Alza en curso,4.8,57,Medio,3.1,31.6,2026-07-22,7.0,8.0,3.1,1.6,9.2,3.1,1.2,5.7,1.95,0.985,No,16.0
-LIN,LIN,USA,Basic Materials,10.0,Alza en curso,50.4,100,Extendido,21.4,89.5,2022-09-26,3.0,3.0,21.4,12.2,29.3,2.1,1.6,2.9,0.7,0.434,No,7.0
-AXP,AXP,USA,Financial Services,10.0,Alza en curso,8.6,50,Medio,11.0,2.7,2026-03-27,8.0,8.0,11.0,5.8,15.9,1.8,1.0,3.8,1.24,0.76,No,17.0
-GILD,GILD,USA,Healthcare,10.0,Alza en curso,6.1,33,Medio,9.8,31.4,2026-06-10,6.0,6.0,9.8,6.2,15.1,4.7,3.4,7.4,0.88,0.533,No,13.0
-KLAC,KLAC,USA,Technology,10.0,Alza en curso,0.7,27,Medio,4.2,6.6,2026-11-20,15.0,15.0,4.2,0.7,8.4,1.1,0.9,2.5,1.61,0.96,No,31.0
-ADI,ADI,USA,Technology,10.0,Caída en curso,1.5,29,Medio,3.0,-24.6,2026-10-29,8.0,7.0,11.9,7.4,15.9,3.0,1.8,6.0,1.05,0.577,No,16.0
-C,C,USA,Financial Services,10.0,Caída en curso,5.8,57,Medio,4.8,-27.0,2026-06-22,8.0,7.0,9.6,4.1,13.1,4.8,2.1,9.4,1.23,0.751,No,16.0
-DIS,DIS,USA,Communication Services,10.0,Alza en curso,8.6,71,Maduro,3.6,43.1,2026-03-27,7.0,7.0,3.6,1.9,8.7,4.4,4.3,8.5,1.42,0.871,No,15.0
-ABT,ABT,USA,Healthcare,10.0,Alza en curso,7.1,0,Inicio,18.8,25.6,2026-05-11,4.0,4.0,18.8,14.6,25.1,6.3,2.5,11.0,0.95,0.625,No,9.0
-VZ,VZ,USA,Communication Services,10.0,Alza en curso,37.8,,Sin historial suficiente,,58.3,2023-10-13,1.0,2.0,29.4,29.4,29.4,25.9,16.0,35.8,,,Sin datos,4.0
-PEP,PEP,USA,Consumer Defensive,10.0,Caída en curso,10.2,67,Maduro,3.4,-18.6,2026-02-06,3.0,3.0,21.2,14.3,29.5,3.4,2.3,14.3,2.14,0.97,No,7.0
-MCD,MCD,USA,Consumer Cyclical,10.0,Alza en curso,2.2,,Sin historial suficiente,,24.5,2026-10-07,2.0,2.0,51.0,41.1,61.0,7.3,7.3,7.4,,,Sin datos,5.0
-CRM,CRM,USA,Technology,10.0,Caída en curso,3.3,44,Medio,4.4,-37.8,2026-09-03,10.0,9.0,5.9,2.5,12.8,4.4,1.8,6.0,1.35,0.826,No,20.0
-UNP,UNP,USA,Industrials,10.0,Alza en curso,44.6,100,Extendido,13.9,53.0,2023-03-22,3.0,3.0,13.9,13.4,19.1,3.0,2.5,7.4,1.0,0.657,No,7.0
-DE,DE,USA,Industrials,10.0,Alza en curso,6.7,57,Medio,5.9,18.3,2026-05-26,7.0,7.0,5.9,5.3,15.8,4.3,2.8,7.5,1.44,0.93,No,15.0
-QCOM,QCOM,USA,Technology,10.0,Caída en curso,2.6,31,Medio,3.7,-26.5,2026-09-25,13.0,13.0,3.1,2.1,7.7,3.7,2.0,5.2,1.32,0.816,No,27.0
-NEE,NEE,USA,Utilities,10.0,Caída en curso,7.5,83,Maduro,2.0,-18.0,2026-04-30,7.0,6.0,11.8,2.4,17.0,2.0,1.3,5.1,1.59,0.91,No,14.0
-WELL,WELL,USA,Real Estate,10.0,Alza en curso,49.9,100,Extendido,0.5,342.4,2022-10-10,6.0,7.0,0.5,0.2,12.4,1.0,0.5,6.4,13.95,1.0,No,14.0
-COP,COP,USA,Energy,10.0,Alza en curso,5.5,50,Medio,8.0,21.4,2026-07-01,8.0,8.0,8.0,3.6,12.8,3.7,2.7,5.2,0.92,0.363,No,17.0
-PFE,PFE,USA,Healthcare,10.0,Alza en curso,20.0,83,Maduro,5.9,29.5,2025-04-10,6.0,6.0,5.9,2.4,9.4,7.2,3.4,13.8,1.32,0.905,No,13.0
-TMUS,TMUS,USA,Communication Services,10.0,Caída en curso,9.7,67,Maduro,6.2,-29.0,2026-02-24,4.0,3.0,26.5,12.2,37.1,6.2,3.6,8.4,0.86,0.37,No,8.0
-DHR,DHR,USA,Healthcare,10.0,Alza en curso,7.0,20,Inicio,9.4,38.1,2026-05-15,5.0,5.0,9.4,9.0,17.5,8.1,3.8,8.2,0.72,0.328,No,11.0
-MRVL,MRVL,USA,Technology,10.0,Alza en curso,0.7,26,Medio,3.0,20.6,2026-11-20,19.0,19.0,3.0,0.8,4.9,1.4,1.1,2.8,1.25,0.632,No,39.0
-ACN,ACN,USA,Technology,10.0,Alza en curso,5.5,29,Medio,13.8,88.0,2026-06-30,7.0,7.0,13.8,5.8,18.2,3.0,2.0,5.8,1.07,0.617,No,15.0
-ISRG,ISRG,USA,Healthcare,10.0,Alza en curso,4.8,60,Maduro,3.8,23.6,2026-07-23,10.0,10.0,3.8,2.2,13.1,2.8,2.4,4.5,1.82,0.97,No,21.0
-TJX,TJX,USA,Consumer Cyclical,10.0,Caída en curso,6.0,100,Extendido,2.2,-17.8,2026-06-12,4.0,3.0,18.1,14.6,28.3,2.2,1.5,3.2,0.75,0.385,No,8.0
-LMT,LMT,USA,Industrials,10.0,Alza en curso,5.7,17,Inicio,13.0,24.1,2026-06-24,6.0,6.0,13.0,8.6,13.6,6.7,4.2,8.6,0.52,0.144,No,13.0
-T,T,USA,Communication Services,10.0,Caída en curso,3.0,0,Inicio,4.6,-15.6,2026-09-15,8.0,8.0,4.4,2.5,7.4,4.6,4.3,6.1,0.75,0.372,No,17.0
-BA,BA,USA,Industrials,10.0,Caída en curso,7.0,87,Extendido,2.8,-37.2,2026-05-13,16.0,15.0,1.8,1.2,3.2,2.8,1.2,5.2,1.23,0.746,No,32.0
-UBER,UBER,USA,Technology,7.6,Caída en curso,3.7,69,Maduro,2.1,-25.0,2026-08-25,14.0,13.0,2.1,1.1,2.8,2.1,1.6,4.6,1.12,0.607,No,28.0
-SPGI,SPGI,USA,Financial Services,10.0,Alza en curso,10.0,33,Medio,16.2,20.8,2026-02-11,6.0,6.0,16.2,10.4,20.3,4.1,2.4,5.7,0.71,0.342,No,13.0
-VRTX,VRTX,USA,Healthcare,10.0,Alza en curso,16.1,25,Medio,20.0,44.5,2025-08-08,4.0,4.0,20.0,14.8,25.1,3.8,2.4,7.2,0.89,0.418,No,9.0
-WDC,WDC,USA,Technology,10.0,Alza en curso,0.7,6,Inicio,2.9,20.8,2026-11-20,16.0,16.0,2.9,1.7,4.7,2.4,1.6,3.4,0.92,0.209,No,33.0
-MO,MO,USA,Consumer Defensive,10.0,Alza en curso,37.4,100,Extendido,3.1,93.3,2023-10-26,5.0,6.0,3.1,3.0,5.6,3.9,3.0,5.4,0.73,0.393,No,12.0
-BMY,BMY,USA,Healthcare,10.0,Alza en curso,13.4,83,Maduro,10.1,28.8,2025-10-29,6.0,7.0,10.1,6.5,12.5,4.0,2.4,8.5,1.08,0.697,No,14.0
-MDT,MDT,USA,Healthcare,10.0,Alza en curso,6.4,25,Medio,21.2,26.6,2026-06-02,4.0,4.0,21.2,14.4,27.9,6.1,4.9,8.2,0.59,0.218,No,9.0
-PLD,PLD,USA,Real Estate,10.0,Alza en curso,20.1,71,Maduro,3.8,41.6,2025-04-08,7.0,7.0,3.8,2.2,14.8,1.9,1.3,3.9,2.38,0.99,No,15.0
-SBUX,SBUX,USA,Consumer Cyclical,10.0,Alza en curso,20.1,100,Extendido,12.2,31.0,2025-04-08,4.0,5.0,12.2,11.1,13.7,9.6,7.7,12.2,0.34,0.005,Sí,10.0
-CVS,CVS,USA,Healthcare,10.0,Caída en curso,4.9,78,Maduro,4.5,-27.9,2026-07-21,9.0,9.0,4.6,2.8,7.9,4.5,3.6,4.8,0.7,0.269,No,19.0
-BKNG,BKNG,USA,Consumer Cyclical,10.0,Caída en curso,4.2,75,Maduro,2.8,-29.4,2026-08-07,9.0,8.0,5.5,2.5,14.2,2.8,1.6,4.8,1.65,0.915,No,18.0
-ADP,ADP,USA,Technology,10.0,Alza en curso,8.1,20,Inicio,15.2,63.4,2026-04-10,5.0,5.0,15.2,9.3,24.1,3.6,1.8,5.8,1.05,0.665,No,11.0
-NOW,NOW,USA,Technology,10.0,Caída en curso,1.7,33,Medio,2.2,-50.9,2026-10-23,13.0,12.0,4.0,2.7,8.0,2.2,1.4,3.3,1.08,0.537,No,26.0
-NEM,NEM,USA,Basic Materials,10.0,Alza en curso,0.7,8,Inicio,3.5,9.3,2026-11-20,12.0,12.0,3.5,1.5,9.1,3.1,1.9,6.6,1.83,0.98,No,25.0
-GLW,GLW,USA,Technology,10.0,Alza en curso,0.7,20,Inicio,3.8,6.2,2026-11-20,10.0,10.0,3.8,2.4,11.7,3.8,2.5,8.7,2.03,0.985,No,21.0
-PSX,PSX,USA,Energy,10.0,Caída en curso,2.0,0,Inicio,4.5,-21.2,2026-10-14,7.0,6.0,10.5,7.9,16.8,4.5,3.8,4.8,0.53,0.04,Sí,14.0
-BNY,BNY,USA,Financial Services,10.0,Alza en curso,42.8,100,Extendido,4.2,243.5,2023-05-16,6.0,6.0,4.2,3.0,9.9,4.5,3.2,7.4,1.28,0.85,No,13.0
-ABNB,ABNB,USA,Consumer Cyclical,6.0,Alza en curso,2.7,55,Medio,2.5,24.2,2026-09-23,11.0,11.0,2.5,1.7,4.4,3.0,2.0,3.7,0.8,0.279,No,23.0
-ADBE,ADBE,USA,Technology,10.0,Caída en curso,3.5,44,Medio,4.0,-30.0,2026-08-31,10.0,9.0,4.5,1.9,12.5,4.0,1.6,6.8,1.81,0.94,No,20.0
-MRSH,MRSH,USA,Financial Services,10.0,Alza en curso,6.4,,Sin historial suficiente,,32.3,2026-06-03,2.0,2.0,48.3,42.4,54.3,7.5,4.3,10.7,,,Sin datos,5.0
-BX,BX,USA,Financial Services,10.0,Caída en curso,4.0,82,Maduro,1.5,-25.8,2026-08-13,12.0,11.0,5.2,1.0,13.1,1.5,1.3,2.3,1.5,0.871,No,24.0
-CEG,CEG,USA,Utilities,4.9,Caída en curso,2.3,17,Inicio,3.3,-21.5,2026-10-06,7.0,6.0,3.2,1.5,8.2,3.3,2.5,3.8,1.25,0.791,No,14.0
-USB,USB,USA,Financial Services,10.0,Caída en curso,4.0,62,Maduro,3.3,-21.4,2026-08-14,8.0,8.0,7.7,2.3,13.8,3.3,2.3,5.4,1.21,0.726,No,17.0
-MMM,MMM,USA,Industrials,10.0,Alza en curso,37.5,100,Extendido,3.5,153.6,2023-10-23,6.0,6.0,3.5,2.2,9.8,6.0,3.6,9.8,1.6,0.92,No,13.0
-MRNA,MRNA,USA,Healthcare,8.0,Alza en curso,0.7,36,Medio,1.7,16.5,2026-11-20,28.0,29.0,1.7,0.5,2.3,1.1,0.5,2.0,1.21,0.657,No,58.0
-HWM,HWM,USA,Industrials,10.0,Alza en curso,1.7,40,Medio,4.9,27.8,2026-10-23,10.0,10.0,4.9,1.0,11.0,1.9,0.9,3.7,1.78,0.94,No,21.0
-FCX,FCX,USA,Basic Materials,10.0,Caída en curso,3.7,81,Maduro,1.6,-39.0,2026-08-25,22.0,21.0,2.0,1.1,3.8,1.6,1.0,3.3,1.39,0.821,No,44.0
-ECL,ECL,USA,Basic Materials,10.0,Alza en curso,6.9,40,Medio,12.4,22.9,2026-05-19,5.0,5.0,12.4,2.5,37.5,2.7,2.7,4.9,1.82,0.955,No,11.0
-SHW,SHW,USA,Basic Materials,10.0,Alza en curso,6.4,20,Inicio,21.0,17.2,2026-06-02,5.0,5.0,21.0,12.9,21.4,3.1,2.3,5.6,0.73,0.399,No,11.0
-MDLZ,MDLZ,USA,Consumer Defensive,10.0,Alza en curso,11.2,50,Medio,13.4,22.3,2026-01-07,4.0,5.0,13.4,5.0,25.4,5.6,5.0,11.0,1.29,0.884,No,10.0
-MSI,MSI,USA,Technology,10.0,Alza en curso,7.2,40,Medio,21.3,44.4,2026-05-08,5.0,5.0,21.3,5.1,28.7,3.2,2.3,4.8,0.95,0.629,No,11.0
-TRVV,TRV,USA,Financial Services,10.0,Alza en curso,80.7,,Sin historial suficiente,,359.0,2020-03-18,2.0,2.0,5.7,5.2,6.1,9.4,8.8,10.1,,,Sin datos,5.0
-SLB,SLB,USA,Energy,10.0,Caída en curso,3.5,45,Medio,4.3,-29.0,2026-08-31,11.0,11.0,3.4,2.4,6.6,4.3,1.8,7.4,1.28,0.721,No,23.0
-HOOD,HOOD,USA,Financial Services,5.4,Alza en curso,0.7,47,Medio,1.1,7.7,2026-11-20,17.0,17.0,1.1,0.4,2.1,1.2,0.7,2.6,1.52,0.935,No,35.0
-CL,CL,USA,Consumer Defensive,10.0,Alza en curso,13.3,50,Medio,13.5,27.9,2025-11-03,4.0,4.0,13.5,10.8,17.1,11.6,7.4,16.0,0.61,0.311,No,9.0
-GM,GM,USA,Consumer Cyclical,10.0,Alza en curso,20.1,100,Extendido,2.3,95.9,2025-04-08,12.0,12.0,2.3,1.8,6.2,3.4,1.4,4.6,1.43,0.881,No,25.0
-FDX,FDX,USA,Industrials,10.0,Alza en curso,20.1,86,Extendido,3.9,84.3,2025-04-08,7.0,7.0,3.9,3.4,9.0,4.2,3.5,9.8,1.46,0.925,No,15.0
-ROST,ROST,USA,Consumer Cyclical,10.0,Caída en curso,4.2,71,Maduro,1.4,-24.4,2026-08-07,7.0,7.0,13.8,6.2,15.8,1.4,1.1,5.5,1.87,0.95,No,15.0
-HPQ,HPQ,USA,Technology,10.0,Caída en curso,3.1,50,Medio,3.5,-22.4,2026-09-11,11.0,10.0,5.0,2.8,10.4,3.5,1.8,5.0,1.23,0.736,No,22.0
-ORLY,ORLY,USA,Consumer Cyclical,10.0,Caída en curso,15.0,100,Extendido,4.0,-16.6,2025-09-11,3.0,3.0,28.4,26.7,33.9,4.0,2.5,5.2,0.46,0.065,Sí,7.0
-HON,HON,USA,Industrials,10.0,Caída en curso,9.5,75,Maduro,3.2,-13.8,2026-03-02,5.0,4.0,16.7,12.8,21.0,3.2,2.6,5.5,0.7,0.345,No,10.0
-TGT,TGT,USA,Consumer Defensive,10.0,Alza en curso,12.7,78,Maduro,3.4,94.6,2025-11-20,9.0,10.0,3.4,1.9,12.1,4.1,3.2,5.3,1.74,0.925,No,20.0
-NUE,NUE,USA,Basic Materials,10.0,Alza en curso,20.2,100,Extendido,3.0,137.2,2025-04-04,11.0,11.0,3.0,1.9,4.6,2.3,1.7,4.2,1.01,0.498,No,23.0
-OXY,OXY,USA,Energy,10.0,Caída en curso,1.7,44,Medio,1.8,-23.4,2026-10-23,16.0,16.0,2.2,1.0,4.2,1.8,0.8,4.5,1.73,0.965,No,33.0
-CAH,CAH,USA,Healthcare,10.0,Alza en curso,7.1,86,Extendido,4.6,45.2,2026-05-11,7.0,8.0,4.6,2.4,5.9,5.0,2.2,8.2,0.99,0.562,No,16.0
-NKE,NKE,USA,Consumer Cyclical,10.0,Caída en curso,16.6,100,Extendido,6.6,-56.4,2025-07-28,7.0,6.0,4.0,3.2,16.2,6.6,3.8,7.6,1.92,0.97,No,14.0
-DAL,DAL,USA,Industrials,10.0,Alza en curso,1.9,33,Medio,3.8,9.5,2026-10-19,15.0,15.0,3.8,1.5,6.4,1.8,1.0,3.0,1.2,0.692,No,31.0
-PCAR,PCAR,USA,Industrials,10.0,Caída en curso,4.6,67,Maduro,4.2,-23.0,2026-07-28,7.0,6.0,10.7,5.9,13.6,4.2,3.4,4.9,0.54,0.15,No,14.0
-BKR,BKR,USA,Energy,10.0,Caída en curso,4.0,73,Maduro,2.0,-31.2,2026-08-17,15.0,15.0,2.8,1.4,6.5,2.0,1.6,4.3,1.56,0.915,No,31.0
-GRMN,GRMN,USA,Technology,10.0,Alza en curso,12.7,25,Medio,22.7,47.3,2025-11-20,4.0,4.0,22.7,14.5,30.2,1.5,1.4,4.6,1.38,0.891,No,9.0
-EBAY,EBAY,USA,Consumer Cyclical,10.0,Alza en curso,12.7,78,Maduro,4.1,29.3,2025-11-20,9.0,9.0,4.1,3.6,11.4,3.4,2.6,4.6,1.24,0.776,No,19.0
-F,F,USA,Consumer Cyclical,10.0,Caída en curso,6.5,75,Maduro,2.1,-33.6,2026-05-29,13.0,12.0,3.5,1.4,6.6,2.1,1.4,6.2,1.92,0.995,No,26.0
-XYZ,XYZ,USA,Technology,10.0,Caída en curso,1.1,46,Medio,1.2,-17.1,2026-11-09,25.0,24.0,1.9,0.7,4.0,1.2,0.8,2.5,1.61,0.95,No,50.0
-PYPL,PYPL,USA,Financial Services,10.0,Alza en curso,6.1,75,Maduro,2.9,33.6,2026-06-10,12.0,12.0,2.9,1.1,6.1,2.9,1.7,3.4,1.18,0.672,No,25.0
-VST,VST,USA,Utilities,10.0,Alza en curso,1.2,31,Medio,3.5,13.0,2026-11-05,13.0,13.0,3.5,1.0,5.5,2.7,1.2,3.8,1.12,0.632,No,27.0
-AIG,AIG,USA,Financial Services,10.0,Alza en curso,44.5,100,Extendido,3.2,56.8,2023-03-23,5.0,6.0,3.2,2.1,9.2,4.7,2.8,6.1,1.47,0.871,No,12.0
-CCL,CCL,USA,Consumer Cyclical,10.0,Alza en curso,2.7,68,Maduro,1.8,30.4,2026-09-24,25.0,25.0,1.8,0.8,3.1,1.8,0.8,2.5,1.14,0.577,No,51.0
-COIN,COIN,USA,Financial Services,5.7,Caída en curso,2.8,92,Extendido,1.0,-52.9,2026-09-22,25.0,25.0,1.0,0.4,2.1,1.0,0.5,1.6,1.3,0.751,No,51.0
-SYY,SYY,USA,Consumer Defensive,10.0,Alza en curso,8.5,56,Medio,4.6,12.3,2026-03-30,9.0,9.0,4.6,0.8,12.1,2.6,1.0,5.3,2.07,0.975,No,19.0
-BIIB,BIIB,USA,Healthcare,10.0,Alza en curso,20.0,100,Extendido,3.1,164.9,2025-04-10,10.0,10.0,3.1,1.3,7.7,4.3,2.1,6.4,1.53,0.905,No,21.0
-IBKR,IBKR,USA,Financial Services,10.0,Caída en curso,3.7,33,Medio,4.0,-20.6,2026-08-25,7.0,6.0,11.5,6.0,14.6,4.0,2.1,5.3,0.77,0.244,No,14.0
-UAL,UAL,USA,Industrials,10.0,Alza en curso,1.9,29,Medio,2.9,13.8,2026-10-19,17.0,17.0,2.9,0.7,5.5,2.6,0.6,3.8,1.44,0.886,No,35.0
-KMB,KMB,USA,Consumer Defensive,10.0,Alza en curso,8.3,60,Maduro,6.6,12.3,2026-04-07,5.0,6.0,6.6,4.7,10.1,9.6,5.6,17.5,1.03,0.712,No,12.0
-HSY,HSY,USA,Consumer Defensive,10.0,Caída en curso,9.5,33,Medio,11.1,-24.5,2026-02-27,3.0,3.0,16.0,14.4,26.6,11.1,8.9,16.1,0.71,0.34,No,7.0
-TWLO,TWLO,USA,Technology,10.0,Caída en curso,2.4,76,Maduro,1.5,-43.8,2026-10-01,25.0,25.0,2.3,0.7,3.4,1.5,0.6,2.4,1.18,0.577,No,51.0
-FISV,FISV,USA,,10.0,Caída en curso,1.0,0,Inicio,13.8,-24.2,2026-11-11,4.0,3.0,22.7,10.2,33.2,13.8,7.7,16.4,0.82,0.333,No,8.0
-HAL,HAL,USA,Energy,10.0,Caída en curso,3.4,65,Maduro,2.4,-28.8,2026-09-02,17.0,17.0,2.1,1.3,4.3,2.4,1.6,4.0,1.21,0.662,No,35.0
-VRSN,VRSN,USA,Technology,10.0,Alza en curso,5.8,20,Inicio,14.6,32.8,2026-06-23,5.0,5.0,14.6,11.1,21.3,6.9,5.6,8.3,0.55,0.196,No,11.0
-LVS,LVS,USA,Consumer Cyclical,10.0,Caída en curso,12.4,100,Extendido,2.0,-46.0,2025-12-01,14.0,13.0,4.2,1.8,7.1,2.0,0.9,5.2,1.74,0.96,No,28.0
-DOW,DOW,USA,Basic Materials,7.7,Caída en curso,1.4,0,Inicio,4.7,-26.6,2026-10-30,9.0,8.0,4.4,2.6,5.2,4.7,3.8,7.1,0.64,0.07,Sí,18.0
-IFF,IFF,USA,Basic Materials,10.0,Alza en curso,14.0,100,Extendido,9.4,36.1,2025-10-10,7.0,7.0,9.4,4.5,12.0,4.8,3.6,9.1,0.97,0.552,No,15.0
-EFX,EFX,USA,Industrials,10.0,Alza en curso,2.5,27,Medio,4.4,24.9,2026-09-30,11.0,11.0,4.4,2.2,10.4,3.2,1.6,5.5,1.54,0.905,No,23.0
-DD,DD,USA,Basic Materials,10.0,Alza en curso,20.1,100,Extendido,7.8,118.6,2025-04-08,7.0,7.0,7.8,3.6,10.0,6.2,4.8,9.6,0.8,0.259,No,15.0
-FSLR,FSLR,USA,Technology,10.0,Caída en curso,4.2,75,Maduro,1.6,-42.7,2026-08-07,17.0,16.0,2.6,1.1,6.1,1.6,1.1,4.2,1.93,0.985,No,34.0
-SNA,SNA,USA,Industrials,10.0,Alza en curso,19.8,80,Maduro,11.8,16.5,2025-04-21,5.0,6.0,11.8,4.7,13.9,4.1,3.6,6.2,0.71,0.323,No,12.0
-SWKS,SWKS,USA,Technology,10.0,Alza en curso,5.1,60,Maduro,3.6,36.3,2026-07-14,10.0,10.0,3.6,2.0,7.2,5.2,1.9,8.7,1.38,0.831,No,21.0
-AVY,AVY,USA,Consumer Cyclical,10.0,Alza en curso,6.2,33,Medio,13.1,16.0,2026-06-08,6.0,6.0,13.1,6.5,16.4,6.4,2.0,10.4,1.03,0.682,No,13.0
-DECK,DECK,USA,Consumer Cyclical,10.0,Caída en curso,6.6,100,Extendido,1.8,-33.5,2026-05-27,11.0,11.0,3.6,1.5,12.1,1.8,0.9,2.0,1.8,0.925,No,23.0
-MOS,MOS,USA,Basic Materials,10.0,Alza en curso,1.7,29,Medio,2.0,20.8,2026-10-22,17.0,17.0,2.0,1.4,2.9,2.5,1.5,4.2,0.93,0.254,No,35.0
-BABA,BABA,USA,Consumer Cyclical,10.0,Caída en curso,4.2,85,Extendido,2.0,-35.5,2026-08-10,21.0,20.0,1.7,1.1,3.0,2.0,1.3,3.0,1.01,0.433,No,42.0
-ASML,ASML,USA,Technology,10.0,Caída en curso,4.0,62,Maduro,2.9,-32.5,2026-08-17,9.0,8.0,9.1,1.0,14.6,2.9,2.1,5.2,1.3,0.826,No,18.0
-TSM,TSM,USA,Technology,10.0,Caída en curso,2.3,30,Medio,3.0,-33.5,2026-10-05,11.0,10.0,7.2,3.9,11.6,3.0,2.2,4.7,0.95,0.423,No,22.0
-RKLB,RKLB,USA,Industrials,6.0,Alza en curso,0.7,32,Medio,1.5,25.3,2026-11-20,19.0,19.0,1.5,0.5,2.6,1.4,1.1,2.3,1.15,0.562,No,39.0
-OKLO,OKLO,USA,Utilities,5.4,Caída en curso,0.4,43,Medio,0.5,-20.2,2026-12-01,24.0,23.0,0.4,0.2,0.9,0.5,0.3,0.9,1.44,0.841,No,48.0
-NOKA,NOK,USA,Technology,10.0,Caída en curso,3.1,58,Medio,2.6,-32.7,2026-09-11,13.0,12.0,4.0,2.6,5.3,2.6,1.6,6.4,1.24,0.701,No,26.0
-GARO,GARO.BA,ARG,,9.7,Alza en curso,2.0,47,Medio,2.2,12.3,2026-10-14,17.0,17.0,2.2,1.0,5.5,1.8,1.5,2.4,1.24,0.692,No,35.0
-SDA,SDA,USA,Consumer Cyclical,5.6,Alza en curso,0.6,44,Medio,0.8,51.8,2026-11-25,16.0,17.0,0.8,0.4,1.1,0.6,0.4,2.2,2.1,0.995,No,34.0
-RIOT,RIOT,USA,Financial Services,10.0,Caída en curso,0.4,29,Medio,0.8,-21.9,2026-12-02,57.0,56.0,0.7,0.2,1.4,0.8,0.3,1.5,1.61,0.985,No,114.0
-ARM,ARM,USA,Technology,3.2,Caída en curso,1.0,20,Inicio,1.6,-25.3,2026-11-11,10.0,10.0,2.2,0.9,2.6,1.6,1.2,2.5,0.75,0.109,No,21.0
-YPFD,YPFD.BA,ARG,,9.7,Caída en curso,2.9,89,Extendido,1.6,-34.6,2026-09-15,20.0,19.0,3.4,1.8,5.2,1.6,0.6,2.3,1.03,0.398,No,40.0
-GGAL,GGAL.BA,ARG,,9.7,Caída en curso,5.8,94,Extendido,2.2,-38.2,2026-06-18,18.0,17.0,3.0,1.1,5.0,2.2,0.9,3.0,1.11,0.557,No,36.0
-PAMP,PAMP.BA,ARG,,9.7,Caída en curso,3.0,87,Extendido,1.2,-17.0,2026-09-10,16.0,15.0,2.7,1.1,4.4,1.2,0.7,2.5,1.33,0.756,No,32.0
-BMA,BMA.BA,ARG,,9.7,Caída en curso,5.8,100,Extendido,1.5,-35.0,2026-06-18,26.0,25.0,2.9,1.0,3.8,1.5,0.7,2.2,0.99,0.318,No,52.0
-BBAR,BBAR.BA,ARG,,9.7,Caída en curso,5.8,100,Extendido,1.5,-50.3,2026-06-18,25.0,24.0,1.6,1.0,3.7,1.5,0.6,2.1,1.34,0.821,No,50.0
-SUPV,SUPV.BA,ARG,,9.7,Caída en curso,5.8,96,Extendido,1.3,-45.6,2026-06-18,26.0,25.0,1.6,0.7,3.6,1.3,0.6,2.1,1.51,0.95,No,52.0
-BYMA,BYMA.BA,ARG,,9.2,Alza en curso,0.9,19,Inicio,3.9,23.4,2026-11-16,16.0,16.0,3.9,1.2,5.1,0.9,0.5,3.1,2.04,0.98,No,33.0
-TXAR,TXAR.BA,ARG,,9.7,Alza en curso,9.2,95,Extendido,2.0,23.4,2026-03-03,22.0,22.0,2.0,1.1,3.7,1.6,0.7,2.0,1.06,0.493,No,45.0
-ALUA,ALUA.BA,ARG,,9.7,Alza en curso,1.0,24,Inicio,2.8,24.2,2026-11-12,17.0,17.0,2.8,1.1,5.0,1.9,1.0,4.5,1.6,0.925,No,35.0
-LOMA,LOMA.BA,ARG,,8.8,Alza en curso,0.9,12,Inicio,2.6,22.9,2026-11-16,17.0,17.0,2.6,1.5,5.2,1.4,0.7,2.4,1.33,0.746,No,35.0
-CEPU,CEPU.BA,ARG,,9.7,Alza en curso,1.2,27,Medio,1.8,23.7,2026-11-05,22.0,22.0,1.8,1.2,3.8,1.6,0.6,2.9,1.4,0.851,No,45.0
-TGSU2,TGSU2.BA,ARG,,9.7,Caída en curso,8.1,100,Extendido,0.9,-24.6,2026-04-07,21.0,20.0,2.8,1.2,5.2,0.9,0.6,1.8,1.33,0.781,No,42.0
-TGNO4,TGNO4.BA,ARG,,9.7,Alza en curso,0.8,12,Inicio,1.2,24.6,2026-11-19,26.0,26.0,1.2,1.0,3.6,1.4,1.0,1.9,1.44,0.851,No,53.0
-EDN,EDN.BA,ARG,,9.7,Alza en curso,0.7,16,Inicio,1.7,22.4,2026-11-20,25.0,25.0,1.7,1.1,3.5,1.6,1.0,2.0,1.03,0.388,No,51.0
-TECO2,TECO2.BA,ARG,,9.7,Caída en curso,6.0,100,Extendido,1.2,-18.8,2026-06-11,18.0,17.0,2.5,1.4,5.2,1.2,0.7,2.2,1.4,0.866,No,36.0
-CRES,CRES.BA,ARG,,9.7,Caída en curso,2.5,80,Maduro,1.5,-28.3,2026-09-25,21.0,20.0,3.8,1.3,4.5,1.5,0.7,2.0,0.85,0.119,No,42.0
-IRSA,IRSA.BA,ARG,,9.7,Caída en curso,2.8,75,Maduro,1.7,-18.6,2026-09-17,17.0,16.0,2.9,1.0,4.8,1.7,0.7,2.0,1.07,0.512,No,34.0
-METR,METR.BA,ARG,,9.7,Alza en curso,0.7,26,Medio,1.2,44.5,2026-11-24,31.0,31.0,1.2,0.6,3.0,1.1,0.7,2.3,1.69,0.96,No,63.0
-VALO,VALO.BA,ARG,,9.7,Caída en curso,7.9,100,Extendido,1.8,-28.9,2026-04-15,16.0,16.0,3.1,2.0,5.6,1.8,1.4,2.5,0.87,0.244,No,33.0
-LEDE,LEDE.BA,ARG,,9.7,Caída en curso,3.3,67,Maduro,2.5,-27.5,2026-09-02,16.0,15.0,3.2,2.1,5.0,2.5,1.7,3.7,0.84,0.169,No,32.0
-AMAT,AMAT,USA,Technology,,,,,Sin historia suficiente,,,,,,,,,,,,,,Sin datos,
+NVDA,NVDA,USA,Technology,10.0,Caída en curso,0.9,31,Medio,1.5,-14.4,2026-11-23,17.0,16.0,3.5,0.5,8.6,1.5,0.9,1.9,1.49,0.881,No,34.0
+AAPL,AAPL,USA,Technology,10.0,Alza en curso,20.3,67,Maduro,14.4,95.9,2025-04-08,6.0,6.0,14.4,7.4,19.7,3.1,1.7,4.3,0.84,0.473,No,13.0
+MSFT,MSFT,USA,Technology,10.0,Caída en curso,1.5,33,Medio,3.8,-18.6,2026-11-04,7.0,6.0,6.7,3.2,20.1,3.8,1.5,6.2,1.88,0.985,No,14.0
+AMZN,AMZN,USA,Consumer Cyclical,10.0,Alza en curso,10.1,43,Medio,13.8,33.0,2026-02-13,7.0,7.0,13.8,4.6,18.0,3.3,2.2,4.0,0.77,0.244,No,15.0
+GOOGL,GOOGL,USA,Communication Services,10.0,Caída en curso,7.2,83,Maduro,2.1,-29.8,2026-05-13,7.0,6.0,13.8,7.3,19.4,2.1,1.9,4.2,1.0,0.562,No,14.0
+META,META,USA,Communication Services,10.0,Alza en curso,0.9,33,Medio,3.0,27.0,2026-11-20,12.0,12.0,3.0,0.7,13.0,2.0,1.7,3.8,2.6,1.0,No,25.0
+AVGO,AVGO,USA,Technology,10.0,Alza en curso,1.4,0,Inicio,8.2,34.1,2026-11-05,9.0,9.0,8.2,4.3,10.7,3.5,1.7,5.2,0.89,0.328,No,19.0
+TSLA,TSLA,USA,Consumer Cyclical,10.0,Alza en curso,4.8,78,Maduro,2.2,31.8,2026-07-29,23.0,23.0,2.2,1.3,4.5,1.5,1.1,2.5,1.21,0.587,No,47.0
+LLY,LLY,USA,Healthcare,10.0,Alza en curso,7.7,60,Maduro,3.6,54.5,2026-04-29,5.0,5.0,3.6,1.4,42.2,3.9,3.3,4.5,5.8,1.0,No,11.0
+BRKB,BRK-B,USA,Financial Services,10.0,Alza en curso,50.0,,Sin historial suficiente,,118.2,2022-10-12,2.0,2.0,30.0,27.1,32.9,4.3,3.2,5.4,,,Sin datos,5.0
+WMT,WMT,USA,Consumer Defensive,10.0,Alza en curso,3.8,0,Inicio,22.5,18.7,2026-08-27,4.0,4.0,22.5,13.0,35.5,2.6,1.9,3.5,0.81,0.518,No,9.0
+MU,MU,USA,Technology,10.0,Alza en curso,0.9,21,Inicio,2.7,35.6,2026-11-20,19.0,19.0,2.7,1.4,5.5,1.4,1.0,2.5,1.29,0.706,No,39.0
+JPM,JPM,USA,Financial Services,10.0,Caída en curso,4.3,50,Medio,6.3,-16.7,2026-08-12,5.0,4.0,16.1,12.2,19.1,6.3,2.4,10.4,0.85,0.443,No,10.0
+AMD,AMD,USA,Technology,10.0,Alza en curso,0.8,14,Inicio,2.2,26.3,2026-11-25,21.0,21.0,2.2,1.1,5.5,1.5,1.0,2.3,1.45,0.886,No,43.0
+V,V,USA,Financial Services,10.0,Alza en curso,8.8,25,Medio,24.1,44.9,2026-03-27,4.0,4.0,24.1,12.6,33.5,6.1,3.5,8.3,0.83,0.598,No,9.0
+XOM,XOM,USA,Energy,10.0,Caída en curso,1.6,17,Inicio,5.4,-17.6,2026-10-30,6.0,6.0,7.8,3.9,17.3,5.4,3.4,9.8,1.44,0.91,No,13.0
+JNJ,JNJ,USA,Healthcare,10.0,Alza en curso,23.2,,Sin historial suficiente,,78.9,2025-01-10,2.0,2.0,30.7,27.9,33.5,17.0,9.2,24.7,,,Sin datos,5.0
+MA,MA,USA,Financial Services,10.0,Alza en curso,6.6,57,Medio,5.8,38.9,2026-06-03,7.0,7.0,5.8,3.7,17.4,2.8,1.6,6.3,2.04,0.98,No,15.0
+ABBV,ABBV,USA,Healthcare,10.0,Alza en curso,20.0,86,Extendido,5.9,67.6,2025-04-21,7.0,7.0,5.9,3.5,14.6,5.6,2.4,7.0,1.35,0.853,No,15.0
+COST,COST,USA,Consumer Defensive,10.0,Alza en curso,11.9,0,Inicio,18.4,22.5,2025-12-22,4.0,4.0,18.4,13.5,25.5,3.3,2.7,5.1,0.69,0.401,No,9.0
+CVX,CVX,USA,Energy,10.0,Alza en curso,5.7,43,Medio,6.2,21.1,2026-07-01,7.0,7.0,6.2,3.8,8.9,4.8,2.1,11.4,1.39,0.85,No,15.0
+PLTR,PLTR,USA,Technology,6.2,Alza en curso,0.9,19,Inicio,1.8,42.4,2026-11-20,21.0,21.0,1.8,1.1,2.3,0.8,0.6,1.4,0.82,0.114,No,43.0
+CSCO,CSCO,USA,Technology,10.0,Alza en curso,0.9,0,Inicio,14.0,44.5,2026-11-20,5.0,5.0,14.0,10.6,21.9,8.0,5.6,9.4,0.64,0.264,No,11.0
+KO,KO,USA,Consumer Defensive,10.0,Alza en curso,38.3,,Sin historial suficiente,,78.3,2023-10-05,2.0,2.0,30.5,27.8,33.3,9.2,5.1,13.3,,,Sin datos,5.0
+ORCL,ORCL,USA,Technology,10.0,Alza en curso,0.4,11,Inicio,4.7,27.1,2026-12-07,9.0,9.0,4.7,2.1,11.2,3.0,1.8,4.9,1.5,0.891,No,19.0
+PG,PG,USA,Consumer Defensive,10.0,Alza en curso,11.4,0,Inicio,21.5,26.3,2026-01-07,3.0,4.0,21.5,21.3,23.6,8.2,5.9,10.1,0.31,0.054,Sí,8.0
+UNH,UNH,USA,Healthcare,10.0,Caída en curso,5.0,67,Maduro,4.0,-20.4,2026-07-21,7.0,6.0,7.0,3.0,15.8,4.0,3.4,5.3,1.15,0.692,No,14.0
+MRK,MRK,USA,Healthcare,10.0,Alza en curso,19.1,0,Inicio,21.0,85.1,2025-05-14,3.0,3.0,21.0,20.3,25.7,2.6,1.8,6.6,1.04,0.731,No,7.0
+BA.C,BAC,USA,Financial Services,10.0,Caída en curso,4.3,71,Maduro,4.1,-28.2,2026-08-12,8.0,7.0,12.6,4.0,14.8,4.1,2.9,4.7,0.64,0.129,No,16.0
+HD,HD,USA,Consumer Cyclical,10.0,Alza en curso,2.5,17,Inicio,17.0,18.2,2026-10-05,6.0,6.0,17.0,7.3,20.5,3.7,3.2,5.8,0.75,0.338,No,13.0
+INTC,INTC,USA,Technology,10.0,Alza en curso,0.9,15,Inicio,2.7,14.7,2026-11-20,13.0,13.0,2.7,1.8,7.8,1.7,1.2,4.8,2.17,1.0,No,27.0
+PM,PM,USA,Consumer Defensive,10.0,Alza en curso,13.5,67,Maduro,5.0,25.4,2025-10-31,6.0,6.0,5.0,3.4,18.5,4.3,1.8,5.6,1.95,0.98,No,13.0
+AMAT,AMAT,USA,Technology,10.0,Caída en curso,1.2,38,Medio,2.0,-16.9,2026-11-11,14.0,13.0,1.2,1.0,10.5,2.0,1.1,2.4,4.33,1.0,No,28.0
+LRCX,LRCX,USA,Technology,10.0,Caída en curso,1.2,38,Medio,1.5,-16.4,2026-11-11,14.0,13.0,3.4,0.7,10.7,1.5,1.1,2.5,1.94,0.99,No,28.0
+MS,MS,USA,Financial Services,10.0,Caída en curso,5.2,60,Maduro,4.2,-26.4,2026-07-15,6.0,5.0,14.0,11.3,15.2,4.2,2.1,8.4,0.88,0.433,No,12.0
+CAT,CAT,USA,Industrials,10.0,Caída en curso,5.7,89,Extendido,4.3,-46.4,2026-06-30,10.0,9.0,5.0,3.4,11.8,4.3,3.0,5.0,1.07,0.577,No,20.0
+PANW,PANW,USA,Technology,10.0,Alza en curso,1.0,8,Inicio,7.0,57.6,2026-11-17,12.0,12.0,7.0,3.2,12.1,1.6,1.2,2.6,1.05,0.552,No,25.0
+TXN,TXN,USA,Technology,10.0,Alza en curso,3.6,14,Inicio,12.5,18.4,2026-09-01,7.0,7.0,12.5,9.6,12.8,4.4,2.8,6.7,0.57,0.06,Sí,15.0
+RTX,RTX,USA,Industrials,10.0,Caída en curso,4.1,57,Medio,3.0,-10.6,2026-08-18,8.0,7.0,10.0,0.8,18.2,3.0,1.0,5.0,1.52,0.881,No,16.0
+DELL,DELL,USA,Technology,10.0,Caída en curso,0.5,8,Inicio,2.2,-5.8,2026-12-03,13.0,12.0,4.0,2.8,9.7,2.2,1.5,3.4,1.28,0.731,No,26.0
+NFLX,NFLX,USA,Communication Services,10.0,Caída en curso,3.6,80,Maduro,2.9,-25.6,2026-09-02,11.0,10.0,4.2,1.8,13.3,2.9,1.7,3.2,1.63,0.925,No,22.0
+GS,GS,USA,Financial Services,10.0,Caída en curso,5.2,40,Medio,7.5,-28.6,2026-07-15,6.0,5.0,13.9,10.2,15.4,7.5,2.1,9.5,0.68,0.234,No,12.0
+WFC,WFC,USA,Financial Services,10.0,Alza en curso,7.1,50,Medio,6.3,6.8,2026-05-15,8.0,8.0,6.3,2.8,10.6,3.9,1.8,4.4,0.96,0.453,No,17.0
+TMO,TMO,USA,Healthcare,10.0,Alza en curso,7.1,40,Medio,10.3,62.5,2026-05-15,5.0,5.0,10.3,7.1,21.4,5.5,3.8,9.1,1.18,0.818,No,11.0
+CRWD,CRWD,USA,Technology,7.5,Alza en curso,0.9,27,Medio,2.1,22.1,2026-11-23,15.0,15.0,2.1,0.7,7.4,1.1,0.9,1.6,1.94,1.0,No,31.0
+AMGN,AMGN,USA,Healthcare,10.0,Alza en curso,23.3,100,Extendido,11.3,83.9,2025-01-06,5.0,5.0,11.3,6.6,15.6,6.7,3.5,8.0,0.74,0.367,No,11.0
+ANET,ANET,USA,Technology,10.0,Alza en curso,0.8,12,Inicio,2.7,37.9,2026-11-25,17.0,17.0,2.7,1.6,6.1,1.7,0.9,2.3,1.27,0.766,No,35.0
+IBM,IBM,USA,Technology,10.0,Alza en curso,5.0,71,Maduro,3.1,34.4,2026-07-22,7.0,8.0,3.1,1.6,9.2,3.1,1.2,5.7,1.95,0.955,No,16.0
+LIN,LIN,USA,Basic Materials,10.0,Alza en curso,50.6,100,Extendido,21.4,87.0,2022-09-26,3.0,3.0,21.4,12.2,29.3,2.1,1.6,2.9,0.7,0.407,No,7.0
+AXP,AXP,USA,Financial Services,10.0,Caída en curso,5.2,88,Extendido,1.8,-16.4,2026-07-16,9.0,8.0,8.1,3.6,14.7,1.8,1.0,3.8,1.46,0.876,No,18.0
+GILD,GILD,USA,Healthcare,10.0,Alza en curso,6.3,33,Medio,9.8,28.9,2026-06-10,6.0,6.0,9.8,6.2,15.1,4.7,3.4,7.4,0.88,0.523,No,13.0
+KLAC,KLAC,USA,Technology,10.0,Alza en curso,0.9,33,Medio,4.2,20.5,2026-11-20,15.0,15.0,4.2,0.7,8.4,1.1,0.9,2.5,1.61,0.9,No,31.0
+ADI,ADI,USA,Technology,10.0,Caída en curso,1.7,29,Medio,3.0,-15.3,2026-10-29,8.0,7.0,11.9,7.4,15.9,3.0,1.8,6.0,1.05,0.522,No,16.0
+C,C,USA,Financial Services,10.0,Caída en curso,6.0,57,Medio,4.8,-24.2,2026-06-22,8.0,7.0,9.6,4.1,13.1,4.8,2.1,9.4,1.23,0.776,No,16.0
+DIS,DIS,USA,Communication Services,10.0,Alza en curso,8.8,71,Maduro,3.6,39.7,2026-03-27,7.0,7.0,3.6,1.9,8.7,4.4,4.3,8.5,1.42,0.856,No,15.0
+ABT,ABT,USA,Healthcare,10.0,Alza en curso,7.3,0,Inicio,18.8,27.1,2026-05-11,4.0,4.0,18.8,14.6,25.1,6.3,2.5,11.0,0.95,0.639,No,9.0
+VZ,VZ,USA,Communication Services,10.0,Alza en curso,38.0,,Sin historial suficiente,,63.4,2023-10-13,1.0,2.0,29.4,29.4,29.4,25.9,16.0,35.8,,,Sin datos,4.0
+PEP,PEP,USA,Consumer Defensive,10.0,Caída en curso,10.4,67,Maduro,3.4,-18.3,2026-02-06,3.0,3.0,21.2,14.3,29.5,3.4,2.3,14.3,2.14,0.981,No,7.0
+MCD,MCD,USA,Consumer Cyclical,10.0,Alza en curso,2.4,,Sin historial suficiente,,22.4,2026-10-07,2.0,2.0,51.0,41.1,61.0,7.3,7.3,7.4,,,Sin datos,5.0
+CRM,CRM,USA,Technology,10.0,Caída en curso,3.5,44,Medio,4.4,-40.4,2026-09-03,10.0,9.0,5.9,2.5,12.8,4.4,1.8,6.0,1.35,0.806,No,20.0
+UNP,UNP,USA,Industrials,10.0,Alza en curso,44.8,100,Extendido,13.9,51.8,2023-03-22,3.0,3.0,13.9,13.4,19.1,3.0,2.5,7.4,1.0,0.672,No,7.0
+DE,DE,USA,Industrials,10.0,Alza en curso,6.9,57,Medio,5.9,17.7,2026-05-26,7.0,7.0,5.9,5.3,15.8,4.3,2.8,7.5,1.44,0.861,No,15.0
+QCOM,QCOM,USA,Technology,10.0,Caída en curso,2.8,31,Medio,3.7,-16.4,2026-09-25,13.0,13.0,3.1,2.1,7.7,3.7,2.0,5.2,1.32,0.781,No,27.0
+NEE,NEE,USA,Utilities,10.0,Caída en curso,7.7,83,Maduro,2.0,-16.0,2026-04-30,7.0,6.0,11.8,2.4,17.0,2.0,1.3,5.1,1.59,0.918,No,14.0
+WELL,WELL,USA,Real Estate,10.0,Alza en curso,50.1,100,Extendido,0.5,341.8,2022-10-10,6.0,7.0,0.5,0.2,12.4,1.0,0.5,6.4,13.95,1.0,No,14.0
+COP,COP,USA,Energy,10.0,Caída en curso,1.6,12,Inicio,3.7,-15.7,2026-10-30,9.0,8.0,4.4,3.9,12.6,3.7,2.7,5.2,1.34,0.791,No,18.0
+PFE,PFE,USA,Healthcare,10.0,Alza en curso,20.2,83,Maduro,5.9,19.5,2025-04-10,6.0,6.0,5.9,2.4,9.4,7.2,3.4,13.8,1.32,0.878,No,13.0
+TMUS,TMUS,USA,Communication Services,10.0,Caída en curso,9.9,67,Maduro,6.2,-25.7,2026-02-24,4.0,3.0,26.5,12.2,37.1,6.2,3.6,8.4,0.86,0.442,No,8.0
+DHR,DHR,USA,Healthcare,10.0,Alza en curso,7.1,20,Inicio,9.4,44.0,2026-05-15,5.0,5.0,9.4,9.0,17.5,8.1,3.8,8.2,0.72,0.377,No,11.0
+MRVL,MRVL,USA,Technology,10.0,Alza en curso,0.9,32,Medio,3.0,43.3,2026-11-20,19.0,19.0,3.0,0.8,4.9,1.4,1.1,2.8,1.25,0.721,No,39.0
+ACN,ACN,USA,Technology,10.0,Alza en curso,5.7,29,Medio,13.8,78.5,2026-06-30,7.0,7.0,13.8,5.8,18.2,3.0,2.0,5.8,1.07,0.677,No,15.0
+ISRG,ISRG,USA,Healthcare,10.0,Alza en curso,5.0,60,Maduro,3.8,25.7,2026-07-23,10.0,10.0,3.8,2.2,13.1,2.8,2.4,4.5,1.82,0.97,No,21.0
+TJX,TJX,USA,Consumer Cyclical,10.0,Caída en curso,6.2,100,Extendido,2.2,-16.9,2026-06-12,4.0,3.0,18.1,14.6,28.3,2.2,1.5,3.2,0.75,0.352,No,8.0
+LMT,LMT,USA,Industrials,10.0,Alza en curso,5.9,17,Inicio,13.0,22.3,2026-06-24,6.0,6.0,13.0,8.6,13.6,6.7,4.2,8.6,0.52,0.158,No,13.0
+T,T,USA,Communication Services,10.0,Caída en curso,3.2,12,Inicio,4.6,-11.6,2026-09-15,8.0,8.0,4.4,2.5,7.4,4.6,4.3,6.1,0.75,0.385,No,17.0
+BA,BA,USA,Industrials,10.0,Caída en curso,7.2,87,Extendido,2.8,-35.0,2026-05-13,16.0,15.0,1.8,1.2,3.2,2.8,1.2,5.2,1.23,0.746,No,32.0
+UBER,UBER,USA,Technology,7.6,Caída en curso,3.9,69,Maduro,2.1,-25.5,2026-08-25,14.0,13.0,2.1,1.1,2.8,2.1,1.6,4.6,1.12,0.562,No,28.0
+SPGI,SPGI,USA,Financial Services,10.0,Alza en curso,10.2,33,Medio,16.2,24.8,2026-02-11,6.0,6.0,16.2,10.4,20.3,4.1,2.4,5.7,0.71,0.342,No,13.0
+VRTX,VRTX,USA,Healthcare,10.0,Alza en curso,16.3,25,Medio,20.0,43.2,2025-08-08,4.0,4.0,20.0,14.8,25.1,3.8,2.4,7.2,0.89,0.423,No,9.0
+WDC,WDC,USA,Technology,10.0,Alza en curso,0.9,6,Inicio,2.9,39.8,2026-11-20,16.0,16.0,2.9,1.7,4.7,2.4,1.6,3.4,0.92,0.149,No,33.0
+MO,MO,USA,Consumer Defensive,10.0,Alza en curso,37.6,100,Extendido,3.1,94.6,2023-10-26,5.0,6.0,3.1,3.0,5.6,3.9,3.0,5.4,0.73,0.307,No,12.0
+BMY,BMY,USA,Healthcare,10.0,Caída en curso,3.5,43,Medio,4.0,-19.3,2026-09-03,7.0,7.0,10.1,7.0,12.4,4.0,2.4,8.5,1.04,0.721,No,15.0
+MDT,MDT,USA,Healthcare,10.0,Alza en curso,6.6,25,Medio,21.2,26.4,2026-06-02,4.0,4.0,21.2,14.4,27.9,6.1,4.9,8.2,0.59,0.244,No,9.0
+PLD,PLD,USA,Real Estate,10.0,Alza en curso,20.3,71,Maduro,3.8,43.6,2025-04-08,7.0,7.0,3.8,2.2,14.8,1.9,1.3,3.9,2.38,0.995,No,15.0
+SBUX,SBUX,USA,Consumer Cyclical,10.0,Alza en curso,20.3,100,Extendido,12.2,31.6,2025-04-08,4.0,5.0,12.2,11.1,13.7,9.6,7.7,12.2,0.34,0.01,Sí,10.0
+CVS,CVS,USA,Healthcare,10.0,Caída en curso,5.0,78,Maduro,4.5,-28.6,2026-07-21,9.0,9.0,4.6,2.8,7.9,4.5,3.6,4.8,0.7,0.164,No,19.0
+BKNG,BKNG,USA,Consumer Cyclical,10.0,Caída en curso,4.4,75,Maduro,2.8,-28.5,2026-08-07,9.0,8.0,5.5,2.5,14.2,2.8,1.6,4.8,1.65,0.92,No,18.0
+ADP,ADP,USA,Technology,10.0,Alza en curso,8.3,20,Inicio,15.2,64.7,2026-04-10,5.0,5.0,15.2,9.3,24.1,3.6,1.8,5.8,1.05,0.642,No,11.0
+NOW,NOW,USA,Technology,10.0,Caída en curso,1.9,33,Medio,2.2,-50.0,2026-10-23,13.0,12.0,4.0,2.7,8.0,2.2,1.4,3.3,1.08,0.547,No,26.0
+NEM,NEM,USA,Basic Materials,10.0,Alza en curso,0.9,17,Inicio,3.5,12.1,2026-11-20,12.0,12.0,3.5,1.5,9.1,3.1,1.9,6.6,1.83,0.96,No,25.0
+GLW,GLW,USA,Technology,10.0,Alza en curso,0.9,20,Inicio,3.8,18.3,2026-11-20,10.0,10.0,3.8,2.4,11.7,3.8,2.5,8.7,2.03,0.99,No,21.0
+PSX,PSX,USA,Energy,10.0,Caída en curso,2.2,0,Inicio,4.5,-17.1,2026-10-14,7.0,6.0,10.5,7.9,16.8,4.5,3.8,4.8,0.53,0.02,Sí,14.0
+BNY,BNY,USA,Financial Services,10.0,Alza en curso,43.0,100,Extendido,4.2,254.4,2023-05-16,6.0,6.0,4.2,3.0,9.9,4.5,3.2,7.4,1.28,0.845,No,13.0
+ABNB,ABNB,USA,Consumer Cyclical,6.0,Alza en curso,2.9,55,Medio,2.5,23.3,2026-09-23,11.0,11.0,2.5,1.7,4.4,3.0,2.0,3.7,0.8,0.229,No,23.0
+ADBE,ADBE,USA,Technology,10.0,Caída en curso,3.7,44,Medio,4.0,-30.0,2026-08-31,10.0,9.0,4.5,1.9,12.5,4.0,1.6,6.8,1.81,0.94,No,20.0
+MRSH,MRSH,USA,Financial Services,10.0,Alza en curso,6.6,,Sin historial suficiente,,31.9,2026-06-03,2.0,2.0,48.3,42.4,54.3,7.5,4.3,10.7,,,Sin datos,5.0
+BX,BX,USA,Financial Services,10.0,Caída en curso,4.2,82,Maduro,1.5,-23.9,2026-08-13,12.0,11.0,5.2,1.0,13.1,1.5,1.3,2.3,1.5,0.886,No,24.0
+CEG,CEG,USA,Utilities,4.9,Alza en curso,0.2,0,Inicio,3.2,21.1,2026-12-11,7.0,7.0,3.2,1.5,8.2,2.9,2.3,3.7,1.3,0.751,No,15.0
+USB,USB,USA,Financial Services,10.0,Caída en curso,4.2,62,Maduro,3.3,-19.9,2026-08-14,8.0,8.0,7.7,2.3,13.8,3.3,2.3,5.4,1.21,0.741,No,17.0
+MMM,MMM,USA,Industrials,10.0,Alza en curso,37.7,100,Extendido,3.5,159.1,2023-10-23,6.0,6.0,3.5,2.2,9.8,6.0,3.6,9.8,1.6,0.93,No,13.0
+MRNA,MRNA,USA,Healthcare,8.0,Alza en curso,0.9,39,Medio,1.7,23.5,2026-11-20,28.0,29.0,1.7,0.5,2.3,1.1,0.5,2.0,1.21,0.657,No,58.0
+HWM,HWM,USA,Industrials,10.0,Alza en curso,1.9,40,Medio,4.9,29.3,2026-10-23,10.0,10.0,4.9,1.0,11.0,1.9,0.9,3.7,1.78,0.945,No,21.0
+FCX,FCX,USA,Basic Materials,10.0,Caída en curso,3.9,81,Maduro,1.6,-36.3,2026-08-25,22.0,21.0,2.0,1.1,3.8,1.6,1.0,3.3,1.39,0.761,No,44.0
+ECL,ECL,USA,Basic Materials,10.0,Alza en curso,7.0,40,Medio,12.4,22.9,2026-05-19,5.0,5.0,12.4,2.5,37.5,2.7,2.7,4.9,1.82,0.964,No,11.0
+SHW,SHW,USA,Basic Materials,10.0,Alza en curso,6.6,20,Inicio,21.0,16.3,2026-06-02,5.0,5.0,21.0,12.9,21.4,3.1,2.3,5.6,0.73,0.29,No,11.0
+MDLZ,MDLZ,USA,Consumer Defensive,10.0,Alza en curso,11.4,50,Medio,13.4,22.5,2026-01-07,4.0,5.0,13.4,5.0,25.4,5.6,5.0,11.0,1.29,0.891,No,10.0
+MSI,MSI,USA,Technology,10.0,Alza en curso,7.4,40,Medio,21.3,45.4,2026-05-08,5.0,5.0,21.3,5.1,28.7,3.2,2.3,4.8,0.95,0.555,No,11.0
+TRVV,TRV,USA,Financial Services,10.0,Alza en curso,80.9,,Sin historial suficiente,,365.5,2020-03-18,2.0,2.0,5.7,5.2,6.1,9.4,8.8,10.1,,,Sin datos,5.0
+SLB,SLB,USA,Energy,10.0,Caída en curso,3.7,45,Medio,4.3,-25.4,2026-08-31,11.0,11.0,3.4,2.4,6.6,4.3,1.8,7.4,1.28,0.731,No,23.0
+HOOD,HOOD,USA,Financial Services,5.4,Alza en curso,0.9,47,Medio,1.1,17.6,2026-11-20,17.0,17.0,1.1,0.4,2.1,1.2,0.7,2.6,1.52,0.91,No,35.0
+CL,CL,USA,Consumer Defensive,10.0,Alza en curso,13.5,50,Medio,13.5,27.0,2025-11-03,4.0,4.0,13.5,10.8,17.1,11.6,7.4,16.0,0.61,0.35,No,9.0
+GM,GM,USA,Consumer Cyclical,10.0,Alza en curso,20.3,100,Extendido,2.3,100.3,2025-04-08,12.0,12.0,2.3,1.8,6.2,3.4,1.4,4.6,1.43,0.871,No,25.0
+FDX,FDX,USA,Industrials,10.0,Alza en curso,20.3,86,Extendido,3.9,88.7,2025-04-08,7.0,7.0,3.9,3.4,9.0,4.2,3.5,9.8,1.46,0.871,No,15.0
+ROST,ROST,USA,Consumer Cyclical,10.0,Caída en curso,4.4,71,Maduro,1.4,-21.9,2026-08-07,7.0,7.0,13.8,6.2,15.8,1.4,1.1,4.4,1.48,0.876,No,15.0
+HPQ,HPQ,USA,Technology,10.0,Caída en curso,3.3,50,Medio,3.5,-15.9,2026-09-11,11.0,10.0,5.0,2.8,10.4,3.5,1.8,5.0,1.23,0.741,No,22.0
+ORLY,ORLY,USA,Consumer Cyclical,10.0,Caída en curso,15.2,100,Extendido,4.0,-20.0,2025-09-11,3.0,3.0,28.4,26.7,33.9,4.0,2.5,5.2,0.46,0.08,Sí,7.0
+HON,HON,USA,Industrials,10.0,Caída en curso,9.7,75,Maduro,3.2,-12.5,2026-03-02,5.0,4.0,16.7,12.8,21.0,3.2,2.6,5.5,0.7,0.339,No,10.0
+TGT,TGT,USA,Consumer Defensive,10.0,Alza en curso,12.9,78,Maduro,3.4,99.4,2025-11-20,9.0,10.0,3.4,1.9,12.1,4.1,3.2,5.3,1.74,0.96,No,20.0
+NUE,NUE,USA,Basic Materials,10.0,Alza en curso,20.4,100,Extendido,3.0,158.3,2025-04-04,11.0,11.0,3.0,1.9,4.6,2.3,1.7,4.2,1.01,0.498,No,23.0
+OXY,OXY,USA,Energy,10.0,Caída en curso,1.9,67,Maduro,1.8,-21.9,2026-10-23,16.0,15.0,2.2,1.0,4.2,1.8,0.8,3.9,1.57,0.9,No,32.0
+CAH,CAH,USA,Healthcare,10.0,Alza en curso,7.3,86,Extendido,4.6,47.0,2026-05-11,7.0,8.0,4.6,2.4,5.9,5.0,2.2,8.2,0.99,0.617,No,16.0
+NKE,NKE,USA,Consumer Cyclical,10.0,Caída en curso,16.8,100,Extendido,6.6,-59.9,2025-07-28,7.0,6.0,4.0,3.2,16.2,6.6,3.8,7.6,1.92,0.955,No,14.0
+DAL,DAL,USA,Industrials,10.0,Alza en curso,2.0,33,Medio,3.8,9.4,2026-10-19,15.0,15.0,3.8,1.5,6.4,1.8,1.0,3.0,1.2,0.677,No,31.0
+PCAR,PCAR,USA,Industrials,10.0,Caída en curso,4.8,67,Maduro,4.2,-25.0,2026-07-28,7.0,6.0,10.7,5.9,13.6,4.2,3.4,4.9,0.54,0.136,No,14.0
+BKR,BKR,USA,Energy,10.0,Caída en curso,4.1,73,Maduro,2.0,-27.3,2026-08-17,15.0,15.0,2.8,1.4,6.5,2.0,1.6,4.3,1.56,0.91,No,31.0
+GRMN,GRMN,USA,Technology,10.0,Alza en curso,12.9,25,Medio,22.7,46.7,2025-11-20,4.0,4.0,22.7,14.5,30.2,1.5,1.4,4.6,1.38,0.894,No,9.0
+EBAY,EBAY,USA,Consumer Cyclical,10.0,Caída en curso,1.5,11,Inicio,3.4,-19.2,2026-11-04,10.0,9.0,5.6,3.7,11.4,3.4,2.6,4.6,0.98,0.532,No,20.0
+F,F,USA,Consumer Cyclical,10.0,Caída en curso,6.7,75,Maduro,2.1,-32.0,2026-05-29,13.0,12.0,3.5,1.4,6.6,2.1,1.4,6.2,1.92,0.98,No,26.0
+XYZ,XYZ,USA,Technology,10.0,Caída en curso,1.3,54,Medio,1.2,-16.6,2026-11-09,25.0,24.0,1.9,0.7,4.0,1.2,0.8,2.5,1.61,0.96,No,50.0
+PYPL,PYPL,USA,Financial Services,10.0,Alza en curso,6.3,75,Maduro,2.9,36.0,2026-06-10,12.0,12.0,2.9,1.1,6.1,2.9,1.7,3.4,1.18,0.706,No,25.0
+VST,VST,USA,Utilities,10.0,Alza en curso,1.4,31,Medio,3.5,23.9,2026-11-05,13.0,13.0,3.5,1.0,5.5,2.7,1.2,3.8,1.12,0.547,No,27.0
+AIG,AIG,USA,Financial Services,10.0,Alza en curso,44.7,100,Extendido,3.2,57.9,2023-03-23,5.0,6.0,3.2,2.1,9.2,4.7,2.8,6.1,1.47,0.866,No,12.0
+CCL,CCL,USA,Consumer Cyclical,10.0,Alza en curso,2.9,68,Maduro,1.8,43.4,2026-09-24,25.0,25.0,1.8,0.8,3.1,1.8,0.8,2.5,1.14,0.507,No,51.0
+COIN,COIN,USA,Financial Services,5.7,Caída en curso,3.0,92,Extendido,1.0,-53.4,2026-09-22,25.0,25.0,1.0,0.4,2.1,1.0,0.5,1.6,1.3,0.756,No,51.0
+SYY,SYY,USA,Consumer Defensive,10.0,Alza en curso,8.7,56,Medio,4.6,13.5,2026-03-30,9.0,9.0,4.6,0.8,12.1,2.6,1.0,5.3,2.07,0.98,No,19.0
+BIIB,BIIB,USA,Healthcare,10.0,Alza en curso,20.2,100,Extendido,3.1,163.5,2025-04-10,10.0,10.0,3.1,1.3,7.7,4.3,2.1,6.4,1.53,0.886,No,21.0
+IBKR,IBKR,USA,Financial Services,10.0,Caída en curso,3.9,50,Medio,4.0,-17.1,2026-08-25,7.0,6.0,11.5,6.0,14.6,4.0,2.1,5.3,0.77,0.299,No,14.0
+UAL,UAL,USA,Industrials,10.0,Alza en curso,2.0,35,Medio,2.9,11.7,2026-10-19,17.0,17.0,2.9,0.7,5.5,2.6,0.6,3.8,1.44,0.851,No,35.0
+KMB,KMB,USA,Consumer Defensive,10.0,Alza en curso,8.5,60,Maduro,6.6,10.5,2026-04-07,5.0,6.0,6.6,4.7,10.1,9.6,5.6,17.5,1.03,0.728,No,12.0
+HSY,HSY,USA,Consumer Defensive,10.0,Caída en curso,9.7,33,Medio,11.1,-28.6,2026-02-27,3.0,3.0,16.0,14.4,26.6,11.1,8.9,16.1,0.71,0.373,No,7.0
+TWLO,TWLO,USA,Technology,10.0,Caída en curso,2.6,76,Maduro,1.5,-43.9,2026-10-01,25.0,25.0,2.3,0.7,3.4,1.5,0.6,2.4,1.18,0.552,No,51.0
+FISV,FISV,USA,,10.0,Caída en curso,1.2,0,Inicio,13.8,-23.4,2026-11-11,4.0,3.0,22.7,10.2,33.2,13.8,7.7,16.4,0.82,0.294,No,8.0
+HAL,HAL,USA,Energy,10.0,Caída en curso,3.6,71,Maduro,2.4,-21.9,2026-09-02,17.0,17.0,2.1,1.3,4.3,2.4,1.6,4.0,1.21,0.697,No,35.0
+VRSN,VRSN,USA,Technology,10.0,Alza en curso,6.0,20,Inicio,14.6,33.8,2026-06-23,5.0,5.0,14.6,11.1,21.3,6.9,5.6,8.3,0.55,0.138,No,11.0
+LVS,LVS,USA,Consumer Cyclical,10.0,Caída en curso,12.6,100,Extendido,2.0,-49.2,2025-12-01,14.0,13.0,4.2,1.8,7.1,2.0,0.9,5.2,1.74,0.97,No,28.0
+DOW,DOW,USA,Basic Materials,7.7,Caída en curso,1.6,0,Inicio,4.7,-26.2,2026-10-30,9.0,8.0,4.4,2.6,5.2,4.7,3.8,7.1,0.64,0.095,Sí,18.0
+IFF,IFF,USA,Basic Materials,10.0,Alza en curso,14.2,100,Extendido,9.4,33.2,2025-10-10,7.0,7.0,9.4,4.5,12.0,4.8,3.6,9.1,0.97,0.483,No,15.0
+EFX,EFX,USA,Industrials,10.0,Alza en curso,2.7,36,Medio,4.4,22.1,2026-09-30,11.0,11.0,4.4,2.2,10.4,3.2,1.6,5.5,1.54,0.94,No,23.0
+DD,DD,USA,Basic Materials,10.0,Alza en curso,20.3,100,Extendido,7.8,122.8,2025-04-08,7.0,7.0,7.8,3.6,10.0,6.2,4.8,9.6,0.8,0.279,No,15.0
+FSLR,FSLR,USA,Technology,10.0,Caída en curso,4.4,75,Maduro,1.6,-40.2,2026-08-07,17.0,16.0,2.6,1.1,6.1,1.6,1.1,4.2,1.93,0.98,No,34.0
+SNA,SNA,USA,Industrials,10.0,Caída en curso,4.8,67,Maduro,4.1,-18.8,2026-07-28,6.0,6.0,12.8,6.4,14.8,4.1,3.6,6.2,0.65,0.249,No,13.0
+SWKS,SWKS,USA,Technology,10.0,Alza en curso,5.3,60,Maduro,3.6,43.2,2026-07-14,10.0,10.0,3.6,2.0,7.2,5.2,1.9,8.7,1.38,0.846,No,21.0
+AVY,AVY,USA,Consumer Cyclical,10.0,Alza en curso,6.4,33,Medio,13.1,13.4,2026-06-08,6.0,6.0,13.1,6.5,16.4,6.4,2.0,10.4,1.03,0.673,No,13.0
+DECK,DECK,USA,Consumer Cyclical,10.0,Caída en curso,6.8,100,Extendido,1.8,-33.8,2026-05-27,11.0,11.0,3.6,1.5,12.1,1.8,0.9,2.0,1.8,0.975,No,23.0
+MOS,MOS,USA,Basic Materials,10.0,Alza en curso,1.9,47,Medio,2.0,24.0,2026-10-22,17.0,17.0,2.0,1.4,2.9,2.5,1.5,4.2,0.93,0.239,No,35.0
+BABA,BABA,USA,Consumer Cyclical,10.0,Caída en curso,4.4,85,Extendido,2.0,-36.8,2026-08-10,21.0,20.0,1.7,1.1,3.0,2.0,1.3,3.0,1.01,0.443,No,42.0
+ASML,ASML,USA,Technology,10.0,Caída en curso,4.1,62,Maduro,2.9,-23.8,2026-08-17,9.0,8.0,9.1,1.0,14.6,2.9,2.1,5.2,1.3,0.716,No,18.0
+TSM,TSM,USA,Technology,10.0,Caída en curso,2.5,40,Medio,3.0,-26.9,2026-10-05,11.0,10.0,7.2,3.9,11.6,3.0,2.2,4.7,0.95,0.438,No,22.0
+RKLB,RKLB,USA,Industrials,6.0,Alza en curso,0.9,37,Medio,1.5,31.9,2026-11-20,19.0,19.0,1.5,0.5,2.6,1.4,1.1,2.3,1.15,0.577,No,39.0
+OKLO,OKLO,USA,Utilities,5.4,Alza en curso,0.2,29,Medio,0.4,20.7,2026-12-11,24.0,24.0,0.4,0.2,0.9,0.5,0.3,0.9,1.44,0.831,No,49.0
+NOKA,NOK,USA,Technology,10.0,Alza en curso,0.9,0,Inicio,4.0,21.4,2026-11-20,13.0,13.0,4.0,2.6,5.3,2.4,1.8,6.4,1.3,0.806,No,27.0
+GARO,GARO.BA,ARG,,9.7,Alza en curso,2.1,47,Medio,2.2,12.3,2026-10-14,17.0,17.0,2.2,1.0,5.5,1.8,1.5,2.4,1.24,0.662,No,35.0
+SDA,SDA,USA,Consumer Cyclical,5.7,Alza en curso,0.8,44,Medio,0.8,54.8,2026-11-25,16.0,17.0,0.8,0.4,1.1,0.6,0.4,2.2,2.1,0.99,No,34.0
+RIOT,RIOT,USA,Financial Services,10.0,Caída en curso,0.6,38,Medio,0.8,-11.2,2026-12-02,57.0,56.0,0.7,0.2,1.4,0.8,0.3,1.5,1.61,0.995,No,114.0
+ARM,ARM,USA,Technology,3.3,Alza en curso,0.2,10,Inicio,2.2,28.5,2026-12-14,10.0,11.0,2.2,0.9,2.6,1.5,1.1,2.4,0.79,0.169,No,22.0
+YPFD,YPFD.BA,ARG,,9.7,Caída en curso,3.0,95,Extendido,1.6,-31.0,2026-09-15,20.0,19.0,3.4,1.8,5.2,1.6,0.6,2.3,1.03,0.413,No,40.0
+GGAL,GGAL.BA,ARG,,9.7,Alza en curso,0.9,17,Inicio,3.0,22.8,2026-11-19,18.0,18.0,3.0,1.1,5.0,2.3,1.0,3.8,1.26,0.711,No,37.0
+PAMP,PAMP.BA,ARG,,9.7,Caída en curso,3.2,93,Extendido,1.2,-13.1,2026-09-10,16.0,15.0,2.7,1.1,4.4,1.2,0.7,2.5,1.33,0.786,No,32.0
+BMA,BMA.BA,ARG,,9.7,Alza en curso,0.5,15,Inicio,2.9,22.0,2026-12-03,26.0,26.0,2.9,1.0,3.8,1.6,0.7,2.2,0.97,0.234,No,53.0
+BBAR,BBAR.BA,ARG,,9.7,Caída en curso,6.0,100,Extendido,1.5,-47.9,2026-06-18,25.0,24.0,1.6,1.0,3.7,1.5,0.6,2.1,1.34,0.816,No,50.0
+SUPV,SUPV.BA,ARG,,9.7,Alza en curso,0.9,31,Medio,1.6,20.9,2026-11-20,26.0,26.0,1.6,0.7,3.6,1.5,0.6,2.2,1.47,0.9,No,53.0
+BYMA,BYMA.BA,ARG,,9.2,Alza en curso,1.0,19,Inicio,3.9,24.2,2026-11-16,16.0,16.0,3.9,1.2,5.1,0.9,0.5,3.1,2.04,0.985,No,33.0
+TXAR,TXAR.BA,ARG,,9.7,Alza en curso,9.3,95,Extendido,2.0,18.3,2026-03-03,22.0,22.0,2.0,1.1,3.7,1.6,0.7,2.0,1.06,0.483,No,45.0
+ALUA,ALUA.BA,ARG,,9.7,Alza en curso,1.1,29,Medio,2.8,21.5,2026-11-12,17.0,17.0,2.8,1.1,5.0,1.9,1.0,4.5,1.6,0.95,No,35.0
+LOMA,LOMA.BA,ARG,,8.8,Alza en curso,1.0,12,Inicio,2.6,25.5,2026-11-16,17.0,17.0,2.6,1.5,5.2,1.4,0.7,2.4,1.33,0.776,No,35.0
+CEPU,CEPU.BA,ARG,,9.7,Alza en curso,1.3,32,Medio,1.8,24.1,2026-11-05,22.0,22.0,1.8,1.2,3.8,1.6,0.6,2.9,1.4,0.831,No,45.0
+TGSU2,TGSU2.BA,ARG,,9.7,Alza en curso,1.0,14,Inicio,2.8,20.6,2026-11-16,21.0,21.0,2.8,1.2,5.2,0.9,0.7,2.0,1.46,0.876,No,43.0
+TGNO4,TGNO4.BA,ARG,,9.7,Alza en curso,0.9,23,Inicio,1.2,32.5,2026-11-19,26.0,26.0,1.2,1.0,3.6,1.4,1.0,1.9,1.44,0.821,No,53.0
+EDN,EDN.BA,ARG,,9.7,Alza en curso,0.9,20,Inicio,1.7,29.6,2026-11-20,25.0,25.0,1.7,1.1,3.5,1.6,1.0,2.0,1.03,0.413,No,51.0
+TECO2,TECO2.BA,ARG,,9.7,Caída en curso,6.1,100,Extendido,1.2,-17.2,2026-06-11,18.0,17.0,2.5,1.4,5.2,1.2,0.7,2.2,1.4,0.881,No,36.0
+CRES,CRES.BA,ARG,,9.7,Caída en curso,2.7,85,Extendido,1.5,-27.1,2026-09-25,21.0,20.0,3.8,1.3,4.5,1.5,0.7,2.0,0.85,0.154,No,42.0
+IRSA,IRSA.BA,ARG,,9.7,Caída en curso,3.0,81,Maduro,1.7,-18.8,2026-09-17,17.0,16.0,2.9,1.0,4.8,1.7,0.7,2.0,1.07,0.512,No,34.0
+METR,METR.BA,ARG,,9.7,Alza en curso,0.8,39,Medio,1.2,44.8,2026-11-24,31.0,31.0,1.2,0.6,3.0,1.1,0.7,2.3,1.69,0.965,No,63.0
+VALO,VALO.BA,ARG,,9.7,Caída en curso,8.0,100,Extendido,1.8,-27.0,2026-04-15,16.0,16.0,3.1,2.0,5.6,1.8,1.4,2.5,0.87,0.254,No,33.0
+LEDE,LEDE.BA,ARG,,9.7,Alza en curso,1.0,0,Inicio,3.2,22.3,2026-11-16,16.0,16.0,3.2,2.1,5.0,2.5,1.7,3.5,0.81,0.144,No,33.0
 GEV,GEV,USA,Industrials,,,,,Sin historia suficiente,,,,,,,,,,,,,,Sin datos,
 SNDK,SNDK,USA,Technology,,,,,Sin historia suficiente,,,,,,,,,,,,,,Sin datos,
 SPCX,SPCX,USA,Industrials,,,,,Sin historia suficiente,,,,,,,,,,,,,,Sin datos,
