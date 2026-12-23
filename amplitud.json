@@ -1,11 +1,11 @@
 {
- "fecha": "2026-12-22",
+ "fecha": "2026-12-23",
  "total": {
   "n": 189,
   "sobre_sma50": 41.8,
-  "sobre_sma200": 43.9,
+  "sobre_sma200": 44.4,
   "alcistas": 20.6,
-  "suben_hoy": 61.9,
+  "suben_hoy": 58.7,
   "maximos_52s": 6,
   "minimos_52s": 17,
   "regimen": "Neutro"
@@ -23,9 +23,9 @@
  "locales": {
   "n": 22,
   "sobre_sma50": 77.3,
-  "sobre_sma200": 31.8,
+  "sobre_sma200": 36.4,
   "alcistas": 4.5,
-  "suben_hoy": 81.8,
+  "suben_hoy": 54.5,
   "maximos_52s": 0,
   "minimos_52s": 0,
   "regimen": "Neutro"
@@ -34,23 +34,16 @@
   {
    "sector": "ARG · Energía",
    "n": 5,
-   "perf_1m_pct": 19.3,
+   "perf_1m_pct": 22.2,
    "fr_3m_pct": null,
    "sobre_sma50": 80.0
   },
   {
    "sector": "ARG · Finanzas",
    "n": 6,
-   "perf_1m_pct": 12.4,
+   "perf_1m_pct": 16.6,
    "fr_3m_pct": null,
    "sobre_sma50": 100.0
-  },
-  {
-   "sector": "ARG · Materiales",
-   "n": 3,
-   "perf_1m_pct": 11.2,
-   "fr_3m_pct": null,
-   "sobre_sma50": 66.7
   },
   {
    "sector": "Utilities",
@@ -58,6 +51,13 @@
    "perf_1m_pct": 8.6,
    "fr_3m_pct": -2.0,
    "sobre_sma50": 50.0
+  },
+  {
+   "sector": "ARG · Materiales",
+   "n": 3,
+   "perf_1m_pct": 8.6,
+   "fr_3m_pct": null,
+   "sobre_sma50": 66.7
   },
   {
    "sector": "Communication Services",
