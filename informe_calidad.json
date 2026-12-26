@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-25",
+ "fecha": "2026-12-26",
  "especies": 189,
  "cobertura_volumen": {
   "data912": 109,
@@ -45,23 +45,15 @@
   {
    "chequeo": "Precio del CEDEAR apartado del valor teórico (ratio confirmado, diferencia menor a 6%)",
    "severidad": "Aviso",
-   "cantidad": 17,
+   "cantidad": 7,
    "especies": [
-    "AVGO",
-    "MU",
-    "AMD",
-    "INTC",
-    "AMAT",
-    "MRVL",
-    "GLW",
-    "ADBE",
-    "HPQ",
-    "TGT",
     "DAL",
-    "BKR",
+    "AIG",
+    "HAL",
+    "LVS",
+    "EFX",
     "SWKS",
-    "RKLB",
-    "SDA"
+    "RICH"
    ],
    "recomendacion": "El ratio es correcto: la diferencia viene de que el último precio operado en BYMA (poco líquido) se aparta del teórico. No hace falta corregir nada."
   },
@@ -91,7 +83,7 @@
   {
    "chequeo": "Picos de compra de EE. UU. (≥3x) en las últimas 10 ruedas",
    "severidad": "Info",
-   "cantidad": 16,
+   "cantidad": 14,
    "especies": [
     "AAPL",
     "BRKB",
@@ -100,7 +92,6 @@
     "VZ",
     "PEP",
     "ACN",
-    "ADBE",
     "BX",
     "GM",
     "GRMN",
@@ -114,20 +105,16 @@
   {
    "chequeo": "Ratios corregidos automáticamente con el precio de BYMA",
    "severidad": "Aviso",
-   "cantidad": 14,
+   "cantidad": 10,
    "especies": [
-    "NVDA",
-    "COST",
+    "AVGO",
     "LRCX",
-    "GEV",
-    "ANET",
+    "DELL",
+    "NFLX",
     "KLAC",
-    "TMUS",
-    "SNDK",
     "WDC",
-    "BKNG",
     "NOW",
-    "HWM",
+    "ADBE",
     "COIN",
     "ASML"
    ],
@@ -143,23 +130,23 @@
   {
    "chequeo": "Análisis de EE. UU. y de BYMA que no coinciden",
    "severidad": "Aviso",
-   "cantidad": 52,
+   "cantidad": 51,
    "especies": [
     "NVDA",
     "AMZN",
-    "META",
     "AVGO",
     "TSLA",
     "JPM",
     "AMD",
-    "ABBV",
+    "PLTR",
     "BA.C",
     "HD",
     "CAT",
     "RTX",
     "GS",
     "WFC",
-    "AXP"
+    "AXP",
+    "GILD"
    ],
    "recomendacion": "Comparar con el gráfico del CEDEAR en BYMA: la diferencia suele venir del dólar, de la liquidez local o del volumen."
   },
