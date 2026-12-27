@@ -5,7 +5,7 @@
   "h5": {
    "n": 1250,
    "gana_pct": 57.2,
-   "promedio_pct": 0.19,
+   "promedio_pct": 0.2,
    "mediana_pct": 0.34
   },
   "h10": {
@@ -16,9 +16,9 @@
   },
   "h20": {
    "n": 1235,
-   "gana_pct": 62.0,
-   "promedio_pct": 0.79,
-   "mediana_pct": 1.38
+   "gana_pct": 62.3,
+   "promedio_pct": 0.81,
+   "mediana_pct": 1.4
   }
  },
  "nota": "Sin comisiones ni dólar; 5 años; no garantiza resultados futuros.",
