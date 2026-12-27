@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-20",
+ "fecha": "2026-12-27",
  "ventana_anios": 10,
  "umbral_giro_pct": 20.0,
  "tickers_estudiados": 185,
@@ -12,7 +12,7 @@
    "p75": 8.8
   },
   "caida_meses": {
-   "n": 1990,
+   "n": 1995,
    "mediana": 2.1,
    "p25": 1.1,
    "p75": 4.2
@@ -27,7 +27,7 @@
     "p75": 10.8
    },
    "caida_meses": {
-    "n": 1563,
+    "n": 1564,
     "mediana": 2.4,
     "p25": 1.1,
     "p75": 4.8
@@ -41,7 +41,7 @@
     "p75": 4.6
    },
    "caida_meses": {
-    "n": 427,
+    "n": 431,
     "mediana": 1.6,
     "p25": 0.7,
     "p75": 2.5
@@ -57,7 +57,7 @@
     "p75": 9.3
    },
    "caida_meses": {
-    "n": 498,
+    "n": 499,
     "mediana": 2.0,
     "p25": 1.1,
     "p75": 3.7
@@ -65,10 +65,10 @@
   },
   "Consumer Cyclical": {
    "alza_meses": {
-    "n": 211,
+    "n": 212,
     "mediana": 2.9,
     "p25": 1.3,
-    "p75": 9.0
+    "p75": 8.9
    },
    "caida_meses": {
     "n": 206,
@@ -163,10 +163,10 @@
   },
   "Basic Materials": {
    "alza_meses": {
-    "n": 98,
-    "mediana": 3.3,
+    "n": 97,
+    "mediana": 3.4,
     "p25": 1.8,
-    "p75": 9.0
+    "p75": 9.4
    },
    "caida_meses": {
     "n": 96,
@@ -211,7 +211,7 @@
     "p75": 4.7
    },
    "caida_meses": {
-    "n": 430,
+    "n": 434,
     "mediana": 1.6,
     "p25": 0.7,
     "p75": 2.6
@@ -220,13 +220,13 @@
  },
  "chequeo_umbral_15": {
   "alza_meses": {
-   "n": 3423,
+   "n": 3422,
    "mediana": 2.0,
    "p25": 0.8,
    "p75": 4.6
   },
   "caida_meses": {
-   "n": 3391,
+   "n": 3401,
    "mediana": 1.4,
    "p25": 0.7,
    "p75": 2.7
@@ -234,13 +234,13 @@
  },
  "ritmo_regular": {
   "evaluados": 178,
-  "regulares": 6,
+  "regulares": 9,
   "esperado_por_azar": 17.8,
-  "p_binomial_una_cola": 0.9998,
+  "p_binomial_una_cola": 0.9942,
   "lectura": "La cantidad de tickers con plazos parejos NO supera lo esperable por azar: no hay evidencia de plazos repetidos."
  },
  "caida_larga_alza_grande": {
-  "rho": -0.069,
+  "rho": -0.07,
   "p_una_cola": 1.0,
   "tickers": 175,
   "pares": 1863
