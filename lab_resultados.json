@@ -1,84 +1,84 @@
 {
  "periodo_prueba": [
-  "2025-05-14",
-  "2026-12-11"
+  "2025-05-21",
+  "2026-12-17"
  ],
- "ic_medio": -0.0026,
- "icir": -0.02,
+ "ic_medio": -0.0017,
+ "icir": -0.01,
  "canasta": {
   "periodos": 82,
-  "retorno_medio_pct": 0.87,
-  "universo_medio_pct": 0.45,
-  "exceso_pct": 0.42,
-  "periodos_que_gana_pct": 42.7
+  "retorno_medio_pct": 1.29,
+  "universo_medio_pct": 0.52,
+  "exceso_pct": 0.78,
+  "periodos_que_gana_pct": 48.8
  },
- "fecha": "2026-12-20",
+ "fecha": "2026-12-27",
  "motor": "Qlib (Alpha158 + LightGBM)",
  "error_qlib": "",
- "tickers": 187,
+ "tickers": 186,
  "horizonte_dias": 5,
  "tamano_canasta": 10,
- "dato_hasta": "2026-12-18",
+ "dato_hasta": "2026-12-24",
  "ranking_actual": [
   {
+   "simbolo": "NBIS",
+   "puntaje": 0.4169
+  },
+  {
+   "simbolo": "OKLO",
+   "puntaje": 0.2373
+  },
+  {
+   "simbolo": "LEDE",
+   "puntaje": 0.1744
+  },
+  {
+   "simbolo": "EDN",
+   "puntaje": 0.163
+  },
+  {
    "simbolo": "SDA",
-   "puntaje": 0.2774
+   "puntaje": 0.1573
   },
   {
    "simbolo": "SUPV",
-   "puntaje": 0.0388
-  },
-  {
-   "simbolo": "BBAR",
-   "puntaje": 0.0388
-  },
-  {
-   "simbolo": "YPFD",
-   "puntaje": 0.0336
-  },
-  {
-   "simbolo": "GGAL",
-   "puntaje": 0.029
-  },
-  {
-   "simbolo": "BMA",
-   "puntaje": 0.029
-  },
-  {
-   "simbolo": "TGNO4",
-   "puntaje": 0.029
+   "puntaje": 0.1536
   },
   {
    "simbolo": "PAMP",
-   "puntaje": 0.0179
+   "puntaje": 0.1535
   },
   {
-   "simbolo": "TGSU2",
-   "puntaje": 0.0179
+   "simbolo": "TECO2",
+   "puntaje": 0.1449
   },
   {
-   "simbolo": "TWLO",
-   "puntaje": 0.0157
+   "simbolo": "CEPU",
+   "puntaje": 0.1394
   },
   {
-   "simbolo": "GARO",
-   "puntaje": 0.0149
+   "simbolo": "METR",
+   "puntaje": 0.1279
   },
   {
-   "simbolo": "BYMA",
-   "puntaje": 0.0126
+   "simbolo": "MU",
+   "puntaje": 0.1142
   },
   {
-   "simbolo": "TXAR",
-   "puntaje": 0.0121
+   "simbolo": "BMA",
+   "puntaje": 0.1129
   },
   {
-   "simbolo": "ALUA",
-   "puntaje": 0.0103
+   "simbolo": "TGNO4",
+   "puntaje": 0.1111
   },
   {
-   "simbolo": "CRES",
-   "puntaje": 0.0101
+   "simbolo": "MRVL",
+   "puntaje": 0.0981
+  },
+  {
+   "simbolo": "MRNA",
+   "puntaje": 0.092
   }
  ],
  "nota": "Experimento de investigación con precios históricos de Yahoo: no es una recomendación; resultados pasados no garantizan resultados futuros."
