@@ -1,12 +1,12 @@
 {
- "fecha": "2026-12-26",
+ "fecha": "2026-12-29",
  "especies": 189,
  "cobertura_volumen": {
   "data912": 109,
   "Yahoo .BA (respaldo)": 68,
   "Sin datos": 12
  },
- "criticos": 12,
+ "criticos": 14,
  "chequeos": [
   {
    "chequeo": "Volumen BYMA con escala de EE. UU. (descartado)",
@@ -38,22 +38,20 @@
   {
    "chequeo": "Precio en pesos que no coincide con el de BYMA",
    "severidad": "Crítico",
-   "cantidad": 0,
-   "especies": [],
+   "cantidad": 2,
+   "especies": [
+    "CAT",
+    "CVS"
+   ],
    "recomendacion": "Revisar el ratio y el dólar. Si el ratio inferido es correcto, copiarlo de ajustes_sugeridos.csv a ajustes.csv."
   },
   {
    "chequeo": "Precio del CEDEAR apartado del valor teórico (ratio confirmado, diferencia menor a 6%)",
    "severidad": "Aviso",
-   "cantidad": 7,
+   "cantidad": 2,
    "especies": [
-    "DAL",
-    "AIG",
-    "HAL",
-    "LVS",
-    "EFX",
-    "SWKS",
-    "RICH"
+    "TJX",
+    "SDA"
    ],
    "recomendacion": "El ratio es correcto: la diferencia viene de que el último precio operado en BYMA (poco líquido) se aparta del teórico. No hace falta corregir nada."
   },
@@ -105,18 +103,13 @@
   {
    "chequeo": "Ratios corregidos automáticamente con el precio de BYMA",
    "severidad": "Aviso",
-   "cantidad": 10,
+   "cantidad": 5,
    "especies": [
-    "AVGO",
-    "LRCX",
-    "DELL",
-    "NFLX",
-    "KLAC",
-    "WDC",
-    "NOW",
-    "ADBE",
-    "COIN",
-    "ASML"
+    "LLY",
+    "MA",
+    "ACN",
+    "BKNG",
+    "ORLY"
    ],
    "recomendacion": "El ratio estimado con el precio del Excel no coincidía con el precio real de BYMA; quedó guardado en ratios_verificados.csv."
   },
@@ -130,7 +123,7 @@
   {
    "chequeo": "Análisis de EE. UU. y de BYMA que no coinciden",
    "severidad": "Aviso",
-   "cantidad": 51,
+   "cantidad": 50,
    "especies": [
     "NVDA",
     "AMZN",
@@ -138,7 +131,7 @@
     "TSLA",
     "JPM",
     "AMD",
-    "PLTR",
+    "CSCO",
     "BA.C",
     "HD",
     "CAT",
@@ -146,7 +139,7 @@
     "GS",
     "WFC",
     "AXP",
-    "GILD"
+    "ADI"
    ],
    "recomendacion": "Comparar con el gráfico del CEDEAR en BYMA: la diferencia suele venir del dólar, de la liquidez local o del volumen."
   },
@@ -183,8 +176,10 @@
   {
    "chequeo": "Volumen BYMA desactualizado (más de 4 días)",
    "severidad": "Aviso",
-   "cantidad": 0,
-   "especies": [],
+   "cantidad": 1,
+   "especies": [
+    "GARO"
+   ],
    "recomendacion": "Especies sin operaciones recientes en BYMA o fuente atrasada."
   },
   {
@@ -220,14 +215,17 @@
   {
    "chequeo": "Alertas de volumen BYMA hoy",
    "severidad": "Info",
-   "cantidad": 0,
-   "especies": [],
+   "cantidad": 2,
+   "especies": [
+    "TRVV",
+    "TECO2"
+   ],
    "recomendacion": "Radar de atención; no es una señal de compra."
   },
   {
    "chequeo": "Alertas de volumen BYMA en las últimas 60 ruedas que hoy ya no figuran",
    "severidad": "Info",
-   "cantidad": 105,
+   "cantidad": 103,
    "especies": [
     "NVDA",
     "GOOGL",
