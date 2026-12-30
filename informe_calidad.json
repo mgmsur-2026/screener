@@ -1,12 +1,12 @@
 {
- "fecha": "2026-12-29",
+ "fecha": "2026-12-30",
  "especies": 189,
  "cobertura_volumen": {
   "data912": 109,
   "Yahoo .BA (respaldo)": 68,
   "Sin datos": 12
  },
- "criticos": 14,
+ "criticos": 13,
  "chequeos": [
   {
    "chequeo": "Volumen BYMA con escala de EE. UU. (descartado)",
@@ -38,20 +38,32 @@
   {
    "chequeo": "Precio en pesos que no coincide con el de BYMA",
    "severidad": "Crítico",
-   "cantidad": 2,
+   "cantidad": 1,
    "especies": [
-    "CAT",
-    "CVS"
+    "MRNA"
    ],
    "recomendacion": "Revisar el ratio y el dólar. Si el ratio inferido es correcto, copiarlo de ajustes_sugeridos.csv a ajustes.csv."
   },
   {
    "chequeo": "Precio del CEDEAR apartado del valor teórico (ratio confirmado, diferencia menor a 6%)",
    "severidad": "Aviso",
-   "cantidad": 2,
+   "cantidad": 20,
    "especies": [
-    "TJX",
-    "SDA"
+    "MU",
+    "AMD",
+    "CSCO",
+    "ORCL",
+    "INTC",
+    "PM",
+    "AXP",
+    "MRVL",
+    "UBER",
+    "PSX",
+    "NUE",
+    "EBAY",
+    "XYZ",
+    "PYPL",
+    "COIN"
    ],
    "recomendacion": "El ratio es correcto: la diferencia viene de que el último precio operado en BYMA (poco líquido) se aparta del teórico. No hace falta corregir nada."
   },
@@ -103,13 +115,23 @@
   {
    "chequeo": "Ratios corregidos automáticamente con el precio de BYMA",
    "severidad": "Aviso",
-   "cantidad": 5,
+   "cantidad": 15,
    "especies": [
+    "AVGO",
     "LLY",
     "MA",
+    "UNH",
+    "LRCX",
+    "PANW",
+    "DELL",
+    "NFLX",
     "ACN",
-    "BKNG",
-    "ORLY"
+    "ISRG",
+    "HOOD",
+    "ORLY",
+    "NBIS",
+    "ASML",
+    "ARM"
    ],
    "recomendacion": "El ratio estimado con el precio del Excel no coincidía con el precio real de BYMA; quedó guardado en ratios_verificados.csv."
   },
@@ -123,7 +145,7 @@
   {
    "chequeo": "Análisis de EE. UU. y de BYMA que no coinciden",
    "severidad": "Aviso",
-   "cantidad": 50,
+   "cantidad": 48,
    "especies": [
     "NVDA",
     "AMZN",
@@ -217,15 +239,15 @@
    "severidad": "Info",
    "cantidad": 2,
    "especies": [
-    "TRVV",
-    "TECO2"
+    "MS",
+    "TRVV"
    ],
    "recomendacion": "Radar de atención; no es una señal de compra."
   },
   {
    "chequeo": "Alertas de volumen BYMA en las últimas 60 ruedas que hoy ya no figuran",
    "severidad": "Info",
-   "cantidad": 103,
+   "cantidad": 104,
    "especies": [
     "NVDA",
     "GOOGL",

@@ -1,11 +1,11 @@
 {
- "fecha": "2026-12-29",
+ "fecha": "2026-12-30",
  "total": {
   "n": 189,
   "sobre_sma50": 45.5,
-  "sobre_sma200": 49.2,
+  "sobre_sma200": 48.7,
   "alcistas": 24.3,
-  "suben_hoy": 40.2,
+  "suben_hoy": 42.9,
   "maximos_52s": 9,
   "minimos_52s": 1,
   "regimen": "Neutro"
@@ -23,25 +23,18 @@
  "locales": {
   "n": 22,
   "sobre_sma50": 63.6,
-  "sobre_sma200": 22.7,
+  "sobre_sma200": 18.2,
   "alcistas": 4.5,
-  "suben_hoy": 0.0,
+  "suben_hoy": 22.7,
   "maximos_52s": 0,
   "minimos_52s": 0,
   "regimen": "Neutro"
  },
  "sectores": [
   {
-   "sector": "ARG · Energía",
-   "n": 5,
-   "perf_1m_pct": 14.3,
-   "fr_3m_pct": null,
-   "sobre_sma50": 80.0
-  },
-  {
    "sector": "ARG · Finanzas",
    "n": 6,
-   "perf_1m_pct": 13.9,
+   "perf_1m_pct": 10.9,
    "fr_3m_pct": null,
    "sobre_sma50": 66.7
   },
@@ -67,11 +60,11 @@
    "sobre_sma50": 75.0
   },
   {
-   "sector": "ARG · Materiales",
-   "n": 3,
-   "perf_1m_pct": 4.7,
+   "sector": "ARG · Energía",
+   "n": 5,
+   "perf_1m_pct": 7.2,
    "fr_3m_pct": null,
-   "sobre_sma50": 66.7
+   "sobre_sma50": 80.0
   },
   {
    "sector": "Industrials",
@@ -79,6 +72,13 @@
    "perf_1m_pct": 3.8,
    "fr_3m_pct": 3.6,
    "sobre_sma50": 58.8
+  },
+  {
+   "sector": "ARG · Materiales",
+   "n": 3,
+   "perf_1m_pct": 3.2,
+   "fr_3m_pct": null,
+   "sobre_sma50": 66.7
   },
   {
    "sector": "Energy",
